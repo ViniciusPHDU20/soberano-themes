@@ -3,7 +3,7 @@ slug = "aero-cockpit"
 name = "Aero Cockpit"
 tagline = "Quad-Corner Viewfinder • 4 Cantos Flutuantes + Sparklines ao Vivo (0 Barra Cheia)"
 author = "ViniciusPHDU20"
-version = "2.0.0"
+version = "3.0.0"
 tags = ["quad-corner", "viewfinder", "sparkline", "orbital"]
 
 base_theme_id = 10
@@ -11,11 +11,11 @@ base_preset = 5
 matugen_scheme = "vibrant"
 matugen_contrast = "0.08"
 anim_profile = "1. Fast-Snappy"
-sound_slug = "rog-cyber-hud"
+sound_slug = "aero-cockpit"
 icon_theme = "Papirus-Dark"
-cursor_theme = "Soberano-ROG"
+cursor_theme = "aero-cockpit"
 kitty_opacity = "0.87"
-dash_icon = "cm-theme-rog-symbolic"
+dash_icon = "emblem.svg"
 wallpaper = "wallpaper.webp"
 bar_scss = "bar.scss"
 replace_base_scss = true
@@ -87,6 +87,12 @@ label-show = false
 [wayle.modules.notifications]
 label-show = true
 
+[animation]
+bezier = [0.16, 1.0, 0.30, 1.0]
+speed = 3.0
+win_style = "popin 88%"
+ws_style = "slidefade 15%"
+
 [ui]
 texture_preset = 10
 shell_bg_alpha = 0.90
@@ -97,7 +103,7 @@ card_radius = 4
 control_radius = 3
 pill_radius = 3
 thumb_radius = 4
-font_preset = "mono"
+font_preset = "source-code-pro"
 title_transform = "uppercase"
 letter_spacing = "0.75px"
 studio_title = "AERO COCKPIT // VIEWFINDER"

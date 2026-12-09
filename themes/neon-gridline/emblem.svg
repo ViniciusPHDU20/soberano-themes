@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <!-- Neon Gridline: Isometric CAD wireframe cube with clean negative-space seams -->
+  <path fill="currentColor" fill-rule="evenodd" d="M12 2.2L20.1 6.8L12 11.0L3.9 6.8ZM12 4.5L16.2 6.8L12 8.9L7.8 6.8Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="M3.2 8.2L11.1 12.6V21.4L3.2 16.8ZM5.2 11.4L9.1 13.7V18.1L5.2 15.8Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="M20.8 8.2L12.9 12.6V21.4L20.8 16.8ZM18.8 11.4L14.9 13.7V18.1L18.8 15.8Z"/>
+</svg>

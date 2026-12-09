@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <!-- Aero Cockpit: Orbital delta wing with cockpit cutout over planetary horizon arc -->
+  <path fill="currentColor" fill-rule="evenodd" d="M12 2.0L20.6 16.2L12 13.0L3.4 16.2ZM12 6.6L14.5 11.4L12 10.4L9.5 11.4Z"/>
+  <path fill="currentColor" d="M2.2 19.5C7.0 16.7 17.0 16.7 21.8 19.5L20.9 21.4C16.6 18.9 7.4 18.9 3.1 21.4Z"/>
+</svg>

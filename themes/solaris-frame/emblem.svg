@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <!-- Solaris Frame: Hollow solar eclipse ring with 8-point corona rays -->
+  <path fill="currentColor" fill-rule="evenodd" d="M12 6.5A5.5 5.5 0 1 0 12 17.5A5.5 5.5 0 1 0 12 6.5ZM12 9.1A2.9 2.9 0 1 1 12 14.9A2.9 2.9 0 1 1 12 9.1Z"/>
+  <path fill="currentColor" d="M12 1.2L13.5 5.3H10.5Z"/>
+  <path fill="currentColor" d="M12 22.8L13.5 18.7H10.5Z"/>
+  <path fill="currentColor" d="M1.2 12L5.3 10.5V13.5Z"/>
+  <path fill="currentColor" d="M22.8 12L18.7 10.5V13.5Z"/>
+  <path fill="currentColor" d="M4.2 4.2L7.7 6.0L6.0 7.7Z"/>
+  <path fill="currentColor" d="M19.8 4.2L18.0 7.7L16.3 6.0Z"/>
+  <path fill="currentColor" d="M4.2 19.8L6.0 16.3L7.7 18.0Z"/>
+  <path fill="currentColor" d="M19.8 19.8L16.3 18.0L18.0 16.3Z"/>
+</svg>

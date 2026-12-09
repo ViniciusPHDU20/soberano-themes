@@ -7,8 +7,8 @@
       "name": "Aero Cockpit",
       "tagline": "Quad-Corner Viewfinder • 4 Cantos Flutuantes + Sparklines ao Vivo (0 Barra Cheia)",
       "author": "ViniciusPHDU20",
-      "version": "2.0.0",
-      "size_bytes": 49118,
+      "version": "3.0.0",
+      "size_bytes": 60625,
       "tags": [
         "quad-corner",
         "viewfinder",
@@ -17,15 +17,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/aero-cockpit.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/aero-cockpit.tar.zst",
-      "sha256": "b2c611b3242da97d32173753973c0513099d029b996e392aebfe86fb25ab2feb"
+      "sha256": "5005334f10ba8c1559cdad30e0a87fcf531d9ef0090bfd8b53109c19e10a2324"
     },
     {
       "slug": "kyoto-mirror",
       "name": "Kyoto Mirror",
       "tagline": "Cápsulas Assimétricas • Dock Zen Central na Base + Bisel Flutuante à Direita (4 Cantos Livres)",
       "author": "ViniciusPHDU20",
-      "version": "2.0.0",
-      "size_bytes": 155307,
+      "version": "3.0.0",
+      "size_bytes": 174389,
       "tags": [
         "asymmetric",
         "bezel-pill",
@@ -34,15 +34,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/kyoto-mirror.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/kyoto-mirror.tar.zst",
-      "sha256": "cb08f528f21f084ad45b602503f089199bb663017961ff66bf05ffdc15e51ed1"
+      "sha256": "0b74ad2c4a69b694f4d2dca14a1ac1e07adfb31a5109e2aee99cd4c32730a7e9"
     },
     {
       "slug": "neon-gridline",
       "name": "Neon Gridline",
       "tagline": "L-Frame Industrial • Barra de Comando no Topo Soldada à Espinha Vertical Esquerda",
       "author": "ViniciusPHDU20",
-      "version": "2.0.0",
-      "size_bytes": 252586,
+      "version": "3.0.0",
+      "size_bytes": 264721,
       "tags": [
         "l-frame",
         "top-left",
@@ -51,15 +51,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/neon-gridline.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/neon-gridline.tar.zst",
-      "sha256": "3a5e2cfb36728439be09227a412a4bbfc4fb5f527e8052de8995ca67edec5d19"
+      "sha256": "2a8bbfbc7159d116b822448171d45b42cd064f08c46950e0e3ed0a242e66fdf8"
     },
     {
       "slug": "obsidian-pillars",
       "name": "Obsidian Pillars",
       "tagline": "Torres Duplas • Trilho Basalto Esquerdo + Torre 64px de Gauges & Espectro na Direita",
       "author": "ViniciusPHDU20",
-      "version": "2.0.0",
-      "size_bytes": 150516,
+      "version": "3.0.0",
+      "size_bytes": 167670,
       "tags": [
         "dual-tower",
         "radial-gauges",
@@ -68,15 +68,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/obsidian-pillars.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/obsidian-pillars.tar.zst",
-      "sha256": "f4b6f0710f9c68a058dcab0088f4111ada8a3ab905101e80161b12f333d4fb9e"
+      "sha256": "b22cf9dd214ca46a21e10458b8e8fbdde3fa23821a1c8487b450c859bc36d2d5"
     },
     {
       "slug": "solaris-frame",
       "name": "Solaris Frame",
       "tagline": "Broadsheet Editorial • Cabeçalho Serifado no Topo + Ticker Dual-Sparkline na Base",
       "author": "ViniciusPHDU20",
-      "version": "2.0.0",
-      "size_bytes": 87349,
+      "version": "3.0.0",
+      "size_bytes": 108660,
       "tags": [
         "editorial",
         "sparkline",
@@ -85,7 +85,7 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/solaris-frame.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/solaris-frame.tar.zst",
-      "sha256": "361d51617d098e810d26079948a2fee95148c7817870ef8881dd8fb428e317c7"
+      "sha256": "083389c562c568059e46bc285f7928ca96321fb758e6c8ce10c5ec8d849efba1"
     }
   ]
 }
