@@ -1,10 +1,10 @@
 # Soberano Themes — Loja Oficial (SHA-256)
 
-Catálogo oficial de temas **estruturalmente originais** sob demanda para o [Soberano](https://github.com/ViniciusPHDU20/soberano-dotfiles) (*Desktop Wayland em Rust*, `v1.9.0+`). Nenhum tema entra no repositório base do usuário até ser escolhido na aba **Loja · GitHub** do `Soberano Studio` (`Super + Ctrl + B`) ou via CLI `soberano-theme-rs store`.
+Catálogo oficial de temas **estruturalmente originais** sob demanda para o [Soberano](https://github.com/ViniciusPHDU20/soberano) (*Desktop Wayland em Rust*, `v1.9.0+`). Nenhum tema entra no repositório base do usuário até ser escolhido na aba **Loja · GitHub** do `Soberano Studio` (`Super + Ctrl + B`) ou via CLI `soberano-theme-rs store`.
 
 ## Padrão Anti-Reskin (Obrigatório)
 
-Todo tema deste catálogo segue o contrato em `soberano-dotfiles/docs/THEME-CRAFT-STANDARD.md`:
+Todo tema deste catálogo segue o contrato em `soberano/docs/THEME-CRAFT-STANDARD.md`:
 - **Silhueta própria**: cada tema define seu `wayle_layout`, `[wayle.bar]`, `[wayle.modules.*]`, `replace_base_scss = true` e `hud_mode` dedicado — nunca reciclando a barra nem o HUD de outro preset.
 - **100% adaptável ao wallpaper**: zero hex hardcoded em `bar.scss`, shader `#version 300 es` com `SOBERANO_ACCENT` / `SOBERANO_HIGHLIGHT`, HUD Cairo recarregando `~/.config/gtk-4.0/colors.css` ao vivo e seção `[ui]` completa.
 - **Verificação estrita**: pacotes `.tar.zst` determinísticos com SHA-256 no `registry.json`, bloqueio de chaves de execução em `[wayle.modules.*]` e teste real em VM Arch limpa com inspeção visual 1920×1080.
