@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-09",
+  "themes": [
+    {
+      "slug": "aero-cockpit",
+      "name": "Aero Cockpit",
+      "tagline": "Aviação Orbital • Barra Superior Wayle + Ilhas Inferiores Cockpit",
+      "author": "ViniciusPHDU20",
+      "version": "1.0.0",
+      "size_bytes": 48435,
+      "tags": [
+        "dual-edge",
+        "cockpit",
+        "orbital"
+      ],
+      "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/aero-cockpit.webp",
+      "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/aero-cockpit.tar.zst",
+      "sha256": "91d771a35d11b77848902295f30e3a9dbae1d1ef73bb1fd13edd7638f49e3e31"
+    },
+    {
+      "slug": "kyoto-mirror",
+      "name": "Kyoto Mirror",
+      "tagline": "L-Frame Zen • Barra Vertical Direita + Selo Hanko na Base",
+      "author": "ViniciusPHDU20",
+      "version": "1.0.0",
+      "size_bytes": 154607,
+      "tags": [
+        "dual-edge",
+        "right-bar",
+        "zen"
+      ],
+      "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/kyoto-mirror.webp",
+      "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/kyoto-mirror.tar.zst",
+      "sha256": "6b01580d979d6d95b89c8382771d738625f129cc644df8e88148a942eadb4721"
+    },
+    {
+      "slug": "neon-gridline",
+      "name": "Neon Gridline",
+      "tagline": "Synth-CAD • Carimbo Técnico Inferior + Régua Vetorial Cairo no Topo",
+      "author": "ViniciusPHDU20",
+      "version": "1.0.0",
+      "size_bytes": 251753,
+      "tags": [
+        "dual-edge",
+        "cad",
+        "synthwave"
+      ],
+      "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/neon-gridline.webp",
+      "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/neon-gridline.tar.zst",
+      "sha256": "f22aabbf00ea8b90ef6adfadff46c96cfb01fca3cba3268b30e1d9163471f1dd"
+    },
+    {
+      "slug": "obsidian-pillars",
+      "name": "Obsidian Pillars",
+      "tagline": "Duas Laterais • Trilho Basalto Esquerdo + Fita Cairo Direita",
+      "author": "ViniciusPHDU20",
+      "version": "1.0.0",
+      "size_bytes": 149842,
+      "tags": [
+        "dual-edge",
+        "vertical",
+        "brutalist"
+      ],
+      "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/obsidian-pillars.webp",
+      "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/obsidian-pillars.tar.zst",
+      "sha256": "d4a5976f53199ec9b0332133f62cc6ea704a246fa958fe883d4d7b4080251aa1"
+    },
+    {
+      "slug": "solaris-frame",
+      "name": "Solaris Frame",
+      "tagline": "Cinema 2.39:1 • Barra Inferior Letterbox + Coroa Meridiana no Topo",
+      "author": "ViniciusPHDU20",
+      "version": "1.0.0",
+      "size_bytes": 86662,
+      "tags": [
+        "dual-edge",
+        "cinema",
+        "eclipse"
+      ],
+      "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/solaris-frame.webp",
+      "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/solaris-frame.tar.zst",
+      "sha256": "41e84cdc154e637dd146e4a24e4d288f23c233c070cd5cd2b903b1454229678f"
+    }
+  ]
+}

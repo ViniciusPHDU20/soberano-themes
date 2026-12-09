@@ -1,0 +1,42 @@
+schema = 1
+slug = "kyoto-mirror"
+name = "Kyoto Mirror"
+tagline = "L-Frame Zen • Barra Vertical Direita + Selo Hanko na Base"
+author = "ViniciusPHDU20"
+version = "1.0.0"
+tags = ["dual-edge", "right-bar", "zen"]
+
+base_theme_id = 4
+base_preset = 11
+matugen_scheme = "tonal-spot"
+matugen_contrast = "0.0"
+anim_profile = "4. Cozy-Cinematic"
+sound_slug = "japanese-minimalist"
+icon_theme = "Papirus-Dark"
+cursor_theme = "Soberano-Japanese"
+kitty_opacity = "0.93"
+dash_icon = "cm-theme-zen-symbolic"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+shader = "shader.glsl"
+wayle_location = "right"
+border_size = 1
+rounding = 6
+gaps_in = 8
+gaps_out = 12
+blur = true
+
+[ui]
+texture_preset = 4
+shell_bg_alpha = 0.94
+shell_border_alpha = 0.52
+shell_bw = 1
+shell_radius = 6
+card_radius = 4
+control_radius = 4
+pill_radius = 3
+thumb_radius = 4
+font_preset = "serif"
+title_transform = "none"
+letter_spacing = "0.6px"
+studio_title = "Kyoto Mirror • Urushi & Washi"

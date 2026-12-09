@@ -1,0 +1,20 @@
+// Obsidian Pillars — Sculpted Brutalist Left Basalt Spine (100% Matugen Adaptive)
+.bar.left {
+  background-color: color-mix(in srgb, var(--bg-base) 95%, transparent);
+  background-image: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--accent) 16%, transparent) 0%,
+    transparent 24%,
+    transparent 76%,
+    color-mix(in srgb, var(--accent) 14%, transparent) 100%
+  );
+  border: 1px solid color-mix(in srgb, var(--accent) 44%, transparent);
+  border-right: 3px solid var(--accent);
+  border-radius: 0px;
+  box-shadow: 6px 0 22px rgba(0, 0, 0, 0.65);
+}
+
+.bar.left .workspace.active {
+  background-color: color-mix(in srgb, var(--accent) 30%, transparent);
+  box-shadow: inset 3px 0 0 0 var(--accent), inset -2px 0 0 0 var(--accent);
+}

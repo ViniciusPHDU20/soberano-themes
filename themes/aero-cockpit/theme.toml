@@ -1,0 +1,42 @@
+schema = 1
+slug = "aero-cockpit"
+name = "Aero Cockpit"
+tagline = "Aviação Orbital • Barra Superior Wayle + Ilhas Inferiores Cockpit"
+author = "ViniciusPHDU20"
+version = "1.0.0"
+tags = ["dual-edge", "cockpit", "orbital"]
+
+base_theme_id = 10
+base_preset = 18
+matugen_scheme = "vibrant"
+matugen_contrast = "0.05"
+anim_profile = "1. Fast-Snappy"
+sound_slug = "rog-cyber-hud"
+icon_theme = "Papirus-Dark"
+cursor_theme = "Soberano-ROG"
+kitty_opacity = "0.93"
+dash_icon = "cm-theme-rog-symbolic"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+shader = "shader.glsl"
+wayle_location = "top"
+border_size = 2
+rounding = 4
+gaps_in = 6
+gaps_out = 10
+blur = true
+
+[ui]
+texture_preset = 10
+shell_bg_alpha = 0.95
+shell_border_alpha = 0.82
+shell_bw = 2
+shell_radius = 4
+card_radius = 3
+control_radius = 3
+pill_radius = 2
+thumb_radius = 3
+font_preset = "mono"
+title_transform = "uppercase"
+letter_spacing = "0.9px"
+studio_title = "AERO COCKPIT // AVIONICS HUD"

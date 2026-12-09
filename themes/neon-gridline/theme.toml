@@ -1,0 +1,42 @@
+schema = 1
+slug = "neon-gridline"
+name = "Neon Gridline"
+tagline = "Synth-CAD • Carimbo Técnico Inferior + Régua Vetorial Cairo no Topo"
+author = "ViniciusPHDU20"
+version = "1.0.0"
+tags = ["dual-edge", "cad", "synthwave"]
+
+base_theme_id = 16
+base_preset = 19
+matugen_scheme = "rainbow"
+matugen_contrast = "0.05"
+anim_profile = "6. Plotter-Draft"
+sound_slug = "blueprint-cyanotype"
+icon_theme = "Papirus-Dark"
+cursor_theme = "Soberano-Blueprint"
+kitty_opacity = "0.93"
+dash_icon = "cm-theme-blueprint-symbolic"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+shader = "shader.glsl"
+wayle_location = "bottom"
+border_size = 2
+rounding = 0
+gaps_in = 6
+gaps_out = 10
+blur = true
+
+[ui]
+texture_preset = 16
+shell_bg_alpha = 0.96
+shell_border_alpha = 0.82
+shell_bw = 2
+shell_radius = 0
+card_radius = 0
+control_radius = 0
+pill_radius = 0
+thumb_radius = 0
+font_preset = "mono"
+title_transform = "uppercase"
+letter_spacing = "0.9px"
+studio_title = "NEON GRIDLINE // CAD MATRIX"
