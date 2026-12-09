@@ -1,37 +1,28 @@
-# Soberano Themes — Catálogo Oficial da Loja GitHub
+# Soberano Themes — Loja Oficial (SHA-256)
 
-Repositório oficial de pacotes externos declarativos para o **Soberano Studio** (`soberano-theme-rs` ≥ `v1.8.0`).
-Nenhum tema deste catálogo precisa recompilar binários Rust nem inflar o clone principal do `soberano-dotfiles`: o `Soberano Studio` baixa sob demanda apenas os temas que você escolher, valida o **SHA-256** antes de extrair e instala em `~/.local/share/soberano/themes/<slug>/`.
+Catálogo oficial de temas **estruturalmente originais** sob demanda para o [Soberano Dotfiles](https://github.com/ViniciusPHDU20/soberano-dotfiles) (`v1.9.0+`). Nenhum tema entra no repositório base do usuário até ser escolhido na aba **Loja · GitHub** do `Soberano Studio` (`Super + Ctrl + B`) ou via CLI `soberano-theme-rs store`.
 
-## Leva de Estreia — 5 Temas Multi-Borda (Dois Lados)
+## Padrão Anti-Reskin (Obrigatório)
 
-| Slug | Nome | Composição Multi-Borda | Geometria GTK4 |
+Todo tema deste catálogo segue o contrato em `soberano-dotfiles/docs/THEME-CRAFT-STANDARD.md`:
+- **Silhueta própria**: cada tema define seu `wayle_layout`, `[wayle.bar]`, `[wayle.modules.*]`, `replace_base_scss = true` e `hud_mode` dedicado — nunca reciclando a barra nem o HUD de outro preset.
+- **100% adaptável ao wallpaper**: zero hex hardcoded em `bar.scss`, shader `#version 300 es` com `SOBERANO_ACCENT` / `SOBERANO_HIGHLIGHT`, HUD Cairo recarregando `~/.config/gtk-4.0/colors.css` ao vivo e seção `[ui]` completa.
+- **Verificação estrita**: pacotes `.tar.zst` determinísticos com SHA-256 no `registry.json`, bloqueio de chaves de execução em `[wayle.modules.*]` e teste real em VM Arch limpa com inspeção visual 1920×1080.
+
+## Catálogo Atual (Onda 1 · v2.0.0 — 5 Arquiteturas Inéditas)
+
+| Slug | Nome | Arquitetura Exclusiva | HUD Cairo Dedicado |
 | :--- | :--- | :--- | :--- |
-| `obsidian-pillars` | **Obsidian Pillars** | Barra vertical esquerda + fita Cairo direita | `0px` monolítico · Mono |
-| `kyoto-mirror` | **Kyoto Mirror** | Barra vertical **direita** + rodapé Shoji/Hanko na base | `6px` urushi · Serif |
-| `aero-cockpit` | **Aero Cockpit** | Barra superior Wayle + ilhas inferiores `cockpit-bar-rs` | `4px` aviônica · Mono |
-| `solaris-frame` | **Solaris Frame** | Barra inferior Cinema 2.39:1 + coroa meridiana no topo | `8px` bezel solar · Serif |
-| `neon-gridline` | **Neon Gridline** | Carimbo técnico inferior + régua vetorial CAD no topo | `0px` grade CAD · Mono |
+| `aero-cockpit` | **Aero Cockpit** | **Quad-Corner Viewfinder** — 0 barra cheia; 4 cantos flutuantes (Topo Esq/Dir + Base Esq/Dir) deixando 95% da tela livre | `viewfinder` (sparklines ao vivo de CPU e Rede + RAM 16 segs + micro-EQ) |
+| `obsidian-pillars` | **Obsidian Pillars** | **Dual-Tower Workstation** — trilho basalto flutuante à esquerda + torre de instrumentos `64px` na direita | `telemetry-tower` (gauges radiais 270° CPU/RAM + espectro PipeWire 14 bandas + waterfall vertical) |
+| `kyoto-mirror` | **Kyoto Mirror** | **Cápsulas Assimétricas Flutuantes** — dock urushi centralizado na base + bisel vertical centralizado na direita (4 cantos 100% livres) | `bezel-pill` (mostrador horário com arco de segundos + 3 anéis concêntricos + pulso + selo Kanji) |
+| `solaris-frame` | **Solaris Frame** | **Broadsheet Editorial + Ticker** — cabeçalho serifado flutuante no centro superior + ticker de dados na base | `editorial-ticker` (duplo sparkline largo CPU + Rede + colofão de sistema) |
+| `neon-gridline` | **Neon Gridline** | **L-Frame Industrial Topo + Esquerda** — barra de comando flush no topo soldada em 45° à espinha vertical esquerda (`50px`) | `lframe-rail` (escada vertical 9 estações + colunas gêmeas CPU/RAM + inspetor rotacionado 90°) |
 
-Todos os 5 temas obedecem integralmente às invariantes Soberano:
-- **100% adaptáveis ao papel de parede** via Matugen (`bar.scss` sem cores `#hex` fixas);
-- **Shaders GLSL `#version 300 es`** estáticos (0% GPU ociosa) com substituição dinâmica de `SOBERANO_ACCENT` / `SOBERANO_HIGHLIGHT`;
-- **Layout Wayle 0.7.1 seguro** e **SHA-256 verificado** no `registry.json`.
-
-## Como instalar pelo Soberano Studio ou terminal
+## Uso via CLI
 
 ```bash
-# Interface visual (aba Loja · GitHub)
-soberano-theme store
-
-# Terminal
-soberano-theme store list
-soberano-theme store install obsidian-pillars --apply
-soberano-theme store remove obsidian-pillars
-```
-
-## Como empacotar um tema novo
-
-```bash
-~/dotfiles/tools/pack-theme.sh ./themes/<slug> . https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main
+soberano-theme-rs store list
+soberano-theme-rs store install kyoto-mirror --apply
+soberano-theme-rs store remove kyoto-mirror
 ```

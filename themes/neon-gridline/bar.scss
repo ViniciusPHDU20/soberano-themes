@@ -1,20 +1,29 @@
-// Neon Gridline — Laser-Etched Bottom CAD Title-Block (100% Matugen Adaptive)
-.bar.bottom {
-  background-color: color-mix(in srgb, var(--bg-base) 94%, transparent);
-  background-image: repeating-linear-gradient(
-    90deg,
-    color-mix(in srgb, var(--accent) 8%, transparent) 0px,
-    color-mix(in srgb, var(--accent) 8%, transparent) 1px,
-    transparent 1px,
-    transparent 32px
-  );
-  border: 1px solid color-mix(in srgb, var(--accent) 48%, transparent);
-  border-top: 2px solid var(--accent);
-  border-radius: 0px;
-  box-shadow: 0 -6px 22px rgba(0, 0, 0, 0.65);
+/* Neon Gridline v2.0 — Flush Top Command Bar Miter-Joined to Left 50px L-Frame Spine */
+.bar.top {
+    background: color-mix(in srgb, var(--bg-base) 92%, transparent);
+    border-bottom: 2px solid var(--accent);
+    box-shadow: 0 4px 18px color-mix(in srgb, var(--accent) 26%, transparent);
 }
 
-.bar.bottom .workspace.active {
-  background-color: color-mix(in srgb, var(--accent) 28%, transparent);
-  box-shadow: inset 0 2px 0 0 var(--accent), inset 0 -2px 0 0 var(--accent);
+.bar.top .module {
+    font-family: var(--font-mono);
+    letter-spacing: 0.45px;
+    color: var(--fg-default);
+}
+
+.bar.top .workspaces button.active {
+    background: color-mix(in srgb, var(--accent) 28%, transparent);
+    border-top: 2px solid var(--accent);
+    color: var(--fg-default);
+    font-weight: 700;
+}
+
+.bar.top .grid-sys {
+    border-left: 2px solid color-mix(in srgb, var(--accent) 65%, transparent);
+    padding-left: 8px;
+}
+
+.bar.top .clock {
+    color: var(--accent);
+    font-weight: 700;
 }

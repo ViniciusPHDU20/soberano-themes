@@ -5,82 +5,87 @@
     {
       "slug": "aero-cockpit",
       "name": "Aero Cockpit",
-      "tagline": "Aviação Orbital • Barra Superior Wayle + Ilhas Inferiores Cockpit",
+      "tagline": "Quad-Corner Viewfinder • 4 Cantos Flutuantes + Sparklines ao Vivo (0 Barra Cheia)",
       "author": "ViniciusPHDU20",
-      "version": "1.0.0",
-      "size_bytes": 48435,
+      "version": "2.0.0",
+      "size_bytes": 49118,
       "tags": [
-        "dual-edge",
-        "cockpit",
+        "quad-corner",
+        "viewfinder",
+        "sparkline",
         "orbital"
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/aero-cockpit.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/aero-cockpit.tar.zst",
-      "sha256": "91d771a35d11b77848902295f30e3a9dbae1d1ef73bb1fd13edd7638f49e3e31"
+      "sha256": "b2c611b3242da97d32173753973c0513099d029b996e392aebfe86fb25ab2feb"
     },
     {
       "slug": "kyoto-mirror",
       "name": "Kyoto Mirror",
-      "tagline": "L-Frame Zen • Barra Vertical Direita + Selo Hanko na Base",
+      "tagline": "Cápsulas Assimétricas • Dock Zen Central na Base + Bisel Flutuante à Direita (4 Cantos Livres)",
       "author": "ViniciusPHDU20",
-      "version": "1.0.0",
-      "size_bytes": 154607,
+      "version": "2.0.0",
+      "size_bytes": 155307,
       "tags": [
-        "dual-edge",
-        "right-bar",
+        "asymmetric",
+        "bezel-pill",
+        "floating",
         "zen"
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/kyoto-mirror.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/kyoto-mirror.tar.zst",
-      "sha256": "6b01580d979d6d95b89c8382771d738625f129cc644df8e88148a942eadb4721"
+      "sha256": "cb08f528f21f084ad45b602503f089199bb663017961ff66bf05ffdc15e51ed1"
     },
     {
       "slug": "neon-gridline",
       "name": "Neon Gridline",
-      "tagline": "Synth-CAD • Carimbo Técnico Inferior + Régua Vetorial Cairo no Topo",
+      "tagline": "L-Frame Industrial • Barra de Comando no Topo Soldada à Espinha Vertical Esquerda",
       "author": "ViniciusPHDU20",
-      "version": "1.0.0",
-      "size_bytes": 251753,
+      "version": "2.0.0",
+      "size_bytes": 252586,
       "tags": [
-        "dual-edge",
-        "cad",
+        "l-frame",
+        "top-left",
+        "industrial",
         "synthwave"
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/neon-gridline.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/neon-gridline.tar.zst",
-      "sha256": "f22aabbf00ea8b90ef6adfadff46c96cfb01fca3cba3268b30e1d9163471f1dd"
+      "sha256": "3a5e2cfb36728439be09227a412a4bbfc4fb5f527e8052de8995ca67edec5d19"
     },
     {
       "slug": "obsidian-pillars",
       "name": "Obsidian Pillars",
-      "tagline": "Duas Laterais • Trilho Basalto Esquerdo + Fita Cairo Direita",
+      "tagline": "Torres Duplas • Trilho Basalto Esquerdo + Torre 64px de Gauges & Espectro na Direita",
       "author": "ViniciusPHDU20",
-      "version": "1.0.0",
-      "size_bytes": 149842,
+      "version": "2.0.0",
+      "size_bytes": 150516,
       "tags": [
-        "dual-edge",
-        "vertical",
+        "dual-tower",
+        "radial-gauges",
+        "spectrum",
         "brutalist"
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/obsidian-pillars.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/obsidian-pillars.tar.zst",
-      "sha256": "d4a5976f53199ec9b0332133f62cc6ea704a246fa958fe883d4d7b4080251aa1"
+      "sha256": "f4b6f0710f9c68a058dcab0088f4111ada8a3ab905101e80161b12f333d4fb9e"
     },
     {
       "slug": "solaris-frame",
       "name": "Solaris Frame",
-      "tagline": "Cinema 2.39:1 • Barra Inferior Letterbox + Coroa Meridiana no Topo",
+      "tagline": "Broadsheet Editorial • Cabeçalho Serifado no Topo + Ticker Dual-Sparkline na Base",
       "author": "ViniciusPHDU20",
-      "version": "1.0.0",
-      "size_bytes": 86662,
+      "version": "2.0.0",
+      "size_bytes": 87349,
       "tags": [
-        "dual-edge",
-        "cinema",
+        "editorial",
+        "sparkline",
+        "masthead",
         "eclipse"
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/solaris-frame.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/solaris-frame.tar.zst",
-      "sha256": "41e84cdc154e637dd146e4a24e4d288f23c233c070cd5cd2b903b1454229678f"
+      "sha256": "361d51617d098e810d26079948a2fee95148c7817870ef8881dd8fb428e317c7"
     }
   ]
 }

@@ -1,13 +1,13 @@
 schema = 1
 slug = "kyoto-mirror"
 name = "Kyoto Mirror"
-tagline = "L-Frame Zen • Barra Vertical Direita + Selo Hanko na Base"
+tagline = "Cápsulas Assimétricas • Dock Zen Central na Base + Bisel Flutuante à Direita (4 Cantos Livres)"
 author = "ViniciusPHDU20"
-version = "1.0.0"
-tags = ["dual-edge", "right-bar", "zen"]
+version = "2.0.0"
+tags = ["asymmetric", "bezel-pill", "floating", "zen"]
 
 base_theme_id = 4
-base_preset = 11
+base_preset = 4
 matugen_scheme = "tonal-spot"
 matugen_contrast = "0.0"
 anim_profile = "4. Cozy-Cinematic"
@@ -18,25 +18,79 @@ kitty_opacity = "0.93"
 dash_icon = "cm-theme-zen-symbolic"
 wallpaper = "wallpaper.webp"
 bar_scss = "bar.scss"
+replace_base_scss = true
 shader = "shader.glsl"
-wayle_location = "right"
+hud_mode = "bezel-pill"
+wayle_location = "bottom"
 border_size = 1
-rounding = 6
+rounding = 12
 gaps_in = 8
 gaps_out = 12
 blur = true
 
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = []
+center = [
+    { name = "kyoto-capsule", modules = ["dashboard", "hyprland-workspaces", "media", "volume", "notifications"] },
+    "systray"
+]
+right = []
+"""
+
+[wayle.bar]
+scale = 0.94
+inset-edge = 0.70
+inset-ends = 0.0
+padding = 0.18
+padding-ends = 0.30
+module-gap = 0.45
+bg = "transparent"
+background-opacity = 0
+border-location = "none"
+border-width = 0
+shadow = "none"
+rounding = "none"
+button-rounding = "full"
+button-group-rounding = "full"
+button-variant = "basic"
+button-border-location = "none"
+button-border-width = 0
+button-group-background = "bg-surface"
+button-group-opacity = 86
+button-group-border-location = "all"
+button-group-border-width = 1
+button-group-border-color = "border-accent"
+button-group-padding = 0.28
+button-group-module-gap = 0.42
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "一" }, 2 = { label = "二" }, 3 = { label = "三" }, 4 = { label = "四" }, 5 = { label = "五" }, 6 = { label = "六" }, 7 = { label = "七" }, 8 = { label = "八" }, 9 = { label = "九" } }
+
+[wayle.modules.media]
+icon-type = "spinning-disc"
+
+[wayle.modules.volume]
+label-show = true
+
+[wayle.modules.notifications]
+label-show = false
+
 [ui]
 texture_preset = 4
-shell_bg_alpha = 0.94
-shell_border_alpha = 0.52
+shell_bg_alpha = 0.92
+shell_border_alpha = 0.56
 shell_bw = 1
-shell_radius = 6
-card_radius = 4
-control_radius = 4
-pill_radius = 3
-thumb_radius = 4
+shell_radius = 16
+card_radius = 10
+control_radius = 10
+pill_radius = 999
+thumb_radius = 8
 font_preset = "serif"
 title_transform = "none"
-letter_spacing = "0.6px"
-studio_title = "Kyoto Mirror • Urushi & Washi"
+letter_spacing = "0.5px"
+studio_title = "Kyoto Mirror • Urushi Bezel"

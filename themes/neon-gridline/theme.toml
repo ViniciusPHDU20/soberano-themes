@@ -1,35 +1,95 @@
 schema = 1
 slug = "neon-gridline"
 name = "Neon Gridline"
-tagline = "Synth-CAD • Carimbo Técnico Inferior + Régua Vetorial Cairo no Topo"
+tagline = "L-Frame Industrial • Barra de Comando no Topo Soldada à Espinha Vertical Esquerda"
 author = "ViniciusPHDU20"
-version = "1.0.0"
-tags = ["dual-edge", "cad", "synthwave"]
+version = "2.0.0"
+tags = ["l-frame", "top-left", "industrial", "synthwave"]
 
 base_theme_id = 16
-base_preset = 19
+base_preset = 12
 matugen_scheme = "rainbow"
-matugen_contrast = "0.05"
-anim_profile = "6. Plotter-Draft"
-sound_slug = "blueprint-cyanotype"
+matugen_contrast = "0.14"
+anim_profile = "7. Blueprint-Snap"
+sound_slug = "blueprint"
 icon_theme = "Papirus-Dark"
 cursor_theme = "Soberano-Blueprint"
-kitty_opacity = "0.93"
+kitty_opacity = "0.86"
 dash_icon = "cm-theme-blueprint-symbolic"
 wallpaper = "wallpaper.webp"
 bar_scss = "bar.scss"
+replace_base_scss = true
 shader = "shader.glsl"
-wayle_location = "bottom"
+hud_mode = "lframe-rail"
+wayle_location = "top"
 border_size = 2
 rounding = 0
-gaps_in = 6
-gaps_out = 10
-blur = true
+gaps_in = 4
+gaps_out = 8
+blur = false
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = ["dashboard", "hyprland-workspaces", "window-title"]
+center = ["cava", "media"]
+right = ["systray", { name = "grid-sys", modules = ["cpu", "ram", "netstat", "volume", "clock", "notifications"] }]
+"""
+
+[wayle.bar]
+scale = 0.92
+inset-edge = 0.0
+inset-ends = 0.0
+padding = 0.16
+padding-ends = 0.50
+module-gap = 0.35
+bg = "bg-surface"
+background-opacity = 92
+border-location = "bottom"
+border-width = 2
+border-color = "border-accent"
+shadow = "none"
+rounding = "none"
+button-rounding = "none"
+button-group-rounding = "none"
+button-variant = "basic"
+button-border-location = "none"
+button-border-width = 0
+button-group-background = "bg-base"
+button-group-opacity = 72
+button-group-border-location = "left"
+button-group-border-width = 1
+button-group-border-color = "border-accent"
+button-group-padding = 0.18
+button-group-module-gap = 0.40
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "0x1" }, 2 = { label = "0x2" }, 3 = { label = "0x3" }, 4 = { label = "0x4" }, 5 = { label = "0x5" }, 6 = { label = "0x6" }, 7 = { label = "0x7" }, 8 = { label = "0x8" }, 9 = { label = "0x9" } }
+
+[wayle.modules.cava]
+bars = 18
+style = "bars"
+bar-width = 2
+bar-gap = 2
+
+[wayle.modules.clock]
+format = "%H:%M:%S // %d.%m"
+icon-show = true
+label-show = true
+
+[wayle.modules.volume]
+label-show = true
+
+[wayle.modules.notifications]
+label-show = true
 
 [ui]
 texture_preset = 16
-shell_bg_alpha = 0.96
-shell_border_alpha = 0.82
+shell_bg_alpha = 0.95
+shell_border_alpha = 0.72
 shell_bw = 2
 shell_radius = 0
 card_radius = 0
@@ -38,5 +98,5 @@ pill_radius = 0
 thumb_radius = 0
 font_preset = "mono"
 title_transform = "uppercase"
-letter_spacing = "0.9px"
-studio_title = "NEON GRIDLINE // CAD MATRIX"
+letter_spacing = "0.85px"
+studio_title = "NEON GRIDLINE // L-FRAME"

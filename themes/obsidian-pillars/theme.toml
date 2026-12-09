@@ -1,42 +1,95 @@
 schema = 1
 slug = "obsidian-pillars"
 name = "Obsidian Pillars"
-tagline = "Duas Laterais • Trilho Basalto Esquerdo + Fita Cairo Direita"
+tagline = "Torres Duplas • Trilho Basalto Esquerdo + Torre 64px de Gauges & Espectro na Direita"
 author = "ViniciusPHDU20"
-version = "1.0.0"
-tags = ["dual-edge", "vertical", "brutalist"]
+version = "2.0.0"
+tags = ["dual-tower", "radial-gauges", "spectrum", "brutalist"]
 
 base_theme_id = 21
 base_preset = 24
 matugen_scheme = "fidelity"
-matugen_contrast = "0.05"
+matugen_contrast = "0.10"
 anim_profile = "11. Origami-Fold"
-sound_slug = "origami-paper"
+sound_slug = "origami"
 icon_theme = "Papirus-Dark"
 cursor_theme = "Soberano-Origami"
 kitty_opacity = "0.94"
 dash_icon = "cm-theme-origami-symbolic"
 wallpaper = "wallpaper.webp"
 bar_scss = "bar.scss"
+replace_base_scss = true
 shader = "shader.glsl"
+hud_mode = "telemetry-tower"
 wayle_location = "left"
 border_size = 2
-rounding = 0
+rounding = 2
 gaps_in = 6
 gaps_out = 10
 blur = true
 
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = ["dashboard", "hyprland-workspaces"]
+center = ["clock"]
+right = ["systray", "volume", "network", "custom-updates", "notifications"]
+"""
+
+[wayle.bar]
+scale = 0.84
+inset-edge = 0.45
+inset-ends = 0.65
+padding = 0.16
+padding-ends = 0.35
+module-gap = 0.30
+bg = "bg-surface"
+background-opacity = 90
+border-location = "all"
+border-width = 1
+border-color = "border-subtle"
+shadow = "none"
+rounding = "sm"
+button-rounding = "none"
+button-group-rounding = "none"
+button-variant = "basic"
+button-border-location = "none"
+button-border-width = 0
+button-icon-size = 1.06
+button-icon-padding = 0.40
+button-label-size = 0.78
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "01" }, 2 = { label = "02" }, 3 = { label = "03" }, 4 = { label = "04" }, 5 = { label = "05" }, 6 = { label = "06" }, 7 = { label = "07" }, 8 = { label = "08" }, 9 = { label = "09" } }
+
+[wayle.modules.clock]
+format = "%H:%M"
+icon-show = false
+label-show = true
+
+[wayle.modules.volume]
+label-show = false
+
+[wayle.modules.network]
+label-show = false
+
+[wayle.modules.notifications]
+label-show = false
+
 [ui]
 texture_preset = 21
-shell_bg_alpha = 0.96
-shell_border_alpha = 0.80
+shell_bg_alpha = 0.94
+shell_border_alpha = 0.66
 shell_bw = 2
-shell_radius = 0
-card_radius = 0
-control_radius = 0
-pill_radius = 0
-thumb_radius = 0
+shell_radius = 2
+card_radius = 2
+control_radius = 2
+pill_radius = 2
+thumb_radius = 2
 font_preset = "mono"
 title_transform = "uppercase"
-letter_spacing = "0.85px"
-studio_title = "OBSIDIAN PILLARS // DUAL RAIL"
+letter_spacing = "0.9px"
+studio_title = "OBSIDIAN PILLARS // DUAL-TOWER"

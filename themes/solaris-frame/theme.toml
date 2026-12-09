@@ -1,42 +1,97 @@
 schema = 1
 slug = "solaris-frame"
 name = "Solaris Frame"
-tagline = "Cinema 2.39:1 • Barra Inferior Letterbox + Coroa Meridiana no Topo"
+tagline = "Broadsheet Editorial • Cabeçalho Serifado no Topo + Ticker Dual-Sparkline na Base"
 author = "ViniciusPHDU20"
-version = "1.0.0"
-tags = ["dual-edge", "cinema", "eclipse"]
+version = "2.0.0"
+tags = ["editorial", "sparkline", "masthead", "eclipse"]
 
 base_theme_id = 19
-base_preset = 22
+base_preset = 6
 matugen_scheme = "fidelity"
-matugen_contrast = "0.0"
-anim_profile = "9. Horology-Tick"
-sound_slug = "chronos-astrolabe"
+matugen_contrast = "0.06"
+anim_profile = "9. Chronos-Escapement"
+sound_slug = "chronos"
 icon_theme = "Papirus-Dark"
 cursor_theme = "Soberano-Chronos"
-kitty_opacity = "0.94"
+kitty_opacity = "0.91"
 dash_icon = "cm-theme-chronos-symbolic"
 wallpaper = "wallpaper.webp"
 bar_scss = "bar.scss"
+replace_base_scss = true
 shader = "shader.glsl"
-wayle_location = "bottom"
-border_size = 2
-rounding = 8
-gaps_in = 6
-gaps_out = 10
+hud_mode = "editorial-ticker"
+wayle_location = "top"
+border_size = 1
+rounding = 4
+gaps_in = 8
+gaps_out = 12
 blur = true
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = []
+center = [
+    { name = "solaris-masthead", modules = ["dashboard", "hyprland-workspaces", "clock", "volume", "notifications"] }
+]
+right = ["systray"]
+"""
+
+[wayle.bar]
+scale = 0.96
+inset-edge = 0.50
+inset-ends = 0.50
+padding = 0.16
+padding-ends = 0.35
+module-gap = 0.50
+bg = "transparent"
+background-opacity = 0
+border-location = "none"
+border-width = 0
+shadow = "none"
+rounding = "none"
+button-rounding = "none"
+button-group-rounding = "none"
+button-variant = "basic"
+button-border-location = "none"
+button-border-width = 0
+button-group-background = "bg-surface"
+button-group-opacity = 88
+button-group-border-location = "bottom"
+button-group-border-width = 2
+button-group-border-color = "border-accent"
+button-group-padding = 0.24
+button-group-module-gap = 0.50
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "underline"
+workspace-map = { 1 = { label = "I" }, 2 = { label = "II" }, 3 = { label = "III" }, 4 = { label = "IV" }, 5 = { label = "V" }, 6 = { label = "VI" }, 7 = { label = "VII" }, 8 = { label = "VIII" }, 9 = { label = "IX" } }
+
+[wayle.modules.clock]
+format = "%a %d %b  ·  %H:%M"
+icon-show = false
+label-show = true
+
+[wayle.modules.volume]
+label-show = true
+
+[wayle.modules.notifications]
+label-show = true
 
 [ui]
 texture_preset = 19
-shell_bg_alpha = 0.96
-shell_border_alpha = 0.76
-shell_bw = 2
-shell_radius = 8
-card_radius = 6
-control_radius = 6
-pill_radius = 4
-thumb_radius = 5
+shell_bg_alpha = 0.93
+shell_border_alpha = 0.58
+shell_bw = 1
+shell_radius = 4
+card_radius = 3
+control_radius = 3
+pill_radius = 2
+thumb_radius = 3
 font_preset = "serif"
 title_transform = "uppercase"
-letter_spacing = "0.85px"
-studio_title = "SOLARIS FRAME // 2.39:1 STUDIO"
+letter_spacing = "1.05px"
+studio_title = "SOLARIS FRAME // BROADSHEET"

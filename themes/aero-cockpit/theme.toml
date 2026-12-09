@@ -1,24 +1,26 @@
 schema = 1
 slug = "aero-cockpit"
 name = "Aero Cockpit"
-tagline = "Aviação Orbital • Barra Superior Wayle + Ilhas Inferiores Cockpit"
+tagline = "Quad-Corner Viewfinder • 4 Cantos Flutuantes + Sparklines ao Vivo (0 Barra Cheia)"
 author = "ViniciusPHDU20"
-version = "1.0.0"
-tags = ["dual-edge", "cockpit", "orbital"]
+version = "2.0.0"
+tags = ["quad-corner", "viewfinder", "sparkline", "orbital"]
 
 base_theme_id = 10
-base_preset = 18
+base_preset = 5
 matugen_scheme = "vibrant"
-matugen_contrast = "0.05"
+matugen_contrast = "0.08"
 anim_profile = "1. Fast-Snappy"
 sound_slug = "rog-cyber-hud"
 icon_theme = "Papirus-Dark"
 cursor_theme = "Soberano-ROG"
-kitty_opacity = "0.93"
+kitty_opacity = "0.87"
 dash_icon = "cm-theme-rog-symbolic"
 wallpaper = "wallpaper.webp"
 bar_scss = "bar.scss"
+replace_base_scss = true
 shader = "shader.glsl"
+hud_mode = "viewfinder"
 wayle_location = "top"
 border_size = 2
 rounding = 4
@@ -26,17 +28,76 @@ gaps_in = 6
 gaps_out = 10
 blur = true
 
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = [
+    { name = "vf-tl", modules = ["dashboard", "hyprland-workspaces"] }
+]
+center = []
+right = [
+    "systray",
+    { name = "vf-tr", modules = ["clock", "volume", "network", "notifications"] }
+]
+"""
+
+[wayle.bar]
+scale = 0.90
+inset-edge = 0.55
+inset-ends = 0.75
+padding = 0.14
+padding-ends = 0.25
+module-gap = 0.45
+bg = "transparent"
+background-opacity = 0
+border-location = "none"
+border-width = 0
+shadow = "none"
+rounding = "none"
+button-rounding = "sm"
+button-group-rounding = "sm"
+button-variant = "basic"
+button-border-location = "none"
+button-border-width = 0
+button-group-background = "bg-surface"
+button-group-opacity = 84
+button-group-border-location = "all"
+button-group-border-width = 1
+button-group-border-color = "border-accent"
+button-group-padding = 0.22
+button-group-module-gap = 0.35
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "S1" }, 2 = { label = "S2" }, 3 = { label = "S3" }, 4 = { label = "S4" }, 5 = { label = "S5" }, 6 = { label = "S6" }, 7 = { label = "S7" }, 8 = { label = "S8" }, 9 = { label = "S9" } }
+
+[wayle.modules.clock]
+format = "%H:%M:%S UTC"
+icon-show = true
+label-show = true
+
+[wayle.modules.volume]
+label-show = true
+
+[wayle.modules.network]
+label-show = false
+
+[wayle.modules.notifications]
+label-show = true
+
 [ui]
 texture_preset = 10
-shell_bg_alpha = 0.95
-shell_border_alpha = 0.82
+shell_bg_alpha = 0.90
+shell_border_alpha = 0.62
 shell_bw = 2
 shell_radius = 4
-card_radius = 3
+card_radius = 4
 control_radius = 3
-pill_radius = 2
-thumb_radius = 3
+pill_radius = 3
+thumb_radius = 4
 font_preset = "mono"
 title_transform = "uppercase"
-letter_spacing = "0.9px"
-studio_title = "AERO COCKPIT // AVIONICS HUD"
+letter_spacing = "0.75px"
+studio_title = "AERO COCKPIT // VIEWFINDER"

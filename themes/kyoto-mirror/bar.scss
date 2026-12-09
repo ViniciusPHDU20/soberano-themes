@@ -1,19 +1,27 @@
-// Kyoto Mirror — Right-Edge Vertical Lacquered Urushi Rail (100% Matugen Adaptive)
-.bar.right {
-  background-color: color-mix(in srgb, var(--bg-base) 92%, transparent);
-  background-image: linear-gradient(
-    225deg,
-    color-mix(in srgb, var(--accent) 14%, transparent) 0%,
-    transparent 42%,
-    color-mix(in srgb, var(--bg-surface) 90%, transparent) 100%
-  );
-  border: 1px solid color-mix(in srgb, var(--accent) 34%, transparent);
-  border-left: 2px solid var(--accent);
-  border-radius: 6px;
-  box-shadow: -5px 0 18px rgba(0, 0, 0, 0.52);
+/* Kyoto Mirror v2.0 — Detached Bottom-Center Urushi Glass Capsule (paired with Right-Center Bezel Pill) */
+.bar.bottom {
+    background: transparent;
+    border: none;
+    box-shadow: none;
 }
 
-.bar.right .workspace.active {
-  background-color: color-mix(in srgb, var(--accent) 24%, transparent);
-  box-shadow: inset -3px 0 0 0 var(--accent);
+.bar.bottom .kyoto-capsule {
+    background: color-mix(in srgb, var(--bg-base) 84%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 68%, transparent);
+    box-shadow:
+        0 10px 28px rgba(0, 0, 0, 0.48),
+        inset 0 1px 0 color-mix(in srgb, var(--fg-default) 16%, transparent);
+    padding: 3px 14px;
+}
+
+.bar.bottom .workspaces button {
+    font-size: 13px;
+    padding: 2px 7px;
+}
+
+.bar.bottom .workspaces button.active {
+    background: color-mix(in srgb, var(--accent) 26%, transparent);
+    color: var(--fg-default);
+    border: 1px solid color-mix(in srgb, var(--accent) 78%, transparent);
+    font-weight: 700;
 }
