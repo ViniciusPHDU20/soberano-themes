@@ -1,6 +1,6 @@
 # Soberano Themes — Loja Oficial (SHA-256)
 
-Catálogo oficial de temas **estruturalmente originais** sob demanda para o [Soberano Dotfiles](https://github.com/ViniciusPHDU20/soberano-dotfiles) (`v1.9.0+`). Nenhum tema entra no repositório base do usuário até ser escolhido na aba **Loja · GitHub** do `Soberano Studio` (`Super + Ctrl + B`) ou via CLI `soberano-theme-rs store`.
+Catálogo oficial de temas **estruturalmente originais** sob demanda para o [Soberano](https://github.com/ViniciusPHDU20/soberano-dotfiles) (*Desktop Wayland em Rust*, `v1.9.0+`). Nenhum tema entra no repositório base do usuário até ser escolhido na aba **Loja · GitHub** do `Soberano Studio` (`Super + Ctrl + B`) ou via CLI `soberano-theme-rs store`.
 
 ## Padrão Anti-Reskin (Obrigatório)
 
