@@ -1,0 +1,102 @@
+schema = 1
+slug = "ruled-looseleaf"
+name = "Ruled Looseleaf"
+tagline = "Papel Pautado Creme Claro • Tinta Preta Desenhada + Carimbo Marginal no Desktop"
+author = "ViniciusPHDU20"
+version = "2.0.0"
+min_soberano = "2.1.6"
+tags = ["light", "notebook", "paper", "ink", "sketch"]
+
+base_theme_id = 21
+base_preset = 15
+matugen_scheme = "tonal-spot"
+matugen_contrast = "0.14"
+matugen_light = true
+anim_profile = "6. Plotter-Draft"
+sound_slug = "ruled-looseleaf"
+icon_theme = "Papirus-Light"
+cursor_theme = "ruled-looseleaf"
+kitty_opacity = "0.96"
+dash_icon = "emblem.svg"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+replace_base_scss = true
+shader = "shader.glsl"
+hud_mode = "ruled-marginalia"
+wayle_location = "top"
+border_size = 2
+rounding = 4
+gaps_in = 6
+gaps_out = 12
+blur = false
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = [{ name = "looseleaf-tab", modules = ["dashboard", "hyprland-workspaces"] }]
+center = [{ name = "looseleaf-mid", modules = ["clock"] }]
+right = ["systray", { name = "looseleaf-tools", modules = ["volume", "network", "notifications"] }]
+"""
+
+[wayle.bar]
+scale = 0.90
+inset-edge = 0.50
+inset-ends = 0.90
+padding = 0.14
+padding-ends = 0.30
+module-gap = 0.42
+bg = "transparent"
+background-opacity = 0
+border-location = "none"
+border-width = 0
+shadow = "none"
+rounding = "none"
+button-rounding = "sm"
+button-group-rounding = "sm"
+button-variant = "basic"
+button-group-background = "bg-base"
+button-group-opacity = 96
+button-group-border-location = "all"
+button-group-border-width = 2
+button-group-border-color = "border-subtle"
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "I" }, 2 = { label = "II" }, 3 = { label = "III" }, 4 = { label = "IV" }, 5 = { label = "V" }, 6 = { label = "VI" } }
+
+[wayle.modules.clock]
+format = "%H:%M"
+icon-show = false
+label-show = true
+
+[wayle.modules.volume]
+label-show = false
+
+[wayle.modules.network]
+label-show = false
+
+[wayle.modules.notifications]
+label-show = false
+
+[animation]
+bezier = [0.25, 0.9, 0.3, 1.0]
+speed = 2.9
+win_style = "popin 92%"
+ws_style = "slide"
+
+[ui]
+texture_preset = 25
+shell_bg_alpha = 0.98
+shell_border_alpha = 0.88
+neutral_shell_border = true
+shell_bw = 2
+shell_radius = 4
+card_radius = 4
+control_radius = 4
+pill_radius = 4
+thumb_radius = 4
+font_preset = "iawriter"
+title_transform = "none"
+letter_spacing = "0.3px"

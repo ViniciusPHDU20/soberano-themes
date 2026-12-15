@@ -1,15 +1,12 @@
-/* City 17 Combine — Slim Left Overwatch Column */
+/* City 17 Combine — Monolithic Concrete Overwatch Spine */
 .bar.left {
-    background: color-mix(in srgb, var(--bg-base) 84%, transparent);
-    border-right: 1px solid color-mix(in srgb, var(--accent) 52%, transparent);
-    box-shadow: 4px 0 18px rgba(0, 0, 0, 0.42);
+    background: color-mix(in srgb, var(--bg-base) 94%, transparent);
+    border-right: 2px solid var(--accent);
 }
-.bar.left .workspace {
-    border-radius: 0px;
-}
+.bar.left .workspaces button.active,
 .bar.left .workspace.active {
-    background: color-mix(in srgb, var(--accent) 28%, transparent);
-    border-left: 2px solid var(--accent);
+    background: color-mix(in srgb, var(--accent) 26%, transparent);
+    border-left: 3px solid var(--accent);
     color: var(--fg-default);
     font-weight: 800;
 }

@@ -1,0 +1,11 @@
+/* Alpine Sunlit — Swiss Mountain Signage Column */
+.bar.left {
+    background: color-mix(in srgb, var(--bg-base) 96%, transparent);
+    border-right: 2px solid var(--accent);
+}
+.bar.left .workspaces button.active,
+.bar.left .workspace.active {
+    background: var(--accent);
+    color: var(--fg-on-accent);
+    font-weight: 800;
+}

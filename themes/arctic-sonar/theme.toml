@@ -1,21 +1,22 @@
 schema = 1
 slug = "arctic-sonar"
 name = "Arctic Hydrophone"
-tagline = "Ponte Glacial Split no Topo + Cascata Espectral Hidrofone Contínua na Base"
+tagline = "Abismo Polar Sub-Glacial • Ilhas Glaciais no Topo + Fita Hidrofone Contínua na Base"
 author = "ViniciusPHDU20"
-version = "1.0.0"
-min_soberano = "2.1.5"
-tags = ["arctic", "sonar", "hydrophone", "spectrum"]
+version = "2.0.0"
+min_soberano = "2.1.6"
+tags = ["arctic", "sonar", "hydrophone", "glacial", "ocean"]
 
-base_theme_id = 9
-base_preset = 18
-matugen_scheme = "tonal-spot"
-matugen_contrast = "0.10"
+base_theme_id = 20
+base_preset = 23
+matugen_scheme = "vibrant"
+matugen_contrast = "0.14"
+matugen_light = false
 anim_profile = "10. Sonar-Sweep"
 sound_slug = "arctic-sonar"
 icon_theme = "Papirus-Dark"
 cursor_theme = "arctic-sonar"
-kitty_opacity = "0.88"
+kitty_opacity = "0.89"
 dash_icon = "emblem.svg"
 wallpaper = "wallpaper.webp"
 bar_scss = "bar.scss"
@@ -33,18 +34,18 @@ wayle_layout = """
 [[bar.layout]]
 monitor = "*"
 show = true
-left = [{ name = "arc-tl", modules = ["dashboard", "hyprland-workspaces"] }]
+left = [{ name = "ice-wing-l", modules = ["dashboard", "hyprland-workspaces"] }]
 center = []
-right = ["systray", { name = "arc-tr", modules = ["netstat", "volume", "clock", "notifications"] }]
+right = ["systray", { name = "ice-wing-r", modules = ["clock", "volume", "network", "notifications"] }]
 """
 
 [wayle.bar]
-scale = 0.90
+scale = 0.88
 inset-edge = 0.45
 inset-ends = 0.70
 padding = 0.14
 padding-ends = 0.25
-module-gap = 0.40
+module-gap = 0.35
 bg = "transparent"
 background-opacity = 0
 border-location = "none"
@@ -52,48 +53,47 @@ border-width = 0
 shadow = "none"
 rounding = "none"
 button-rounding = "sm"
-button-group-rounding = "md"
+button-group-rounding = "sm"
 button-variant = "basic"
-button-border-location = "none"
-button-border-width = 0
 button-group-background = "bg-base"
-button-group-opacity = 86
-button-group-border-location = "all"
-button-group-border-width = 1
-button-group-border-color = "border-accent"
-button-group-padding = 0.20
-button-group-module-gap = 0.34
+button-group-opacity = 88
 
 [wayle.modules.hyprland-workspaces]
 app-icons-show = false
-active-indicator = "underline"
-workspace-map = { 1 = { label = "01" }, 2 = { label = "02" }, 3 = { label = "03" }, 4 = { label = "04" }, 5 = { label = "05" }, 6 = { label = "06" }, 7 = { label = "07" }, 8 = { label = "08" }, 9 = { label = "09" } }
+active-indicator = "background"
+workspace-map = { 1 = { label = "Z1" }, 2 = { label = "Z2" }, 3 = { label = "Z3" }, 4 = { label = "Z4" }, 5 = { label = "Z5" } }
 
 [wayle.modules.clock]
-format = "%H:%M UTC"
-icon-show = true
+format = "%H:%M"
+icon-show = false
 label-show = true
 
 [wayle.modules.volume]
-label-show = true
+label-show = false
+
+[wayle.modules.network]
+label-show = false
+
+[wayle.modules.notifications]
+label-show = false
 
 [animation]
-bezier = [0.22, 0.80, 0.26, 1.0]
-speed = 3.8
-win_style = "popin 86%"
-ws_style = "slide"
+bezier = [0.16, 1.0, 0.3, 1.0]
+speed = 2.9
+win_style = "popin 88%"
+ws_style = "slidefade 16%"
 
 [ui]
 texture_preset = 9
-shell_bg_alpha = 0.90
-shell_border_alpha = 0.56
+shell_bg_alpha = 0.9
+shell_border_alpha = 0.48
+neutral_shell_border = false
 shell_bw = 1
 shell_radius = 6
 card_radius = 6
-control_radius = 4
+control_radius = 6
 pill_radius = 6
-thumb_radius = 4
+thumb_radius = 6
+font_preset = "gomono"
 title_transform = "uppercase"
-letter_spacing = "0.75px"
-studio_title = "ARCTIC // HYDROPHONE"
-font_preset = "source-sans"
+letter_spacing = "0.6px"

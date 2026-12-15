@@ -1,0 +1,18 @@
+/* Acrylic Studio Clean — Frosted Daylight Floating Glass Capsule */
+.bar.top {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+.bar.top .acrylic-pill {
+    background: color-mix(in srgb, var(--bg-base) 82%, transparent);
+    border: 1px solid color-mix(in srgb, var(--fg-default) 16%, transparent);
+    box-shadow: 0 8px 24px color-mix(in srgb, var(--fg-default) 8%, transparent);
+    padding: 3px 14px;
+}
+.bar.top .workspaces button.active,
+.bar.top .workspace.active {
+    background: var(--accent);
+    color: var(--fg-on-accent);
+    font-weight: 700;
+}

@@ -1,0 +1,99 @@
+schema = 1
+slug = "celadon-porcelain"
+name = "Celadon Porcelain"
+tagline = "Porcelana Jade Clara • Ilhas Cerâmicas na Base + Carimbo Vermilion Hanco"
+author = "ViniciusPHDU20"
+version = "2.0.0"
+min_soberano = "2.1.6"
+tags = ["light", "celadon", "porcelain", "jade", "serif"]
+
+base_theme_id = 4
+base_preset = 1
+matugen_scheme = "fidelity"
+matugen_contrast = "0.10"
+matugen_light = true
+anim_profile = "4. Cozy-Cinematic"
+sound_slug = "celadon-porcelain"
+icon_theme = "Papirus-Light"
+cursor_theme = "celadon-porcelain"
+kitty_opacity = "0.95"
+dash_icon = "emblem.svg"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+replace_base_scss = true
+shader = "shader.glsl"
+hud_mode = "celadon-seal"
+wayle_location = "bottom"
+border_size = 1
+rounding = 14
+gaps_in = 8
+gaps_out = 14
+blur = true
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = [{ name = "celadon-seal", modules = ["dashboard", "hyprland-workspaces"] }]
+center = [{ name = "celadon-kiln", modules = ["clock", "media"] }]
+right = ["systray", { name = "celadon-tray", modules = ["volume", "network", "notifications"] }]
+"""
+
+[wayle.bar]
+scale = 0.88
+inset-edge = 0.55
+inset-ends = 1.0
+padding = 0.16
+padding-ends = 0.30
+module-gap = 0.48
+bg = "transparent"
+background-opacity = 0
+border-location = "none"
+border-width = 0
+shadow = "none"
+rounding = "none"
+button-rounding = "full"
+button-group-rounding = "full"
+button-variant = "basic"
+button-group-background = "bg-base"
+button-group-opacity = 93
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "一" }, 2 = { label = "二" }, 3 = { label = "三" }, 4 = { label = "四" }, 5 = { label = "五" } }
+
+[wayle.modules.clock]
+format = "%H:%M"
+icon-show = false
+label-show = true
+
+[wayle.modules.volume]
+label-show = false
+
+[wayle.modules.network]
+label-show = false
+
+[wayle.modules.notifications]
+label-show = false
+
+[animation]
+bezier = [0.22, 0.68, 0.32, 1.0]
+speed = 4.0
+win_style = "popin 86%"
+ws_style = "slidefade 20%"
+
+[ui]
+texture_preset = 28
+shell_bg_alpha = 0.94
+shell_border_alpha = 0.45
+neutral_shell_border = false
+shell_bw = 1
+shell_radius = 14
+card_radius = 14
+control_radius = 12
+pill_radius = 12
+thumb_radius = 12
+font_preset = "junicode"
+title_transform = "none"
+letter_spacing = "0.3px"

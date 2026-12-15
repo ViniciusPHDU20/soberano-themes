@@ -1,21 +1,22 @@
 schema = 1
 slug = "dota-ancients"
 name = "Dota Ancients"
-tagline = "Arcos Radiant/Dire no Topo + Orbes Líquidos Vivos de CPU/Mana & Barra Rúnica (Dota 2)"
+tagline = "Rio Radiant/Dire (Dota 2) • Três Ilhas Flutuantes no Topo + Orbes de Energia"
 author = "ViniciusPHDU20"
-version = "1.0.0"
-min_soberano = "2.1.5"
-tags = ["valve", "dota2", "ancients", "orbs"]
+version = "2.0.0"
+min_soberano = "2.1.6"
+tags = ["valve", "dota2", "radiant", "dire", "fantasy"]
 
 base_theme_id = 18
-base_preset = 21
-matugen_scheme = "vibrant"
-matugen_contrast = "0.10"
-anim_profile = "9. Chronos-Escapement"
+base_preset = 8
+matugen_scheme = "expressive"
+matugen_contrast = "0.14"
+matugen_light = false
+anim_profile = "8. Ritual-Flame"
 sound_slug = "dota-ancients"
 icon_theme = "Papirus-Dark"
 cursor_theme = "dota-ancients"
-kitty_opacity = "0.91"
+kitty_opacity = "0.90"
 dash_icon = "emblem.svg"
 wallpaper = "wallpaper.webp"
 bar_scss = "bar.scss"
@@ -33,18 +34,18 @@ wayle_layout = """
 [[bar.layout]]
 monitor = "*"
 show = true
-left = [{ name = "dota-rad", modules = ["dashboard", "hyprland-workspaces"] }]
-center = [{ name = "dota-clk", modules = ["clock"] }]
-right = ["systray", { name = "dota-dire", modules = ["volume", "network", "notifications"] }]
+left = [{ name = "radiant-wing", modules = ["dashboard", "hyprland-workspaces"] }]
+center = [{ name = "river-clock", modules = ["clock"] }]
+right = ["systray", { name = "dire-wing", modules = ["volume", "network", "notifications"] }]
 """
 
 [wayle.bar]
-scale = 0.92
+scale = 0.88
 inset-edge = 0.45
-inset-ends = 0.70
+inset-ends = 0.65
 padding = 0.14
 padding-ends = 0.25
-module-gap = 0.40
+module-gap = 0.36
 bg = "transparent"
 background-opacity = 0
 border-location = "none"
@@ -52,48 +53,47 @@ border-width = 0
 shadow = "none"
 rounding = "none"
 button-rounding = "sm"
-button-group-rounding = "md"
+button-group-rounding = "sm"
 button-variant = "basic"
-button-border-location = "none"
-button-border-width = 0
 button-group-background = "bg-base"
-button-group-opacity = 88
-button-group-border-location = "all"
-button-group-border-width = 1
-button-group-border-color = "border-accent"
-button-group-padding = 0.22
-button-group-module-gap = 0.34
+button-group-opacity = 89
 
 [wayle.modules.hyprland-workspaces]
 app-icons-show = false
 active-indicator = "background"
-workspace-map = { 1 = { label = "I" }, 2 = { label = "II" }, 3 = { label = "III" }, 4 = { label = "IV" }, 5 = { label = "V" }, 6 = { label = "VI" }, 7 = { label = "VII" }, 8 = { label = "VIII" }, 9 = { label = "IX" } }
+workspace-map = { 1 = { label = "SAFE" }, 2 = { label = "MID" }, 3 = { label = "OFF" }, 4 = { label = "ROSH" }, 5 = { label = "ANC" } }
 
 [wayle.modules.clock]
 format = "%H:%M"
-icon-show = true
+icon-show = false
 label-show = true
 
 [wayle.modules.volume]
-label-show = true
+label-show = false
+
+[wayle.modules.network]
+label-show = false
+
+[wayle.modules.notifications]
+label-show = false
 
 [animation]
-bezier = [0.25, 0.08, 0.18, 1.0]
-speed = 4.0
-win_style = "popin 84%"
+bezier = [0.22, 0.85, 0.28, 1.0]
+speed = 3.4
+win_style = "popin 86%"
 ws_style = "slidefade 16%"
 
 [ui]
 texture_preset = 18
-shell_bg_alpha = 0.93
-shell_border_alpha = 0.66
-shell_bw = 2
+shell_bg_alpha = 0.94
+shell_border_alpha = 0.56
+neutral_shell_border = false
+shell_bw = 1
 shell_radius = 4
 card_radius = 4
-control_radius = 3
+control_radius = 4
 pill_radius = 4
-thumb_radius = 3
-title_transform = "uppercase"
-letter_spacing = "0.95px"
-studio_title = "ANCIENTS // RADIANT & DIRE"
-font_preset = "cormorant"
+thumb_radius = 4
+font_preset = "charis"
+title_transform = "none"
+letter_spacing = "0.4px"

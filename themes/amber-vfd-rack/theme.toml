@@ -1,0 +1,98 @@
+schema = 1
+slug = "amber-vfd-rack"
+name = "Amber VFD Rack"
+tagline = "Rack Hi-Fi Vácuo Fluorescente • Barra Escovada no Topo + Analisador VFD 28px na Base"
+author = "ViniciusPHDU20"
+version = "2.0.0"
+min_soberano = "2.1.6"
+tags = ["vfd", "hifi", "amber", "spectrum", "audio"]
+
+base_theme_id = 22
+base_preset = 3
+matugen_scheme = "vibrant"
+matugen_contrast = "0.16"
+matugen_light = false
+anim_profile = "9. Horology-Tick"
+sound_slug = "amber-vfd-rack"
+icon_theme = "Papirus-Dark"
+cursor_theme = "amber-vfd-rack"
+kitty_opacity = "0.93"
+dash_icon = "emblem.svg"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+replace_base_scss = true
+shader = "shader.glsl"
+hud_mode = "vfd-spectrum"
+wayle_location = "top"
+border_size = 1
+rounding = 2
+gaps_in = 5
+gaps_out = 8
+blur = true
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = ["dashboard", "hyprland-workspaces"]
+center = ["media"]
+right = ["systray", "cava", "clock", "volume", "network", "notifications"]
+"""
+
+[wayle.bar]
+scale = 0.88
+inset-edge = 0.0
+inset-ends = 0.0
+padding = 0.14
+padding-ends = 0.65
+module-gap = 0.38
+bg = "bg-base"
+background-opacity = 95
+border-location = "bottom"
+border-width = 1
+border-color = "border-accent"
+shadow = "none"
+rounding = "none"
+button-rounding = "none"
+button-group-rounding = "none"
+button-variant = "basic"
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "CH1" }, 2 = { label = "CH2" }, 3 = { label = "CH3" }, 4 = { label = "CH4" }, 5 = { label = "PHN" } }
+
+[wayle.modules.clock]
+format = "%H:%M"
+icon-show = false
+label-show = true
+
+[wayle.modules.volume]
+label-show = false
+
+[wayle.modules.network]
+label-show = false
+
+[wayle.modules.notifications]
+label-show = false
+
+[animation]
+bezier = [0.16, 1.0, 0.3, 1.0]
+speed = 2.7
+win_style = "popin 92%"
+ws_style = "slide"
+
+[ui]
+texture_preset = 30
+shell_bg_alpha = 0.94
+shell_border_alpha = 0.56
+neutral_shell_border = false
+shell_bw = 1
+shell_radius = 2
+card_radius = 2
+control_radius = 2
+pill_radius = 2
+thumb_radius = 2
+font_preset = "hasklig"
+title_transform = "uppercase"
+letter_spacing = "0.75px"

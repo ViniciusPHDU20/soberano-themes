@@ -1,21 +1,22 @@
 schema = 1
 slug = "city17-combine"
-name = "City 17 Combine"
-tagline = "Trilho Combine Overwatch • Barra Vertical Esquerda 44px + Telemetria Overwatch Direita (HL2)"
+name = "City 17 Citadel"
+tagline = "Brutalismo Combine (Half-Life 2) • Trilho Concreto Esquerdo + Tag Overwatch"
 author = "ViniciusPHDU20"
-version = "1.0.0"
-min_soberano = "2.1.5"
-tags = ["valve", "hl2", "combine", "vertical-left"]
+version = "2.0.0"
+min_soberano = "2.1.6"
+tags = ["valve", "hl2", "combine", "city17", "brutalist"]
 
-base_theme_id = 19
-base_preset = 19
-matugen_scheme = "tonal-spot"
-matugen_contrast = "0.10"
-anim_profile = "1. Fast-Snappy"
+base_theme_id = 14
+base_preset = 14
+matugen_scheme = "fidelity"
+matugen_contrast = "0.14"
+matugen_light = false
+anim_profile = "6. Plotter-Draft"
 sound_slug = "city17-combine"
 icon_theme = "Papirus-Dark"
 cursor_theme = "city17-combine"
-kitty_opacity = "0.91"
+kitty_opacity = "0.92"
 dash_icon = "emblem.svg"
 wallpaper = "wallpaper.webp"
 bar_scss = "bar.scss"
@@ -23,9 +24,9 @@ replace_base_scss = true
 shader = "shader.glsl"
 hud_mode = "combine-citadel"
 wayle_location = "left"
-border_size = 1
+border_size = 2
 rounding = 0
-gaps_in = 4
+gaps_in = 5
 gaps_out = 8
 blur = true
 
@@ -34,37 +35,37 @@ wayle_layout = """
 monitor = "*"
 show = true
 left = ["dashboard", "hyprland-workspaces"]
-center = []
-right = ["systray", "volume", "network", "notifications"]
+center = ["clock"]
+right = ["systray", "cpu", "volume", "network", "notifications"]
 """
 
 [wayle.bar]
-scale = 0.84
-inset-edge = 0.40
-inset-ends = 0.65
+scale = 0.86
+inset-edge = 0.0
+inset-ends = 0.0
 padding = 0.14
-padding-ends = 0.30
-module-gap = 0.25
+padding-ends = 0.40
+module-gap = 0.28
 bg = "bg-base"
-background-opacity = 82
+background-opacity = 94
 border-location = "right"
-border-width = 1
+border-width = 2
 border-color = "border-accent"
 shadow = "none"
 rounding = "none"
 button-rounding = "none"
 button-group-rounding = "none"
 button-variant = "basic"
-button-border-location = "none"
-button-border-width = 0
-button-icon-size = 1.02
-button-icon-padding = 0.36
-button-label-size = 0.78
 
 [wayle.modules.hyprland-workspaces]
 app-icons-show = false
 active-indicator = "background"
-workspace-map = { 1 = { label = "1" }, 2 = { label = "2" }, 3 = { label = "3" }, 4 = { label = "4" }, 5 = { label = "5" }, 6 = { label = "6" }, 7 = { label = "7" }, 8 = { label = "8" }, 9 = { label = "9" } }
+workspace-map = { 1 = { label = "01" }, 2 = { label = "02" }, 3 = { label = "03" }, 4 = { label = "04" }, 5 = { label = "05" }, 6 = { label = "06" }, 7 = { label = "07" } }
+
+[wayle.modules.clock]
+format = "%H:%M"
+icon-show = false
+label-show = true
 
 [wayle.modules.volume]
 label-show = false
@@ -76,22 +77,22 @@ label-show = false
 label-show = false
 
 [animation]
-bezier = [0.12, 0.92, 0.22, 1.0]
-speed = 2.6
-win_style = "popin 88%"
+bezier = [0.16, 1.0, 0.3, 1.0]
+speed = 2.9
+win_style = "slide"
 ws_style = "slidevert"
 
 [ui]
-texture_preset = 19
-shell_bg_alpha = 0.90
+texture_preset = 15
+shell_bg_alpha = 0.94
 shell_border_alpha = 0.58
-shell_bw = 1
-shell_radius = 2
-card_radius = 2
-control_radius = 2
-pill_radius = 2
-thumb_radius = 2
+neutral_shell_border = false
+shell_bw = 2
+shell_radius = 0
+card_radius = 0
+control_radius = 0
+pill_radius = 0
+thumb_radius = 0
+font_preset = "ibm-plex"
 title_transform = "uppercase"
 letter_spacing = "0.75px"
-studio_title = "CITY 17 // OVERWATCH"
-font_preset = "cascadia"

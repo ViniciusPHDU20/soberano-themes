@@ -1,24 +1,20 @@
 #version 300 es
-// City 17 — Combine Overwatch optical telemetry sheen
+// Soberano Store — city17-combine (default_rim)
 precision highp float;
 
 in vec2 v_texcoord;
 uniform sampler2D tex;
 layout(location = 0) out vec4 fragColor;
 
-const vec3 SOBERANO_ACCENT = vec3(0.45, 0.72, 0.92);
-const vec3 SOBERANO_HIGHLIGHT = vec3(0.86, 0.94, 1.0);
+const vec3 SOBERANO_ACCENT = vec3(0.28, 0.68, 0.96);
+const vec3 SOBERANO_HIGHLIGHT = vec3(0.86, 0.93, 1.00);
 
 void main() {
     vec4 src = texture(tex, v_texcoord);
-    vec3 col = src.rgb;
     vec2 res = vec2(textureSize(tex, 0));
     vec2 px = v_texcoord * res;
-    vec2 uv = (v_texcoord - 0.5) * vec2(1.0, 1.32);
-
-    float scan = sin(px.y * 1.1) * 0.012;
-    float vig = smoothstep(0.42, 0.92, length(uv));
-    col = mix(col + scan * SOBERANO_ACCENT, col * 0.86 + SOBERANO_ACCENT * 0.04, vig * 0.65);
-
+    float dist = min(min(px.x, res.x - px.x), min(px.y, res.y - px.y));
+    float rim = (1.0 - smoothstep(0.0, 22.0, dist)) * 0.05;
+    vec3 col = mix(src.rgb, src.rgb * 0.96 + SOBERANO_ACCENT * 0.08, rim);
     fragColor = vec4(clamp(col, 0.0, 1.0), src.a);
 }

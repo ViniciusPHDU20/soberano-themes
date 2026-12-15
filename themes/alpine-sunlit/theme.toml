@@ -1,0 +1,98 @@
+schema = 1
+slug = "alpine-sunlit"
+name = "Alpine Sunlit"
+tagline = "Granito Alpino Sob Sol Suíço • Trilho Vertical Esquerdo + Bússola de Altitude"
+author = "ViniciusPHDU20"
+version = "2.0.0"
+min_soberano = "2.1.6"
+tags = ["light", "alpine", "swiss", "daylight", "clean"]
+
+base_theme_id = 15
+base_preset = 14
+matugen_scheme = "tonal-spot"
+matugen_contrast = "0.14"
+matugen_light = true
+anim_profile = "2. Smooth-Fluid"
+sound_slug = "alpine-sunlit"
+icon_theme = "Papirus-Light"
+cursor_theme = "alpine-sunlit"
+kitty_opacity = "0.95"
+dash_icon = "emblem.svg"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+replace_base_scss = true
+shader = "shader.glsl"
+hud_mode = "alpine-compass"
+wayle_location = "left"
+border_size = 2
+rounding = 4
+gaps_in = 6
+gaps_out = 12
+blur = false
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = ["dashboard", "hyprland-workspaces"]
+center = ["clock"]
+right = ["systray", "volume", "network", "notifications"]
+"""
+
+[wayle.bar]
+scale = 0.86
+inset-edge = 0.40
+inset-ends = 0.65
+padding = 0.16
+padding-ends = 0.35
+module-gap = 0.32
+bg = "bg-base"
+background-opacity = 95
+border-location = "right"
+border-width = 2
+border-color = "border-accent"
+shadow = "none"
+rounding = "sm"
+button-rounding = "sm"
+button-group-rounding = "sm"
+button-variant = "basic"
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "P1" }, 2 = { label = "P2" }, 3 = { label = "P3" }, 4 = { label = "P4" }, 5 = { label = "P5" }, 6 = { label = "P6" } }
+
+[wayle.modules.clock]
+format = "%H:%M"
+icon-show = false
+label-show = true
+
+[wayle.modules.volume]
+label-show = false
+
+[wayle.modules.network]
+label-show = false
+
+[wayle.modules.notifications]
+label-show = false
+
+[animation]
+bezier = [0.22, 1.0, 0.36, 1.0]
+speed = 3.0
+win_style = "slide"
+ws_style = "slidevert"
+
+[ui]
+texture_preset = 29
+shell_bg_alpha = 0.96
+shell_border_alpha = 0.62
+neutral_shell_border = true
+shell_bw = 1
+shell_radius = 6
+card_radius = 6
+control_radius = 6
+pill_radius = 6
+thumb_radius = 6
+font_preset = "overpass"
+title_transform = "uppercase"
+letter_spacing = "0.4px"

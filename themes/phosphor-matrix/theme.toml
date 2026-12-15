@@ -1,0 +1,98 @@
+schema = 1
+slug = "phosphor-matrix"
+name = "Phosphor P39 Matrix"
+tagline = "CRT Fósforo Verde P39 • Barra ASCII na Base + Osciloscópio Sem Caixa no Desktop"
+author = "ViniciusPHDU20"
+version = "2.0.0"
+min_soberano = "2.1.6"
+tags = ["crt", "phosphor", "p39", "oscilloscope", "green"]
+
+base_theme_id = 6
+base_preset = 17
+matugen_scheme = "vibrant"
+matugen_contrast = "0.18"
+matugen_light = false
+anim_profile = "5. Instant-Zero"
+sound_slug = "phosphor-matrix"
+icon_theme = "Papirus-Dark"
+cursor_theme = "phosphor-matrix"
+kitty_opacity = "0.94"
+dash_icon = "emblem.svg"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+replace_base_scss = true
+shader = "shader.glsl"
+hud_mode = "phosphor-matrix"
+wayle_location = "bottom"
+border_size = 1
+rounding = 0
+gaps_in = 4
+gaps_out = 8
+blur = false
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = ["dashboard", "hyprland-workspaces"]
+center = ["clock"]
+right = ["systray", "cpu", "ram", "volume", "network", "notifications"]
+"""
+
+[wayle.bar]
+scale = 0.88
+inset-edge = 0.0
+inset-ends = 0.0
+padding = 0.12
+padding-ends = 0.60
+module-gap = 0.35
+bg = "bg-base"
+background-opacity = 96
+border-location = "top"
+border-width = 1
+border-color = "border-accent"
+shadow = "none"
+rounding = "none"
+button-rounding = "none"
+button-group-rounding = "none"
+button-variant = "basic"
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "[1]" }, 2 = { label = "[2]" }, 3 = { label = "[3]" }, 4 = { label = "[4]" }, 5 = { label = "[5]" } }
+
+[wayle.modules.clock]
+format = "%H:%M"
+icon-show = false
+label-show = true
+
+[wayle.modules.volume]
+label-show = false
+
+[wayle.modules.network]
+label-show = false
+
+[wayle.modules.notifications]
+label-show = false
+
+[animation]
+bezier = [0.0, 0.0, 0.2, 1.0]
+speed = 1.6
+win_style = "popin 98%"
+ws_style = "slide"
+
+[ui]
+texture_preset = 30
+shell_bg_alpha = 0.96
+shell_border_alpha = 0.65
+neutral_shell_border = false
+shell_bw = 1
+shell_radius = 0
+card_radius = 0
+control_radius = 0
+pill_radius = 0
+thumb_radius = 0
+font_preset = "d2coding"
+title_transform = "uppercase"
+letter_spacing = "0.75px"

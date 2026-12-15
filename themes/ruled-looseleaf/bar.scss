@@ -1,0 +1,20 @@
+/* Ruled Looseleaf — Sketchy Pen Contour with Solid Ink Offset Shadow */
+.bar.top {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+.bar.top .looseleaf-tab,
+.bar.top .looseleaf-mid,
+.bar.top .looseleaf-tools {
+    background: var(--bg-base);
+    border: 2px solid var(--fg-default);
+    box-shadow: 3px 3px 0 0 var(--accent);
+    padding: 2px 10px;
+}
+.bar.top .workspaces button.active,
+.bar.top .workspace.active {
+    background: var(--accent);
+    color: var(--fg-on-accent);
+    font-weight: 800;
+}

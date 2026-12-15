@@ -1,0 +1,11 @@
+/* Phosphor Matrix — Raw Monochrome P39 Console Strip */
+.bar.bottom {
+    background: color-mix(in srgb, var(--bg-base) 96%, transparent);
+    border-top: 1px solid var(--accent);
+}
+.bar.bottom .workspaces button.active,
+.bar.bottom .workspace.active {
+    background: var(--accent);
+    color: var(--fg-on-accent);
+    font-weight: 800;
+}

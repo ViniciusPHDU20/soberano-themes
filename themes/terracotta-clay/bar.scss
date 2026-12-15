@@ -1,0 +1,11 @@
+/* Terracotta Clay — Sun-Fired Ceramic Vertical Spine */
+.bar.left {
+    background: color-mix(in srgb, var(--bg-base) 93%, transparent);
+    border-right: 2px solid color-mix(in srgb, var(--accent) 68%, transparent);
+}
+.bar.left .workspaces button.active,
+.bar.left .workspace.active {
+    background: var(--accent);
+    color: var(--fg-on-accent);
+    font-weight: 700;
+}

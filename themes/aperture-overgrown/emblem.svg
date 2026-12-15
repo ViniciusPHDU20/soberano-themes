@@ -1,3 +1,1 @@
-<svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path fill="currentColor" fill-rule="evenodd" d="M12 2 A10 10 0 1 1 2 12 A10 10 0 0 1 12 2 Z M12 4.2 L9.5 8.5 H14.5 L12 4.2 Z M16.8 6.8 L13.8 10.6 L18.5 12.2 L16.8 6.8 Z M18.5 14.5 L14.2 13.6 L15.2 18.2 L18.5 14.5 Z M12 19.8 L14.2 15.5 H9.8 L12 19.8 Z M7.2 17.2 L10.2 13.4 L5.5 11.8 L7.2 17.2 Z M5.5 9.5 L9.8 10.4 L8.8 5.8 L5.5 9.5 Z"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M12 2.4a9.6 9.6 0 1 1 0 19.2 9.6 9.6 0 0 1 0-19.2zm0 2a7.6 7.6 0 1 0 0 15.2 7.6 7.6 0 0 0 0-15.2zm0 1.8l2.5 4.2H9.5zm5.2 3l-2.5 4.3 2.5 4.2zm0 5.6H12l-2.5 4.2zm-5.2 3l-2.5-4.2H4.3zm-5.2-3l2.5-4.3L6.8 6.2zm0-5.6H12l2.5-4.2z"/></svg>

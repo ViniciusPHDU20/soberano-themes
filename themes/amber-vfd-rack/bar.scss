@@ -1,0 +1,12 @@
+/* Amber VFD Rack — Smoked Aluminum Hi-Fi Faceplate */
+.bar.top {
+    background: color-mix(in srgb, var(--bg-base) 96%, transparent);
+    border-bottom: 1px solid color-mix(in srgb, var(--accent) 52%, transparent);
+}
+.bar.top .workspaces button.active,
+.bar.top .workspace.active {
+    background: color-mix(in srgb, var(--accent) 24%, transparent);
+    color: var(--accent);
+    border-bottom: 2px solid var(--accent);
+    font-weight: 800;
+}

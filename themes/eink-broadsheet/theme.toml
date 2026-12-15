@@ -1,0 +1,100 @@
+schema = 1
+slug = "eink-broadsheet"
+name = "E-Ink Broadsheet"
+tagline = "Papel Editorial Carta Claro • Masthead Tipográfico + Fólio 26px na Base"
+author = "ViniciusPHDU20"
+version = "2.0.0"
+min_soberano = "2.1.6"
+tags = ["light", "eink", "editorial", "serif", "minimal"]
+
+base_theme_id = 15
+base_preset = 15
+matugen_scheme = "monochrome"
+matugen_contrast = "0.22"
+matugen_light = true
+anim_profile = "5. Instant-Zero"
+sound_slug = "eink-broadsheet"
+icon_theme = "Papirus-Light"
+cursor_theme = "eink-broadsheet"
+kitty_opacity = "0.98"
+dash_icon = "emblem.svg"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+replace_base_scss = true
+shader = "shader.glsl"
+hud_mode = "eink-folio"
+wayle_location = "top"
+border_size = 1
+rounding = 0
+gaps_in = 4
+gaps_out = 8
+blur = false
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = ["dashboard", "hyprland-workspaces"]
+center = ["clock"]
+right = ["systray", "cpu", "ram", "volume", "network", "notifications"]
+"""
+
+[wayle.bar]
+scale = 0.88
+inset-edge = 0.0
+inset-ends = 0.0
+padding = 0.12
+padding-ends = 0.70
+module-gap = 0.45
+bg = "bg-base"
+background-opacity = 99
+border-location = "bottom"
+border-width = 1
+border-color = "border-subtle"
+shadow = "none"
+rounding = "none"
+button-rounding = "none"
+button-group-rounding = "none"
+button-variant = "basic"
+button-border-location = "none"
+button-border-width = 0
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "SEC. I" }, 2 = { label = "SEC. II" }, 3 = { label = "SEC. III" }, 4 = { label = "SEC. IV" }, 5 = { label = "SEC. V" } }
+
+[wayle.modules.clock]
+format = "%H:%M"
+icon-show = false
+label-show = true
+
+[wayle.modules.volume]
+label-show = false
+
+[wayle.modules.network]
+label-show = false
+
+[wayle.modules.notifications]
+label-show = false
+
+[animation]
+bezier = [0.0, 0.0, 0.2, 1.0]
+speed = 1.6
+win_style = "popin 98%"
+ws_style = "fade"
+
+[ui]
+texture_preset = 27
+shell_bg_alpha = 0.99
+shell_border_alpha = 0.85
+neutral_shell_border = true
+shell_bw = 1
+shell_radius = 0
+card_radius = 0
+control_radius = 0
+pill_radius = 0
+thumb_radius = 0
+font_preset = "caladea"
+title_transform = "none"
+letter_spacing = "0.2px"

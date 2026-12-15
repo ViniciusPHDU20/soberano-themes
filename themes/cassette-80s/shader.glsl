@@ -1,24 +1,20 @@
 #version 300 es
-// Cassette 80s — Warm phosphor halation & analog scanlines
+// Soberano Store — cassette-80s (default_rim)
 precision highp float;
 
 in vec2 v_texcoord;
 uniform sampler2D tex;
 layout(location = 0) out vec4 fragColor;
 
-const vec3 SOBERANO_ACCENT = vec3(0.95, 0.72, 0.34);
-const vec3 SOBERANO_HIGHLIGHT = vec3(1.0, 0.90, 0.72);
+const vec3 SOBERANO_ACCENT = vec3(0.28, 0.68, 0.96);
+const vec3 SOBERANO_HIGHLIGHT = vec3(0.86, 0.93, 1.00);
 
 void main() {
     vec4 src = texture(tex, v_texcoord);
-    vec3 col = src.rgb;
     vec2 res = vec2(textureSize(tex, 0));
     vec2 px = v_texcoord * res;
-    vec2 uv = (v_texcoord - 0.5) * vec2(1.0, 1.32);
-
-    float line = sin(px.y * 1.5) * 0.014;
-    float vig = smoothstep(0.40, 0.90, length(uv));
-    col = mix(col + line * SOBERANO_HIGHLIGHT, col * 0.84 + SOBERANO_ACCENT * 0.05, vig * 0.64);
-
+    float dist = min(min(px.x, res.x - px.x), min(px.y, res.y - px.y));
+    float rim = (1.0 - smoothstep(0.0, 22.0, dist)) * 0.05;
+    vec3 col = mix(src.rgb, src.rgb * 0.96 + SOBERANO_ACCENT * 0.08, rim);
     fragColor = vec4(clamp(col, 0.0, 1.0), src.a);
 }

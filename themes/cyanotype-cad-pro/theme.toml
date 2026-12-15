@@ -1,0 +1,98 @@
+schema = 1
+slug = "cyanotype-cad-pro"
+name = "Cyanotype CAD Pro"
+tagline = "Prancha Cianotipia Engenharia • Selo CAD no Topo (26px) + Mesa Ortográfica na Base"
+author = "ViniciusPHDU20"
+version = "2.0.0"
+min_soberano = "2.1.6"
+tags = ["cad", "cyanotype", "blueprint", "engineering", "orthographic"]
+
+base_theme_id = 16
+base_preset = 19
+matugen_scheme = "vibrant"
+matugen_contrast = "0.18"
+matugen_light = false
+anim_profile = "6. Plotter-Draft"
+sound_slug = "cyanotype-cad-pro"
+icon_theme = "Papirus-Dark"
+cursor_theme = "cyanotype-cad-pro"
+kitty_opacity = "0.94"
+dash_icon = "emblem.svg"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+replace_base_scss = true
+shader = "shader.glsl"
+hud_mode = "cad-schematic"
+wayle_location = "bottom"
+border_size = 1
+rounding = 0
+gaps_in = 4
+gaps_out = 8
+blur = false
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = ["dashboard", "hyprland-workspaces"]
+center = ["clock"]
+right = ["systray", "cpu", "ram", "volume", "network", "notifications"]
+"""
+
+[wayle.bar]
+scale = 0.88
+inset-edge = 0.0
+inset-ends = 0.0
+padding = 0.14
+padding-ends = 0.65
+module-gap = 0.35
+bg = "bg-base"
+background-opacity = 93
+border-location = "top"
+border-width = 1
+border-color = "border-subtle"
+shadow = "none"
+rounding = "none"
+button-rounding = "none"
+button-group-rounding = "none"
+button-variant = "basic"
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "A1" }, 2 = { label = "A2" }, 3 = { label = "B1" }, 4 = { label = "B2" }, 5 = { label = "ISO" } }
+
+[wayle.modules.clock]
+format = "%H:%M"
+icon-show = false
+label-show = true
+
+[wayle.modules.volume]
+label-show = false
+
+[wayle.modules.network]
+label-show = false
+
+[wayle.modules.notifications]
+label-show = false
+
+[animation]
+bezier = [0.12, 0.9, 0.24, 1.0]
+speed = 2.5
+win_style = "slide"
+ws_style = "slide"
+
+[ui]
+texture_preset = 16
+shell_bg_alpha = 0.94
+shell_border_alpha = 0.62
+neutral_shell_border = false
+shell_bw = 1
+shell_radius = 0
+card_radius = 0
+control_radius = 0
+pill_radius = 0
+thumb_radius = 0
+font_preset = "commit-mono"
+title_transform = "uppercase"
+letter_spacing = "0.6px"

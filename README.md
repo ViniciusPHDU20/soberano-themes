@@ -21,30 +21,30 @@ Todo tema deste catálogo segue o contrato em `soberano/docs/THEME-CRAFT-STANDAR
 | `solaris-frame` | **Solaris Frame** | Broadsheet topo + ticker base | `editorial-ticker` | `Gentium Plus` | Harmônica de cristal φ (432 Hz) | `Soberano-SolarisFrame` |
 | `neon-gridline` | **Neon Gridline** | L-Frame Industrial topo + espinha esq | `lframe-rail` | `Hack` | Synth-CAD FM metálico | `Soberano-NeonGridline` |
 
-### Onda 2 · `v3.1.0` (20 Novas Arquiteturas — Universo Valve & Originais, requer Soberano `v2.1.5+`)
+### Onda 2 · `v3.2.0` (20 Arquiteturas Reconstruídas — Materiais Claros, Analógicos & Valve, requer Soberano `v2.1.6+`)
 
-| Slug | Nome | Arquitetura | HUD Cairo | Fonte Exclusiva | Som DSP (10× Opus) | Cursor Exclusivo |
+| Slug | Nome | Polaridade & Material | HUD Cairo | Fonte Exclusiva | Som DSP (10× Opus) | Cursor Exclusivo |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `city17-combine` | **City 17 Combine** | Trilho Overwatch 36px esq + telemetria dir | `combine-citadel` | `Cascadia Code` | Chirp Combine + pulso sub-C17 | `Soberano-City17Combine` |
-| `aperture-overgrown` | **Aperture Sector 7** | Barra oliva 0px topo + placa Câmara 01 base | `aperture-overgrown` | `Atkinson Hyperlegible` | Chime científico Aperture | `Soberano-ApertureOvergrown` |
-| `black-mesa-hev` | **Black Mesa HEV** | Asas split Lambda topo + barra HEV base | `hev-biosuit` | `SpaceMono Nerd Font` | Telemetria HEV Mk.IV (bip/cascata) | `Soberano-BlackMesaHev` |
-| `counter-strike-tactical` | **CS2 Tactical** | Dock tático inferior + radar topo esq | `cs-tactical` | `Montserrat` | Tático seco + pulso de radar | `Soberano-CounterStrikeTactical` |
-| `dota-ancients` | **Dota Ancients** | 3 ilhas topo + orbes Radiant & cartas Dire | `ancient-battle` | `Cormorant Garamond` | Chime arcano + coro épico | `Soberano-DotaAncients` |
-| `mannco-tf2` | **Mann Co. Badlands** | Barra latão base + medidor CP-01 topo | `mannco-brass` | `Ubuntu` | Latão industrial TF2 | `Soberano-ManncoTf2` |
-| `quarantine-l4d2` | **Quarantine Parish** | Rail escuro topo + 4 slots Safe Room base | `saferoom-stash` | `Anonymous Pro` | Rádio/alarme Safe Room | `Soberano-QuarantineL4d2` |
-| `zenith-xen` | **Zenith Xen** | Trilho direito + cristal flutuante esq | `xen-resonance` | `eurofurence` | Ressonância cristalina Xen | `Soberano-ZenithXen` |
-| `ink-notebook` | **Ink Notebook** | Cápsulas sketch sombra dura topo + fichas base | `ink-marginalia` | `Fantasque Sans Mono` | Grafite/papel tátil | `Soberano-InkNotebook` |
-| `cassette-80s` | **Cassette 80s** | Deck direito + carretéis giratórios base | `cassette-deck` | `Mononoki Nerd Font` | Tape wow/flutter FM 80s | `Soberano-Cassette80s` |
-| `cad-blueprint` | **Master CAD Schematic** | Bloco ortogonal base + régua Vernier topo | `cad-schematic` | `Terminess Nerd Font` | Plotter/relé de prancha CAD | `Soberano-CadBlueprint` |
-| `vortex-astro` | **Vortex Observatory** | Asas orbitais topo + astrolábio Kepler dir | `orbital-orrery` | `Linux Libertine` | Harmônica celestial | `Soberano-VortexAstro` |
-| `brutalist-bauhaus` | **Brutalist Bauhaus** | Rail esquerdo 0px + poster geométrico dir | `bauhaus-poster` | `Lato` | Percussão concreto seco | `Soberano-BrutalistBauhaus` |
-| `akira-kaneda` | **Akira Neo-Tokyo** | Dock centralizado base + tacômetro RPM topo esq | `tachometer-arc` | `Fira Mono` | Synth motor turbo Neo-Tokyo | `Soberano-AkiraKaneda` |
-| `valkyrie-nord` | **Valkyrie Basalt** | Ilha topo centralizada + monólito rúnico esq | `runic-monolith` | `Inconsolata` | Ressonância nórdica/aço | `Soberano-ValkyrieNord` |
-| `amber-oscilloscope` | **Amber Oscilloscope** | Barra lab chanfrada topo + CRT Lissajous dir | `crt-waveform` | `Open Sans` | Oscilador analógico fósforo | `Soberano-AmberOscilloscope` |
-| `botanical-herbarium` | **Botanical Herbarium** | Pílula orgânica base + arco Art-Nouveau dir | `herbarium-arch` | `Nunito` | Harpa botânica leve | `Soberano-BotanicalHerbarium` |
-| `magma-foundry` | **Magma Foundry** | Coluna basalto esq + medidor lingotes topo dir | `foundry-crucible` | `Roboto` | Bigorna/brasa industrial | `Soberano-MagmaFoundry` |
-| `arctic-sonar` | **Arctic Hydrophone** | Ponte split topo + cascata hidrofone base | `hydrophone-strip` | `Source Sans 3` | Sonar abissal / gelo | `Soberano-ArcticSonar` |
-| `velvet-vinyl` | **Velvet Vinyl Lounge** | Console Hi-Fi base + toca-discos 33⅓ topo esq | `vinyl-plinth` | `Source Serif 4` | Válvula quente + vinil lo-fi | `Soberano-VelvetVinyl` |
+| `yamanote-shinjuku` | **Yamanote Shinjuku** | Claro · Esmalte branco 2px + faixa JR 42px | `yamanote-station` | `IPAexGothic` | Sinos de estação ferroviária JR | `Soberano-YamanoteShinjuku` |
+| `ruled-looseleaf` | **Ruled Looseleaf** | Claro · Papel pautado + margem carmim | `ruled-marginalia` | `iMWritingDuo Nerd Font` | Folhear papel + marimba seca | `Soberano-RuledLooseleaf` |
+| `teenage-field` | **Teenage Field** | Claro · Alumínio OP-1 + escopo OLED | `op1-scope` | `GeistMono Nerd Font` | Click encoder + síntese OP-1 | `Soberano-TeenageField` |
+| `eink-broadsheet` | **E-Ink Broadsheet** | Claro · Jornal Carta 1px + fólio 26px | `eink-folio` | `Caladea` | Batida mecânica de tipo tipográfico | `Soberano-EinkBroadsheet` |
+| `celadon-porcelain` | **Celadon Porcelain** | Claro · Porcelana jade + carimbo hanco | `celadon-seal` | `Junicode` | Tigela cerâmica ressonante | `Soberano-CeladonPorcelain` |
+| `alpine-sunlit` | **Alpine Sunlit** | Claro · Granito suíço + bússola esquerda | `alpine-compass` | `Overpass` | Sino alpino + transiente cristalino | `Soberano-AlpineSunlit` |
+| `acrylic-studio-clean` | **Acrylic Studio Clean** | Claro · Acrílico fosco + anéis finos | `acrylic-rings` | `VictorMono Nerd Font` | Gota cristalina em acrílico | `Soberano-AcrylicStudioClean` |
+| `city17-combine` | **City 17 Citadel** | Escuro · Concreto Overwatch + tag | `combine-citadel` | `IBM Plex Mono` | Chirp metálico Combine | `Soberano-City17Combine` |
+| `aperture-overgrown` | **Aperture Overgrown** | Escuro · Laje oliva Portal 2 + placa | `aperture-overgrown` | `Arimo Nerd Font` | Chime científico + trava pneumática | `Soberano-ApertureOvergrown` |
+| `black-mesa-hev` | **Black Mesa HEV** | Escuro · Asas Lambda + barras HEV Mk.IV | `hev-biosuit` | `3270 Nerd Font` | Bipe HEV triplo + pulso Geiger | `Soberano-BlackMesaHev` |
+| `counter-strike-tactical` | **Counter-Strike Tactical** | Escuro · Dock A/B/MID + retícula radar | `cs-tactical` | `0xProto Nerd Font` | Trava tática + ping de radar | `Soberano-CsTactical` |
+| `dota-ancients` | **Dota Ancients** | Escuro · 3 ilhas + orbes Radiant/Dire | `ancient-battle` | `Charis` | Trompa grave + acorde cristalino | `Soberano-DotaAncients` |
+| `mannco-tf2` | **Mann Co. TF2** | Escuro · Latão Badlands + manômetro PSI | `mannco-brass` | `Carlito` | Apito a vapor + bigorna | `Soberano-ManncoTf2` |
+| `cassette-80s` | **Cassette Deck 80s** | Escuro · Console direito + fita VU 28px | `cassette-deck` | `BigBlueTerm437 Nerd Font` | Coro Juno analógico + trava fita | `Soberano-Cassette80s` |
+| `cyanotype-cad-pro` | **Cyanotype CAD Pro** | Escuro · Prancha cianotipia + selo topo | `cad-schematic` | `CommitMono Nerd Font` | Compasso CAD + plotter | `Soberano-CyanotypeCadPro` |
+| `amber-vfd-rack` | **Amber VFD Rack** | Escuro · Vidro fumê + analisador VFD 28px | `vfd-spectrum` | `Hasklug Nerd Font` | Sino de filamento + relé a vácuo | `Soberano-AmberVfdRack` |
+| `copper-astrolabe` | **Copper Astrolabe** | Escuro · Cobre verdigris + astrolábio | `copper-astrolabe` | `Hurmit Nerd Font` | Escapamento + sino de bronze | `Soberano-CopperAstrolabe` |
+| `phosphor-matrix` | **Phosphor P39 Matrix** | Escuro · CRT P39 sem caixa + traço XY | `phosphor-matrix` | `D2KodingLigature Nerd Font` | Varredura vetorial P39 | `Soberano-PhosphorMatrix` |
+| `terracotta-clay` | **Terracotta Clay** | Escuro · Argila fosca + gnômon solar | `terracotta-sundial` | `Monaspace Argon` | Percussão vaso terracota udu | `Soberano-TerracottaClay` |
+| `arctic-sonar` | **Arctic Hydrophone** | Escuro · Ilhas glaciais + fita hidrofone | `hydrophone-strip` | `GoMono Nerd Font` | Ping hidrofone sub-glacial | `Soberano-ArcticSonar` |
 
 ## Uso via CLI
 

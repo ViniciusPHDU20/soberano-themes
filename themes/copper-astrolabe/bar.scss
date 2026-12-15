@@ -1,0 +1,18 @@
+/* Copper Astrolabe — Split Oxidized Verdigris Wings */
+.bar.top {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+.bar.top .astro-wing-l,
+.bar.top .astro-wing-r {
+    background: color-mix(in srgb, var(--bg-base) 90%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 56%, transparent);
+    padding: 3px 12px;
+}
+.bar.top .workspaces button.active,
+.bar.top .workspace.active {
+    background: var(--accent);
+    color: var(--fg-on-accent);
+    font-weight: 700;
+}

@@ -1,0 +1,99 @@
+schema = 1
+slug = "copper-astrolabe"
+name = "Copper Astrolabe"
+tagline = "Cobre Verdigris & Latão Gravado • Asas Split no Topo + Quadrante Sideral no Desktop"
+author = "ViniciusPHDU20"
+version = "2.0.0"
+min_soberano = "2.1.6"
+tags = ["copper", "verdigris", "astrolabe", "brass", "horology"]
+
+base_theme_id = 19
+base_preset = 22
+matugen_scheme = "fidelity"
+matugen_contrast = "0.14"
+matugen_light = false
+anim_profile = "9. Horology-Tick"
+sound_slug = "copper-astrolabe"
+icon_theme = "Papirus-Dark"
+cursor_theme = "copper-astrolabe"
+kitty_opacity = "0.91"
+dash_icon = "emblem.svg"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+replace_base_scss = true
+shader = "shader.glsl"
+hud_mode = "copper-astrolabe"
+wayle_location = "top"
+border_size = 2
+rounding = 6
+gaps_in = 6
+gaps_out = 10
+blur = true
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = [{ name = "astro-wing-l", modules = ["dashboard", "hyprland-workspaces"] }]
+center = []
+right = ["systray", { name = "astro-wing-r", modules = ["clock", "volume", "network", "notifications"] }]
+"""
+
+[wayle.bar]
+scale = 0.88
+inset-edge = 0.45
+inset-ends = 0.70
+padding = 0.14
+padding-ends = 0.25
+module-gap = 0.35
+bg = "transparent"
+background-opacity = 0
+border-location = "none"
+border-width = 0
+shadow = "none"
+rounding = "none"
+button-rounding = "sm"
+button-group-rounding = "sm"
+button-variant = "basic"
+button-group-background = "bg-base"
+button-group-opacity = 90
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "♈" }, 2 = { label = "♉" }, 3 = { label = "♊" }, 4 = { label = "♋" }, 5 = { label = "♌" } }
+
+[wayle.modules.clock]
+format = "%H:%M"
+icon-show = false
+label-show = true
+
+[wayle.modules.volume]
+label-show = false
+
+[wayle.modules.network]
+label-show = false
+
+[wayle.modules.notifications]
+label-show = false
+
+[animation]
+bezier = [0.24, 0.88, 0.34, 1.0]
+speed = 3.2
+win_style = "popin 88%"
+ws_style = "slidefade 14%"
+
+[ui]
+texture_preset = 31
+shell_bg_alpha = 0.93
+shell_border_alpha = 0.62
+neutral_shell_border = false
+shell_bw = 1
+shell_radius = 6
+card_radius = 6
+control_radius = 6
+pill_radius = 6
+thumb_radius = 6
+font_preset = "hermit"
+title_transform = "uppercase"
+letter_spacing = "0.6px"

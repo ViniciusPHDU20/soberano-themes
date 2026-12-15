@@ -1,0 +1,16 @@
+/* Cyanotype CAD Pro — Precision Orthographic Drafting Rail */
+.bar.bottom {
+    background: color-mix(in srgb, var(--bg-base) 94%, transparent);
+    border-top: 1px solid color-mix(in srgb, var(--fg-default) 56%, transparent);
+}
+.bar.bottom .module {
+    border-right: 1px solid color-mix(in srgb, var(--fg-default) 18%, transparent);
+    padding: 0 8px;
+}
+.bar.bottom .workspaces button.active,
+.bar.bottom .workspace.active {
+    background: color-mix(in srgb, var(--accent) 28%, transparent);
+    border-top: 2px solid var(--fg-default);
+    color: var(--fg-default);
+    font-weight: 700;
+}

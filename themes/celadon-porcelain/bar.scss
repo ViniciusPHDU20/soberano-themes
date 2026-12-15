@@ -1,0 +1,20 @@
+/* Celadon Porcelain — Glazed Song Ceramic Capsules */
+.bar.bottom {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+.bar.bottom .celadon-seal,
+.bar.bottom .celadon-kiln,
+.bar.bottom .celadon-tray {
+    background: color-mix(in srgb, var(--bg-base) 92%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 42%, transparent);
+    box-shadow: 0 4px 14px color-mix(in srgb, var(--fg-default) 8%, transparent);
+    padding: 3px 12px;
+}
+.bar.bottom .workspaces button.active,
+.bar.bottom .workspace.active {
+    background: var(--accent);
+    color: var(--fg-on-accent);
+    font-weight: 700;
+}

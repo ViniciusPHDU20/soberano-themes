@@ -1,0 +1,98 @@
+schema = 1
+slug = "terracotta-clay"
+name = "Terracotta Clay"
+tagline = "Argila Terracota Fosca • Coluna Cerâmica na Esquerda + Relógio Solar Gnômon"
+author = "ViniciusPHDU20"
+version = "2.0.0"
+min_soberano = "2.1.6"
+tags = ["terracotta", "clay", "architectural", "matte", "warm"]
+
+base_theme_id = 21
+base_preset = 14
+matugen_scheme = "fidelity"
+matugen_contrast = "0.10"
+matugen_light = false
+anim_profile = "4. Cozy-Cinematic"
+sound_slug = "terracotta-clay"
+icon_theme = "Papirus-Dark"
+cursor_theme = "terracotta-clay"
+kitty_opacity = "0.93"
+dash_icon = "emblem.svg"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+replace_base_scss = true
+shader = "shader.glsl"
+hud_mode = "terracotta-sundial"
+wayle_location = "left"
+border_size = 2
+rounding = 6
+gaps_in = 7
+gaps_out = 12
+blur = false
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = ["dashboard", "hyprland-workspaces"]
+center = ["clock"]
+right = ["systray", "volume", "network", "notifications"]
+"""
+
+[wayle.bar]
+scale = 0.86
+inset-edge = 0.40
+inset-ends = 0.65
+padding = 0.16
+padding-ends = 0.35
+module-gap = 0.32
+bg = "bg-base"
+background-opacity = 93
+border-location = "right"
+border-width = 2
+border-color = "border-subtle"
+shadow = "none"
+rounding = "md"
+button-rounding = "sm"
+button-group-rounding = "sm"
+button-variant = "basic"
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "SOL" }, 2 = { label = "TER" }, 3 = { label = "ARC" }, 4 = { label = "KILN" }, 5 = { label = "VES" } }
+
+[wayle.modules.clock]
+format = "%H:%M"
+icon-show = false
+label-show = true
+
+[wayle.modules.volume]
+label-show = false
+
+[wayle.modules.network]
+label-show = false
+
+[wayle.modules.notifications]
+label-show = false
+
+[animation]
+bezier = [0.22, 0.72, 0.3, 1.0]
+speed = 3.4
+win_style = "popin 88%"
+ws_style = "slidevert"
+
+[ui]
+texture_preset = 32
+shell_bg_alpha = 0.94
+shell_border_alpha = 0.56
+neutral_shell_border = false
+shell_bw = 1
+shell_radius = 6
+card_radius = 6
+control_radius = 6
+pill_radius = 6
+thumb_radius = 6
+font_preset = "monaspace"
+title_transform = "none"
+letter_spacing = "0.4px"

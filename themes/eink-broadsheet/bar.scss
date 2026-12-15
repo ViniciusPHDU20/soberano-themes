@@ -1,0 +1,12 @@
+/* E-Ink Broadsheet — Pure Newspaper Typography, Zero Neon */
+.bar.top {
+    background: var(--bg-base);
+    border-bottom: 1px solid var(--fg-default);
+    box-shadow: inset 0 -3px 0 0 color-mix(in srgb, var(--fg-default) 16%, transparent);
+}
+.bar.top .workspaces button.active,
+.bar.top .workspace.active {
+    border-bottom: 2px solid var(--fg-default);
+    color: var(--fg-default);
+    font-weight: 800;
+}

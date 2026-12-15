@@ -1,13 +1,13 @@
-/* Cassette 80s — Retro Warm Amber Right Vertical Deck */
+/* Cassette 80s — Right Tactile Analog Transport Deck */
 .bar.right {
-    background: color-mix(in srgb, var(--bg-base) 90%, transparent);
-    border: 2px solid color-mix(in srgb, var(--accent) 68%, transparent);
-    box-shadow: -6px 0 20px rgba(0, 0, 0, 0.48);
+    background: color-mix(in srgb, var(--bg-base) 93%, transparent);
+    border-left: 2px solid var(--accent);
 }
-.bar.right .workspace {
-    border: 1px solid color-mix(in srgb, var(--accent) 26%, transparent);
+.bar.right .workspaces button {
+    border: 1px solid color-mix(in srgb, var(--fg-default) 22%, transparent);
     margin: 2px 0;
 }
+.bar.right .workspaces button.active,
 .bar.right .workspace.active {
     background: var(--accent);
     color: var(--fg-on-accent);
