@@ -3,7 +3,7 @@ slug = "arctic-sonar"
 name = "Arctic Hydrophone"
 tagline = "Abismo Polar Sub-Glacial • Ilhas Glaciais no Topo + Fita Hidrofone Contínua na Base"
 author = "ViniciusPHDU20"
-version = "2.0.0"
+version = "2.0.1"
 min_soberano = "2.1.6"
 tags = ["arctic", "sonar", "hydrophone", "glacial", "ocean"]
 
@@ -36,7 +36,7 @@ monitor = "*"
 show = true
 left = [{ name = "ice-wing-l", modules = ["dashboard", "hyprland-workspaces"] }]
 center = []
-right = ["systray", { name = "ice-wing-r", modules = ["clock", "volume", "network", "notifications"] }]
+right = ["systray", { name = "ice-wing-r", modules = ["clock", "volume", "network", "custom-updates", "notifications"] }]
 """
 
 [wayle.bar]

@@ -3,7 +3,7 @@ slug = "solaris-frame"
 name = "Solaris Frame"
 tagline = "Broadsheet Editorial • Cabeçalho Serifado no Topo + Ticker Dual-Sparkline na Base"
 author = "ViniciusPHDU20"
-version = "3.0.0"
+version = "3.0.1"
 tags = ["editorial", "sparkline", "masthead", "eclipse"]
 
 base_theme_id = 19
@@ -34,7 +34,7 @@ monitor = "*"
 show = true
 left = []
 center = [
-    { name = "solaris-masthead", modules = ["dashboard", "hyprland-workspaces", "clock", "volume", "notifications"] }
+    { name = "solaris-masthead", modules = ["dashboard", "hyprland-workspaces", "clock", "volume", "custom-updates", "notifications"] }
 ]
 right = ["systray"]
 """

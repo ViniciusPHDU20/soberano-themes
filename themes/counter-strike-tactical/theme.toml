@@ -3,7 +3,7 @@ slug = "counter-strike-tactical"
 name = "Counter-Strike Tactical"
 tagline = "Radar Tático Mirage (CS2) • Dock A/B/MID na Base + Retícula Azimute no Topo"
 author = "ViniciusPHDU20"
-version = "2.0.0"
+version = "2.0.1"
 min_soberano = "2.1.6"
 tags = ["valve", "cs2", "tactical", "radar", "hud"]
 
@@ -35,7 +35,7 @@ wayle_layout = """
 monitor = "*"
 show = true
 left = []
-center = [{ name = "cs-dock", modules = ["dashboard", "hyprland-workspaces", "clock", "volume", "network", "notifications"] }]
+center = [{ name = "cs-dock", modules = ["dashboard", "hyprland-workspaces", "clock", "volume", "network", "custom-updates", "notifications"] }]
 right = ["systray"]
 """
 

@@ -3,7 +3,7 @@ slug = "cassette-80s"
 name = "Cassette Deck 80s"
 tagline = "Ponte Noturna & Deck Mecânico • Console Tátil na Direita + Fita VU Exclusiva na Base"
 author = "ViniciusPHDU20"
-version = "2.0.0"
+version = "2.0.1"
 min_soberano = "2.1.6"
 tags = ["cassette", "analog", "80s", "retro", "vertical"]
 
@@ -36,7 +36,7 @@ monitor = "*"
 show = true
 left = ["dashboard", "hyprland-workspaces"]
 center = ["clock"]
-right = ["systray", "volume", "network", "notifications"]
+right = ["systray", "volume", "network", "custom-updates", "notifications"]
 """
 
 [wayle.bar]

@@ -3,7 +3,7 @@ slug = "acrylic-studio-clean"
 name = "Acrylic Studio Clean"
 tagline = "Vidro Acrílico Fosco Claro • Ilha Translúcida no Topo + Anéis Finos no Desktop"
 author = "ViniciusPHDU20"
-version = "2.0.0"
+version = "2.0.1"
 min_soberano = "2.1.6"
 tags = ["light", "acrylic", "glass", "minimal", "daylight"]
 
@@ -35,7 +35,7 @@ wayle_layout = """
 monitor = "*"
 show = true
 left = []
-center = [{ name = "acrylic-pill", modules = ["dashboard", "hyprland-workspaces", "clock", "volume", "network", "notifications"] }]
+center = [{ name = "acrylic-pill", modules = ["dashboard", "hyprland-workspaces", "clock", "volume", "network", "custom-updates", "notifications"] }]
 right = ["systray"]
 """
 

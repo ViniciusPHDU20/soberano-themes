@@ -6,7 +6,7 @@ Catálogo oficial de temas **100% originais em todas as camadas** sob demanda pa
 
 Todo tema deste catálogo segue o contrato em `soberano/docs/THEME-CRAFT-STANDARD.md`:
 - **Zero asset reaproveitado**: layout Wayle próprio, `bar.scss` standalone, `hud_mode` Cairo exclusivo, wallpaper 16:9 inédito, shader `#version 300 es` adaptativo, pack de **10 sons DSP em Opus próprio** (`sounds/*.opus`), **cursor vetorial exclusivo** (`Hyprcursor` + `Xcursor`), **emblema SVG próprio** (`emblem.svg`), **curva de animação declarativa** (`[animation]`) e **família tipográfica exclusiva** (48/48 fontes distintas entre os 23 temas nativos e os 25 temas da Loja).
-- **100% adaptável ao wallpaper**: zero hex hardcoded em `bar.scss`, shader com `SOBERANO_ACCENT` / `SOBERANO_HIGHLIGHT`, HUD Cairo recarregando `~/.config/gtk-4.0/colors.css` ao vivo e seção `[ui]` completa.
+- **100% adaptável ao wallpaper**: zero hex hardcoded em `bar.scss`, shader com `SOBERANO_ACCENT` / `SOBERANO_HIGHLIGHT`, HUD Cairo recarregando `~/.config/gtk-4.0/colors.css` ao vivo, seção `[ui]` completa e botão discreto `custom-updates` integrado em todos os 25 temas do catálogo (`v3.2.1`).
 - **Verificação estrita**: pacotes `.tar.zst` determinísticos com SHA-256 no `registry.json`, bloqueio contra execução de shell em `[wayle.modules.*]`/`[animation]` e teste real em VM Arch limpa com inspeção visual 1920×1080.
 
 ## Catálogo Atual (25 Arquiteturas 100% Originais)

@@ -3,7 +3,7 @@ slug = "teenage-field"
 name = "Teenage Field"
 tagline = "Alumínio Anodizado OP-1 Claro • Teclas Táteis na Base + Escopo OLED no Topo Direito"
 author = "ViniciusPHDU20"
-version = "2.0.0"
+version = "2.0.1"
 min_soberano = "2.1.6"
 tags = ["light", "op1", "hardware", "audio", "industrial"]
 
@@ -36,7 +36,7 @@ monitor = "*"
 show = true
 left = [{ name = "op-keys", modules = ["dashboard", "hyprland-workspaces"] }]
 center = [{ name = "op-clock", modules = ["clock", "media"] }]
-right = ["systray", { name = "op-io", modules = ["volume", "network", "notifications"] }]
+right = ["systray", { name = "op-io", modules = ["volume", "network", "custom-updates", "notifications"] }]
 """
 
 [wayle.bar]

@@ -3,7 +3,7 @@ slug = "black-mesa-hev"
 name = "Black Mesa HEV"
 tagline = "Setor C (Half-Life 1) • Asas Lambda no Topo + Medidor HEV Âmbar na Base Esquerda"
 author = "ViniciusPHDU20"
-version = "2.0.0"
+version = "2.0.1"
 min_soberano = "2.1.6"
 tags = ["valve", "halflife", "hev", "amber", "lambda"]
 
@@ -36,7 +36,7 @@ monitor = "*"
 show = true
 left = [{ name = "hev-wing-l", modules = ["dashboard", "hyprland-workspaces"] }]
 center = []
-right = ["systray", { name = "hev-wing-r", modules = ["clock", "volume", "network", "notifications"] }]
+right = ["systray", { name = "hev-wing-r", modules = ["clock", "volume", "network", "custom-updates", "notifications"] }]
 """
 
 [wayle.bar]
