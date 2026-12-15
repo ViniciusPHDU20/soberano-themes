@@ -1,0 +1,93 @@
+schema = 1
+slug = "amber-oscilloscope"
+name = "Amber Oscilloscope"
+tagline = "Barra Lab Vetorial no Topo + Osciloscópio XY Fósforo ao Vivo na Base Direita"
+author = "ViniciusPHDU20"
+version = "1.0.0"
+min_soberano = "2.1.5"
+tags = ["oscilloscope", "amber", "crt", "lissajous"]
+
+base_theme_id = 12
+base_preset = 6
+matugen_scheme = "fidelity"
+matugen_contrast = "0.12"
+anim_profile = "4. Retro-Snap"
+sound_slug = "amber-oscilloscope"
+icon_theme = "Papirus-Dark"
+cursor_theme = "amber-oscilloscope"
+kitty_opacity = "0.92"
+dash_icon = "emblem.svg"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+replace_base_scss = true
+shader = "shader.glsl"
+hud_mode = "crt-waveform"
+wayle_location = "top"
+border_size = 2
+rounding = 6
+gaps_in = 4
+gaps_out = 8
+blur = true
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = ["dashboard", "hyprland-workspaces", "window-title"]
+center = []
+right = ["systray", { name = "crt-lab", modules = ["cpu", "ram", "volume", "clock", "notifications"] }]
+"""
+
+[wayle.bar]
+scale = 0.90
+inset-edge = 0.35
+inset-ends = 0.65
+padding = 0.14
+padding-ends = 0.35
+module-gap = 0.36
+bg = "bg-base"
+background-opacity = 90
+border-location = "all"
+border-width = 1
+border-color = "border-accent"
+shadow = "none"
+rounding = "md"
+button-rounding = "sm"
+button-group-rounding = "sm"
+button-variant = "basic"
+button-border-location = "none"
+button-border-width = 0
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "CH1" }, 2 = { label = "CH2" }, 3 = { label = "CH3" }, 4 = { label = "CH4" }, 5 = { label = "CH5" }, 6 = { label = "6" }, 7 = { label = "7" }, 8 = { label = "8" }, 9 = { label = "9" } }
+
+[wayle.modules.clock]
+format = "%H:%M:%S"
+icon-show = true
+label-show = true
+
+[wayle.modules.volume]
+label-show = true
+
+[animation]
+bezier = [0.16, 0.94, 0.22, 1.0]
+speed = 2.6
+win_style = "popin 85%"
+ws_style = "slide"
+
+[ui]
+texture_preset = 12
+shell_bg_alpha = 0.93
+shell_border_alpha = 0.66
+shell_bw = 2
+shell_radius = 6
+card_radius = 6
+control_radius = 4
+pill_radius = 4
+thumb_radius = 4
+title_transform = "uppercase"
+letter_spacing = "0.70px"
+studio_title = "CRT LAB // PHOSPHOR XY"
+font_preset = "open-sans"

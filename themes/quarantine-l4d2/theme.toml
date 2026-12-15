@@ -1,0 +1,93 @@
+schema = 1
+slug = "quarantine-l4d2"
+name = "Quarantine Parish"
+tagline = "Topo Stencil Minimalista + Deck 4-Cartões de Sinais Vitais & Pulso EKG na Base (L4D2)"
+author = "ViniciusPHDU20"
+version = "1.0.0"
+min_soberano = "2.1.5"
+tags = ["valve", "l4d2", "saferoom", "ekg"]
+
+base_theme_id = 15
+base_preset = 6
+matugen_scheme = "fidelity"
+matugen_contrast = "0.10"
+anim_profile = "5. Noir-Fade"
+sound_slug = "quarantine-l4d2"
+icon_theme = "Papirus-Dark"
+cursor_theme = "quarantine-l4d2"
+kitty_opacity = "0.90"
+dash_icon = "emblem.svg"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+replace_base_scss = true
+shader = "shader.glsl"
+hud_mode = "saferoom-stash"
+wayle_location = "top"
+border_size = 1
+rounding = 0
+gaps_in = 4
+gaps_out = 8
+blur = true
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = ["dashboard", "hyprland-workspaces"]
+center = ["window-title"]
+right = ["systray", "volume", "network", "clock", "notifications"]
+"""
+
+[wayle.bar]
+scale = 0.88
+inset-edge = 0.0
+inset-ends = 0.0
+padding = 0.12
+padding-ends = 0.45
+module-gap = 0.35
+bg = "bg-base"
+background-opacity = 88
+border-location = "bottom"
+border-width = 1
+border-color = "border-accent"
+shadow = "none"
+rounding = "none"
+button-rounding = "none"
+button-group-rounding = "none"
+button-variant = "basic"
+button-border-location = "none"
+button-border-width = 0
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "underline"
+workspace-map = { 1 = { label = "1" }, 2 = { label = "2" }, 3 = { label = "3" }, 4 = { label = "4" }, 5 = { label = "5" }, 6 = { label = "6" }, 7 = { label = "7" }, 8 = { label = "8" }, 9 = { label = "9" } }
+
+[wayle.modules.clock]
+format = "%H:%M:%S"
+icon-show = true
+label-show = true
+
+[wayle.modules.volume]
+label-show = true
+
+[animation]
+bezier = [0.28, 0.0, 0.22, 1.0]
+speed = 3.5
+win_style = "popin 86%"
+ws_style = "slidefade 14%"
+
+[ui]
+texture_preset = 15
+shell_bg_alpha = 0.94
+shell_border_alpha = 0.56
+shell_bw = 1
+shell_radius = 0
+card_radius = 2
+control_radius = 0
+pill_radius = 0
+thumb_radius = 0
+title_transform = "uppercase"
+letter_spacing = "0.75px"
+studio_title = "PARISH // SAFEROOM HUD"
+font_preset = "anonymous"

@@ -1,0 +1,16 @@
+/* Valkyrie Basalt — Minimalist Top Nordic Capsule */
+.bar.top {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+.bar.top #valk-notch {
+    background: color-mix(in srgb, var(--bg-base) 88%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 44%, transparent);
+    border-radius: 10px;
+    padding: 2px 12px;
+}
+.bar.top .workspace.active {
+    background: color-mix(in srgb, var(--accent) 26%, transparent);
+    font-weight: 700;
+}

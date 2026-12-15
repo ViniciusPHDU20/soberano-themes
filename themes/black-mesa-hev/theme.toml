@@ -1,0 +1,102 @@
+schema = 1
+slug = "black-mesa-hev"
+name = "Black Mesa HEV"
+tagline = "Asas Superiores Black Mesa • Cápsulas Split no Topo + Medidor Bio-Suit HEV Mk.IV (Half-Life)"
+author = "ViniciusPHDU20"
+version = "1.0.0"
+min_soberano = "2.1.5"
+tags = ["valve", "half-life", "hev", "lambda"]
+
+base_theme_id = 6
+base_preset = 18
+matugen_scheme = "vibrant"
+matugen_contrast = "0.14"
+anim_profile = "1. Fast-Snappy"
+sound_slug = "black-mesa-hev"
+icon_theme = "Papirus-Dark"
+cursor_theme = "black-mesa-hev"
+kitty_opacity = "0.90"
+dash_icon = "emblem.svg"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+replace_base_scss = true
+shader = "shader.glsl"
+hud_mode = "hev-biosuit"
+wayle_location = "top"
+border_size = 2
+rounding = 2
+gaps_in = 4
+gaps_out = 8
+blur = true
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = [{ name = "hev-tl", modules = ["dashboard", "hyprland-workspaces", "window-title"] }]
+center = []
+right = ["systray", { name = "hev-tr", modules = ["netstat", "volume", "clock", "notifications"] }]
+"""
+
+[wayle.bar]
+scale = 0.90
+inset-edge = 0.55
+inset-ends = 0.70
+padding = 0.14
+padding-ends = 0.25
+module-gap = 0.45
+bg = "transparent"
+background-opacity = 0
+border-location = "none"
+border-width = 0
+shadow = "none"
+rounding = "none"
+button-rounding = "sm"
+button-group-rounding = "sm"
+button-variant = "basic"
+button-border-location = "none"
+button-border-width = 0
+button-group-background = "bg-base"
+button-group-opacity = 88
+button-group-border-location = "all"
+button-group-border-width = 1
+button-group-border-color = "border-accent"
+button-group-padding = 0.20
+button-group-module-gap = 0.35
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "underline"
+workspace-map = { 1 = { label = "λ1" }, 2 = { label = "λ2" }, 3 = { label = "λ3" }, 4 = { label = "λ4" }, 5 = { label = "λ5" }, 6 = { label = "λ6" }, 7 = { label = "λ7" }, 8 = { label = "λ8" }, 9 = { label = "λ9" } }
+
+[wayle.modules.clock]
+format = "%H:%M:%S"
+icon-show = true
+label-show = true
+
+[wayle.modules.volume]
+label-show = true
+
+[wayle.modules.notifications]
+label-show = true
+
+[animation]
+bezier = [0.08, 0.95, 0.16, 1.0]
+speed = 2.4
+win_style = "popin 84%"
+ws_style = "slide"
+
+[ui]
+texture_preset = 6
+shell_bg_alpha = 0.92
+shell_border_alpha = 0.74
+shell_bw = 2
+shell_radius = 2
+card_radius = 2
+control_radius = 2
+pill_radius = 2
+thumb_radius = 2
+title_transform = "uppercase"
+letter_spacing = "0.80px"
+studio_title = "BLACK MESA // HEV MK.IV"
+font_preset = "space-mono"

@@ -1,0 +1,100 @@
+schema = 1
+slug = "mannco-tf2"
+name = "Mann Co. Badlands"
+tagline = "Barra Rebitada Vintage na Base + Selo Control Point & Intel no Topo (Team Fortress 2)"
+author = "ViniciusPHDU20"
+version = "1.0.0"
+min_soberano = "2.1.5"
+tags = ["valve", "tf2", "vintage", "brass"]
+
+base_theme_id = 12
+base_preset = 12
+matugen_scheme = "tonal-spot"
+matugen_contrast = "0.08"
+anim_profile = "4. Retro-Snap"
+sound_slug = "mannco-tf2"
+icon_theme = "Papirus-Dark"
+cursor_theme = "mannco-tf2"
+kitty_opacity = "0.93"
+dash_icon = "emblem.svg"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+replace_base_scss = true
+shader = "shader.glsl"
+hud_mode = "mannco-brass"
+wayle_location = "bottom"
+border_size = 2
+rounding = 4
+gaps_in = 5
+gaps_out = 10
+blur = true
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = ["dashboard", "hyprland-workspaces", "window-title"]
+center = []
+right = [{ name = "mc-brass", modules = ["cpu", "ram", "volume", "network", "clock", "notifications"] }, "systray"]
+"""
+
+[wayle.bar]
+scale = 0.92
+inset-edge = 0.0
+inset-ends = 0.0
+padding = 0.16
+padding-ends = 0.45
+module-gap = 0.35
+bg = "bg-base"
+background-opacity = 92
+border-location = "top"
+border-width = 2
+border-color = "border-accent"
+shadow = "none"
+rounding = "none"
+button-rounding = "sm"
+button-group-rounding = "sm"
+button-variant = "basic"
+button-border-location = "none"
+button-border-width = 0
+button-group-background = "bg-surface"
+button-group-opacity = 86
+button-group-border-location = "all"
+button-group-border-width = 1
+button-group-border-color = "border-accent"
+button-group-padding = 0.18
+button-group-module-gap = 0.34
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "CP1" }, 2 = { label = "CP2" }, 3 = { label = "CP3" }, 4 = { label = "CP4" }, 5 = { label = "CP5" }, 6 = { label = "6" }, 7 = { label = "7" }, 8 = { label = "8" }, 9 = { label = "9" } }
+
+[wayle.modules.clock]
+format = "%H:%M"
+icon-show = true
+label-show = true
+
+[wayle.modules.volume]
+label-show = true
+
+[animation]
+bezier = [0.22, 1.0, 0.36, 1.0]
+speed = 2.8
+win_style = "slide bottom"
+ws_style = "slide"
+
+[ui]
+texture_preset = 12
+shell_bg_alpha = 0.94
+shell_border_alpha = 0.66
+shell_bw = 2
+shell_radius = 4
+card_radius = 3
+control_radius = 3
+pill_radius = 3
+thumb_radius = 3
+title_transform = "uppercase"
+letter_spacing = "0.60px"
+studio_title = "MANN CO. // BADLANDS"
+font_preset = "ubuntu"

@@ -1,0 +1,97 @@
+schema = 1
+slug = "city17-combine"
+name = "City 17 Combine"
+tagline = "Trilho Combine Overwatch • Barra Vertical Esquerda 44px + Telemetria Overwatch Direita (HL2)"
+author = "ViniciusPHDU20"
+version = "1.0.0"
+min_soberano = "2.1.5"
+tags = ["valve", "hl2", "combine", "vertical-left"]
+
+base_theme_id = 19
+base_preset = 19
+matugen_scheme = "tonal-spot"
+matugen_contrast = "0.10"
+anim_profile = "1. Fast-Snappy"
+sound_slug = "city17-combine"
+icon_theme = "Papirus-Dark"
+cursor_theme = "city17-combine"
+kitty_opacity = "0.91"
+dash_icon = "emblem.svg"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+replace_base_scss = true
+shader = "shader.glsl"
+hud_mode = "combine-citadel"
+wayle_location = "left"
+border_size = 1
+rounding = 0
+gaps_in = 4
+gaps_out = 8
+blur = true
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = ["dashboard", "hyprland-workspaces"]
+center = []
+right = ["systray", "volume", "network", "notifications"]
+"""
+
+[wayle.bar]
+scale = 0.84
+inset-edge = 0.40
+inset-ends = 0.65
+padding = 0.14
+padding-ends = 0.30
+module-gap = 0.25
+bg = "bg-base"
+background-opacity = 82
+border-location = "right"
+border-width = 1
+border-color = "border-accent"
+shadow = "none"
+rounding = "none"
+button-rounding = "none"
+button-group-rounding = "none"
+button-variant = "basic"
+button-border-location = "none"
+button-border-width = 0
+button-icon-size = 1.02
+button-icon-padding = 0.36
+button-label-size = 0.78
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "1" }, 2 = { label = "2" }, 3 = { label = "3" }, 4 = { label = "4" }, 5 = { label = "5" }, 6 = { label = "6" }, 7 = { label = "7" }, 8 = { label = "8" }, 9 = { label = "9" } }
+
+[wayle.modules.volume]
+label-show = false
+
+[wayle.modules.network]
+label-show = false
+
+[wayle.modules.notifications]
+label-show = false
+
+[animation]
+bezier = [0.12, 0.92, 0.22, 1.0]
+speed = 2.6
+win_style = "popin 88%"
+ws_style = "slidevert"
+
+[ui]
+texture_preset = 19
+shell_bg_alpha = 0.90
+shell_border_alpha = 0.58
+shell_bw = 1
+shell_radius = 2
+card_radius = 2
+control_radius = 2
+pill_radius = 2
+thumb_radius = 2
+title_transform = "uppercase"
+letter_spacing = "0.75px"
+studio_title = "CITY 17 // OVERWATCH"
+font_preset = "cascadia"

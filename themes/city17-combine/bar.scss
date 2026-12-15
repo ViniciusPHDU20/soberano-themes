@@ -1,0 +1,15 @@
+/* City 17 Combine — Slim Left Overwatch Column */
+.bar.left {
+    background: color-mix(in srgb, var(--bg-base) 84%, transparent);
+    border-right: 1px solid color-mix(in srgb, var(--accent) 52%, transparent);
+    box-shadow: 4px 0 18px rgba(0, 0, 0, 0.42);
+}
+.bar.left .workspace {
+    border-radius: 0px;
+}
+.bar.left .workspace.active {
+    background: color-mix(in srgb, var(--accent) 28%, transparent);
+    border-left: 2px solid var(--accent);
+    color: var(--fg-default);
+    font-weight: 800;
+}

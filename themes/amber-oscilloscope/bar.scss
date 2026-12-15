@@ -1,0 +1,10 @@
+/* Amber Oscilloscope — Rounded Beveled Lab Chassis Top Bar */
+.bar.top {
+    background: color-mix(in srgb, var(--bg-base) 90%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 56%, transparent);
+    border-radius: 8px;
+}
+.bar.top .workspace.active {
+    background: color-mix(in srgb, var(--accent) 28%, transparent);
+    font-weight: 800;
+}

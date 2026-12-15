@@ -1,0 +1,18 @@
+/* Black Mesa HEV — Split Amber Hazard Wings */
+.bar.top {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+.bar.top #hev-tl,
+.bar.top #hev-tr {
+    background: color-mix(in srgb, var(--bg-base) 90%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 68%, transparent);
+    border-top: 2px solid var(--accent);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+    padding: 2px 8px;
+}
+.bar.top .workspace.active {
+    background: color-mix(in srgb, var(--accent) 26%, transparent);
+    box-shadow: inset 0 -2px 0 0 var(--accent);
+}

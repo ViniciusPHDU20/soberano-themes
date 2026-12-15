@@ -1,0 +1,99 @@
+schema = 1
+slug = "velvet-vinyl"
+name = "Velvet Vinyl Lounge"
+tagline = "Console Hi-Fi na Base + Toca-Discos Giratório 33⅓ RPM & Braço no Topo Esquerdo"
+author = "ViniciusPHDU20"
+version = "1.0.0"
+min_soberano = "2.1.5"
+tags = ["audiophile", "vinyl", "hifi", "lounge"]
+
+base_theme_id = 3
+base_preset = 3
+matugen_scheme = "tonal-spot"
+matugen_contrast = "0.08"
+anim_profile = "3. Organic-Flow"
+sound_slug = "velvet-vinyl"
+icon_theme = "Papirus-Dark"
+cursor_theme = "velvet-vinyl"
+kitty_opacity = "0.90"
+dash_icon = "emblem.svg"
+wallpaper = "wallpaper.webp"
+bar_scss = "bar.scss"
+replace_base_scss = true
+shader = "shader.glsl"
+hud_mode = "vinyl-plinth"
+wayle_location = "bottom"
+border_size = 2
+rounding = 10
+gaps_in = 7
+gaps_out = 12
+blur = true
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = []
+center = [{ name = "hifi-deck", modules = ["dashboard", "hyprland-workspaces", "media", "clock", "volume", "notifications"] }]
+right = ["systray"]
+"""
+
+[wayle.bar]
+scale = 0.92
+inset-edge = 0.50
+inset-ends = 0.85
+padding = 0.16
+padding-ends = 0.40
+module-gap = 0.38
+bg = "transparent"
+background-opacity = 0
+border-location = "none"
+border-width = 0
+shadow = "none"
+rounding = "none"
+button-rounding = "md"
+button-group-rounding = "lg"
+button-variant = "basic"
+button-border-location = "none"
+button-border-width = 0
+button-group-background = "bg-base"
+button-group-opacity = 88
+button-group-border-location = "all"
+button-group-border-width = 1
+button-group-border-color = "border-accent"
+button-group-padding = 0.24
+button-group-module-gap = 0.36
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "A1" }, 2 = { label = "A2" }, 3 = { label = "A3" }, 4 = { label = "B1" }, 5 = { label = "B2" }, 6 = { label = "B3" }, 7 = { label = "7" }, 8 = { label = "8" }, 9 = { label = "9" } }
+
+[wayle.modules.clock]
+format = "%H:%M"
+icon-show = true
+label-show = true
+
+[wayle.modules.volume]
+label-show = true
+
+[animation]
+bezier = [0.24, 0.58, 0.22, 1.0]
+speed = 4.0
+win_style = "popin 86%"
+ws_style = "slidefade 16%"
+
+[ui]
+texture_preset = 3
+shell_bg_alpha = 0.92
+shell_border_alpha = 0.56
+shell_bw = 2
+shell_radius = 10
+card_radius = 8
+control_radius = 6
+pill_radius = 10
+thumb_radius = 6
+title_transform = "none"
+letter_spacing = "0.60px"
+studio_title = "VELVET VINYL // HI-FI"
+font_preset = "serif"
