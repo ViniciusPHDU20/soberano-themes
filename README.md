@@ -31,7 +31,7 @@ Todo tema deste catálogo segue o contrato em `soberano/docs/THEME-CRAFT-STANDAR
 | `eink-broadsheet` | **E-Ink Broadsheet** | Claro · Jornal Carta 1px + fólio 26px | `eink-folio` | `Caladea` | Batida mecânica de tipo tipográfico | `Soberano-EinkBroadsheet` |
 | `celadon-porcelain` | **Celadon Porcelain** | Claro · Porcelana jade + carimbo hanco | `celadon-seal` | `Junicode` | Tigela cerâmica ressonante | `Soberano-CeladonPorcelain` |
 | `alpine-sunlit` | **Alpine Sunlit** | Claro · Granito suíço + bússola esquerda | `alpine-compass` | `Overpass` | Sino alpino + transiente cristalino | `Soberano-AlpineSunlit` |
-| `acrylic-studio-clean` | **Acrylic Studio Clean** | Claro · Acrílico fosco + anéis finos | `acrylic-rings` | `VictorMono Nerd Font` | Gota cristalina em acrílico | `Soberano-AcrylicStudioClean` |
+| `acrylic-studio-clean` | **Acrylic Studio Clean** | Claro · Três ilhas de vidro (Atrium) + Control Center nativo (`v3.0.0`) | `acrylic-rings` | `VictorMono Nerd Font` | Gota cristalina em acrílico | `Soberano-AcrylicStudioClean` |
 | `city17-combine` | **City 17 Citadel** | Escuro · Concreto Overwatch + tag | `combine-citadel` | `IBM Plex Mono` | Chirp metálico Combine | `Soberano-City17Combine` |
 | `aperture-overgrown` | **Aperture Overgrown** | Escuro · Laje oliva Portal 2 + placa | `aperture-overgrown` | `Arimo Nerd Font` | Chime científico + trava pneumática | `Soberano-ApertureOvergrown` |
 | `black-mesa-hev` | **Black Mesa HEV** | Escuro · Asas Lambda + barras HEV Mk.IV | `hev-biosuit` | `3270 Nerd Font` | Bipe HEV triplo + pulso Geiger | `Soberano-BlackMesaHev` |

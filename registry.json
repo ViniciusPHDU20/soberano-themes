@@ -1,24 +1,26 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-23",
   "themes": [
     {
       "slug": "acrylic-studio-clean",
       "name": "Acrylic Studio Clean",
-      "tagline": "Vidro Acrílico Fosco Claro • Ilha Translúcida no Topo + Anéis Finos no Desktop",
+      "tagline": "Três Ilhas de Vidro • Acrílico Fosco Adaptativo • Acentos Matugen",
       "author": "ViniciusPHDU20",
-      "version": "2.0.1",
-      "size_bytes": 82516,
+      "version": "3.0.0",
+      "size_bytes": 90558,
       "tags": [
         "light",
         "acrylic",
         "glass",
-        "minimal",
-        "daylight"
+        "atrium",
+        "islands",
+        "adaptive",
+        "teal"
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/acrylic-studio-clean.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/acrylic-studio-clean.tar.zst",
-      "sha256": "9023faad80903e519565dc832b31ca7b2b290126471fbbde8ac8aacc1a53931e"
+      "sha256": "b4dbf40197f12bb0e9276424714de95e90e5ec4d2334d336cd1af17b2be2fcdf"
     },
     {
       "slug": "aero-cockpit",

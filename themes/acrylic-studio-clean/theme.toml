@@ -1,11 +1,11 @@
 schema = 1
 slug = "acrylic-studio-clean"
 name = "Acrylic Studio Clean"
-tagline = "Vidro Acrílico Fosco Claro • Ilha Translúcida no Topo + Anéis Finos no Desktop"
+tagline = "Três Ilhas de Vidro • Acrílico Fosco Adaptativo • Acentos Matugen"
 author = "ViniciusPHDU20"
-version = "2.0.1"
-min_soberano = "2.1.6"
-tags = ["light", "acrylic", "glass", "minimal", "daylight"]
+version = "3.0.0"
+min_soberano = "2.2.3"
+tags = ["light", "acrylic", "glass", "atrium", "islands", "adaptive", "teal"]
 
 base_theme_id = 15
 base_preset = 1
@@ -16,9 +16,10 @@ anim_profile = "2. Smooth-Fluid"
 sound_slug = "acrylic-studio-clean"
 icon_theme = "Papirus-Light"
 cursor_theme = "acrylic-studio-clean"
-kitty_opacity = "0.94"
+kitty_opacity = "0.92"
 dash_icon = "emblem.svg"
 wallpaper = "wallpaper.webp"
+preview = "preview.webp"
 bar_scss = "bar.scss"
 replace_base_scss = true
 shader = "shader.glsl"
@@ -34,18 +35,18 @@ wayle_layout = """
 [[bar.layout]]
 monitor = "*"
 show = true
-left = []
-center = [{ name = "acrylic-pill", modules = ["dashboard", "hyprland-workspaces", "clock", "volume", "network", "custom-updates", "notifications"] }]
-right = ["systray"]
+left = [{ name = "island-brand", modules = ["dashboard", "hyprland-workspaces", "window-title"] }]
+center = [{ name = "island-pulse", modules = ["media", "cava", "clock"] }]
+right = [{ name = "island-status", modules = ["weather", "cpu", "ram", "volume", "network", "custom-updates", "notifications", "systray", "control-center"] }]
 """
 
 [wayle.bar]
 scale = 0.88
-inset-edge = 0.55
-inset-ends = 0.70
+inset-edge = 0.75
+inset-ends = 0.75
 padding = 0.14
 padding-ends = 0.25
-module-gap = 0.42
+module-gap = 0.80
 bg = "transparent"
 background-opacity = 0
 border-location = "none"
@@ -61,12 +62,16 @@ button-group-opacity = 82
 [wayle.modules.hyprland-workspaces]
 app-icons-show = false
 active-indicator = "background"
+min-workspace-count = 5
 workspace-map = { 1 = { label = "01" }, 2 = { label = "02" }, 3 = { label = "03" }, 4 = { label = "04" }, 5 = { label = "05" } }
 
 [wayle.modules.clock]
 format = "%H:%M"
 icon-show = false
 label-show = true
+
+[wayle.modules.cava]
+bars = 7
 
 [wayle.modules.volume]
 label-show = false
@@ -89,10 +94,10 @@ shell_bg_alpha = 0.9
 shell_border_alpha = 0.4
 neutral_shell_border = false
 shell_bw = 1
-shell_radius = 14
-card_radius = 14
-control_radius = 12
-pill_radius = 12
+shell_radius = 18
+card_radius = 18
+control_radius = 14
+pill_radius = 26
 thumb_radius = 12
 font_preset = "victor-mono"
 title_transform = "none"
