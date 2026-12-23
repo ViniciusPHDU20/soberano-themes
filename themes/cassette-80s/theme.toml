@@ -3,7 +3,7 @@ slug = "cassette-80s"
 name = "Cassette Deck 80s"
 tagline = "Ponte Noturna & Deck Mecânico • Console Tátil na Direita + Fita VU Exclusiva na Base"
 author = "ViniciusPHDU20"
-version = "2.1.3"
+version = "2.1.4"
 min_soberano = "2.1.6"
 tags = ["cassette", "analog", "80s", "retro", "vertical"]
 
@@ -100,3 +100,7 @@ thumb_radius = 4
 font_preset = "bigblue"
 title_transform = "uppercase"
 letter_spacing = "0.75px"
+
+[light]
+wallpaper = "wallpaper-light.webp"
+icon_theme = "Papirus-Light"

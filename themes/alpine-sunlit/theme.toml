@@ -3,7 +3,7 @@ slug = "alpine-sunlit"
 name = "Alpine Sunlit"
 tagline = "Granito Alpino Sob Sol Suíço • Trilho Vertical Esquerdo + Bússola de Altitude"
 author = "ViniciusPHDU20"
-version = "2.1.3"
+version = "2.1.4"
 min_soberano = "2.1.6"
 tags = ["light", "alpine", "swiss", "daylight", "clean"]
 
@@ -100,3 +100,7 @@ thumb_radius = 6
 font_preset = "overpass"
 title_transform = "uppercase"
 letter_spacing = "0.4px"
+
+[dark]
+wallpaper = "wallpaper-dark.webp"
+icon_theme = "Papirus-Dark"

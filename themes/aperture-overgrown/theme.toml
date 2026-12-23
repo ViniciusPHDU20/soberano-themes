@@ -3,7 +3,7 @@ slug = "aperture-overgrown"
 name = "Aperture Overgrown"
 tagline = "Conservatório Aperture (Portal 2) • Laje Oliva no Topo + Painel 5-Símbolos"
 author = "ViniciusPHDU20"
-version = "2.1.3"
+version = "2.1.4"
 min_soberano = "2.1.6"
 tags = ["valve", "portal2", "overgrown", "industrial", "chamber"]
 
@@ -100,3 +100,7 @@ thumb_radius = 4
 font_preset = "arimo"
 title_transform = "uppercase"
 letter_spacing = "0.6px"
+
+[light]
+wallpaper = "wallpaper-light.webp"
+icon_theme = "Papirus-Light"

@@ -3,7 +3,7 @@ slug = "yamanote-shinjuku"
 name = "Yamanote Shinjuku"
 tagline = "Estação Esmalte Branco • Faixa Linha JR no Topo (42px) + Barra Inferior 2px"
 author = "ViniciusPHDU20"
-version = "2.1.3"
+version = "2.1.4"
 min_soberano = "2.1.6"
 tags = ["light", "yamanote", "station", "enamel", "tokyo"]
 
@@ -102,3 +102,7 @@ thumb_radius = 0
 font_preset = "ipaex"
 title_transform = "uppercase"
 letter_spacing = "0.6px"
+
+[dark]
+wallpaper = "wallpaper-dark.webp"
+icon_theme = "Papirus-Dark"

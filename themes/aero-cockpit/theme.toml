@@ -3,7 +3,7 @@ slug = "aero-cockpit"
 name = "Aero Cockpit"
 tagline = "Quad-Corner Viewfinder • 4 Cantos Flutuantes + Sparklines ao Vivo (0 Barra Cheia)"
 author = "ViniciusPHDU20"
-version = "3.1.3"
+version = "3.1.4"
 tags = ["quad-corner", "viewfinder", "sparkline", "orbital"]
 
 base_theme_id = 10
@@ -111,3 +111,7 @@ font_preset = "source-code-pro"
 title_transform = "uppercase"
 letter_spacing = "0.75px"
 studio_title = "AERO COCKPIT // VIEWFINDER"
+
+[light]
+wallpaper = "wallpaper-light.webp"
+icon_theme = "Papirus-Light"
