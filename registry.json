@@ -46,8 +46,8 @@
       "name": "Alpine Sunlit",
       "tagline": "Granito Alpino Sob Sol Suíço • Trilho Vertical Esquerdo + Bússola de Altitude",
       "author": "ViniciusPHDU20",
-      "version": "2.1.5",
-      "size_bytes": 457585,
+      "version": "2.1.6",
+      "size_bytes": 480477,
       "tags": [
         "light",
         "alpine",
@@ -57,7 +57,7 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/alpine-sunlit.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/alpine-sunlit.tar.zst",
-      "sha256": "1142e6d60b66b736dc2c4e0a1609154e01dcfb53b975b13d007a756175903359"
+      "sha256": "ec6ac5dee37ff03b7aedff582ce52951a1b3abace702a587d4c090fc19a44ab7"
     },
     {
       "slug": "amber-vfd-rack",
@@ -154,8 +154,8 @@
       "name": "Celadon Porcelain",
       "tagline": "Porcelana Jade Clara • Ilhas Cerâmicas na Base + Carimbo Vermilion Hanco",
       "author": "ViniciusPHDU20",
-      "version": "2.1.5",
-      "size_bytes": 258306,
+      "version": "2.1.6",
+      "size_bytes": 270840,
       "tags": [
         "light",
         "celadon",
@@ -165,7 +165,7 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/celadon-porcelain.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/celadon-porcelain.tar.zst",
-      "sha256": "e1179dede244972017fdea855ffefced92be6aa28bb484999ea8d6ae29a25d1b"
+      "sha256": "bbb3d516d5dc53aec57aecbb73481b45b1f45f82b59d707600b9ad7234490eef"
     },
     {
       "slug": "city17-combine",
@@ -262,8 +262,8 @@
       "name": "E-Ink Broadsheet",
       "tagline": "Papel Editorial Carta Claro • Masthead Tipográfico + Fólio 26px na Base",
       "author": "ViniciusPHDU20",
-      "version": "2.1.5",
-      "size_bytes": 338980,
+      "version": "2.1.6",
+      "size_bytes": 405412,
       "tags": [
         "light",
         "eink",
@@ -273,7 +273,7 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/eink-broadsheet.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/eink-broadsheet.tar.zst",
-      "sha256": "31bba18af4475399788814af0d948e7e85b0ef675546532d0a9277e3e5f25638"
+      "sha256": "2b81e4662a32300446082112902b24d33fffd21078abeca51e138ff0ee1a351d"
     },
     {
       "slug": "kyoto-mirror",
@@ -367,8 +367,8 @@
       "name": "Ruled Looseleaf",
       "tagline": "Papel Pautado Creme Claro • Tinta Preta Desenhada + Carimbo Marginal no Desktop",
       "author": "ViniciusPHDU20",
-      "version": "2.1.5",
-      "size_bytes": 221146,
+      "version": "2.1.6",
+      "size_bytes": 265207,
       "tags": [
         "light",
         "notebook",
@@ -378,7 +378,7 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/ruled-looseleaf.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/ruled-looseleaf.tar.zst",
-      "sha256": "11fc5cc95146a84af1ddc8feff5553980a8f8bd990962bc1af3064d68821fe24"
+      "sha256": "4c0ca3a50adf4ae9cb20f9fef6960a9a9f0e6d23030c3797e08ffd97cb237a35"
     },
     {
       "slug": "solaris-frame",
@@ -402,8 +402,8 @@
       "name": "Teenage Field",
       "tagline": "Alumínio Anodizado OP-1 Claro • Teclas Táteis na Base + Escopo OLED no Topo Direito",
       "author": "ViniciusPHDU20",
-      "version": "2.1.5",
-      "size_bytes": 117383,
+      "version": "2.1.6",
+      "size_bytes": 126396,
       "tags": [
         "light",
         "op1",
@@ -413,7 +413,7 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/teenage-field.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/teenage-field.tar.zst",
-      "sha256": "22646bb6e8f3852c63e7d399d068751917f285b1d48140b932b215036419f988"
+      "sha256": "90d1638b2859b49e2de0fd4a0ee81f6bd4712f2ad7344d13763eba5390ad0728"
     },
     {
       "slug": "terracotta-clay",
@@ -438,8 +438,8 @@
       "name": "Yamanote Shinjuku",
       "tagline": "Estação Esmalte Branco • Faixa Linha JR no Topo (42px) + Barra Inferior 2px",
       "author": "ViniciusPHDU20",
-      "version": "2.1.5",
-      "size_bytes": 241709,
+      "version": "2.1.6",
+      "size_bytes": 265059,
       "tags": [
         "light",
         "yamanote",
@@ -449,7 +449,7 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/yamanote-shinjuku.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/yamanote-shinjuku.tar.zst",
-      "sha256": "973c6e2dad9a65a7916baf326e889e105c59d47a27b27b838c70752b1498c98e"
+      "sha256": "17e443316ec00beb5fbc3df34b54d76147e613e67e84c1b00dbc471b8c421a58"
     }
   ]
 }
