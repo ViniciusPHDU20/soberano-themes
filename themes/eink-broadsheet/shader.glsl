@@ -1,72 +1,19 @@
 #version 300 es
-// E-Ink Broadsheet — warm newsprint edition: cream stock tint, paper grain,
-// desaturated editorial ink, masthead rules, six column guides and folio bars.
+// Soberano Store — eink-broadsheet (light_paper)
 precision highp float;
 
 in vec2 v_texcoord;
 uniform sampler2D tex;
 layout(location = 0) out vec4 fragColor;
 
-const vec3 SOBERANO_ACCENT = vec3(0.18, 0.17, 0.16);
-const vec3 SOBERANO_HIGHLIGHT = vec3(0.36, 0.34, 0.30);
-const vec3 NEWSPRINT = vec3(1.00, 0.975, 0.905);
-const vec3 EDITORIAL_CHARCOAL = vec3(0.11, 0.10, 0.09);
-
-float hairline(float d, float width) {
-    return 1.0 - smoothstep(width * 0.5 - 0.5, width * 0.5 + 0.5, abs(d));
-}
-
-float hash12(vec2 p) {
-    vec3 p3 = fract(vec3(p.xyx) * 0.1031);
-    p3 += dot(p3, p3.yzx + 33.33);
-    return fract((p3.x + p3.y) * p3.z);
-}
+const vec3 SOBERANO_ACCENT = vec3(0.28, 0.68, 0.96);
+const vec3 SOBERANO_HIGHLIGHT = vec3(0.86, 0.93, 1.00);
 
 void main() {
     vec4 src = texture(tex, v_texcoord);
-    vec3 col = src.rgb;
     vec2 uv = v_texcoord;
-    vec2 res = vec2(textureSize(tex, 0));
-    vec2 px = uv * res;
-
-    // Newsprint stock: warm cream tint + restrained editorial saturation
-    col = mix(col, col * vec3(1.008, 0.997, 0.975) + vec3(0.006, 0.004, 0.002), 0.14);
-    float luma = dot(col, vec3(0.2126, 0.7152, 0.0722));
-    col = mix(col, vec3(luma), 0.07);
-    col = mix(col, vec3(luma) * NEWSPRINT, 0.06);
-
-    // Soft page curvature vignette + fibrous paper grain
-    vec2 cen = (uv - 0.5) * vec2(1.0, 1.18);
-    col *= 1.0 - smoothstep(0.34, 0.98, length(cen)) * 0.05;
-    col += vec3((hash12(floor(px * 0.75)) - 0.5) * 0.011);
-    col *= 1.0 - 0.010 * step(0.5, fract(px.y / 4.0));
-
-    float dl = px.x, dr = res.x - px.x, db = px.y, dt = res.y - px.y;
-    float edge = min(min(dl, dr), min(db, dt));
-    float mx = res.x * 0.10;
-
-    // Masthead: heavy top rule + double hairline under it
-    float mast = hairline(px.y - 34.0, 4.0) * step(mx, px.x) * step(px.x, res.x - mx)
-               + hairline(px.y - 46.0, 1.5) * step(mx, px.x) * step(px.x, res.x - mx)
-               + hairline(px.y - 52.0, 1.0) * step(mx, px.x) * step(px.x, res.x - mx);
-    // Folio rules at the bottom
-    float folio = hairline(res.y - px.y - 34.0, 2.4) * step(mx, px.x) * step(px.x, res.x - mx)
-                + hairline(res.y - px.y - 44.0, 1.2) * step(mx, px.x) * step(px.x, res.x - mx);
-    col = mix(col, EDITORIAL_CHARCOAL, clamp(mast * 0.22 + folio * 0.18, 0.0, 0.27));
-
-    // Six column guidelines between masthead and folio
-    float zone = step(76.0, px.y) * step(px.y, res.y - 76.0);
-    float gx = hairline(abs(mod(px.x + res.x / 12.0, res.x / 6.0) - res.x / 12.0), 1.2);
-    col = mix(col, SOBERANO_HIGHLIGHT, gx * zone * 0.05);
-
-    // Newspaper page border
-    col = mix(col, EDITORIAL_CHARCOAL, hairline(edge - 14.0, 2.4) * 0.17);
-
-    // Corner folio blocks
-    vec2 c = vec2(min(dl, dr), min(db, dt));
-    vec2 fp = c - vec2(40.0);
-    float folioBlock = step(abs(fp.x), 14.0) * step(abs(fp.y), 6.0) * 0.20;
-    col = mix(col, EDITORIAL_CHARCOAL, folioBlock);
-
+    float vig = 1.0 - smoothstep(0.45, 0.95, length(uv - 0.5)) * 0.035;
+    vec3 col = src.rgb * vig;
+    col = mix(col, col * vec3(1.005, 1.000, 0.992), 0.30);
     fragColor = vec4(clamp(col, 0.0, 1.0), src.a);
 }

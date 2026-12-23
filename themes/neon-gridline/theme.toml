@@ -3,7 +3,7 @@ slug = "neon-gridline"
 name = "Neon Gridline"
 tagline = "L-Frame Industrial • Barra de Comando no Topo Soldada à Espinha Vertical Esquerda"
 author = "ViniciusPHDU20"
-version = "3.1.4"
+version = "3.1.5"
 tags = ["l-frame", "top-left", "industrial", "synthwave"]
 
 base_theme_id = 16

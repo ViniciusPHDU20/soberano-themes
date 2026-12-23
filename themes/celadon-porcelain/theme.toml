@@ -3,7 +3,7 @@ slug = "celadon-porcelain"
 name = "Celadon Porcelain"
 tagline = "Porcelana Jade Clara • Ilhas Cerâmicas na Base + Carimbo Vermilion Hanco"
 author = "ViniciusPHDU20"
-version = "2.1.4"
+version = "2.1.5"
 min_soberano = "2.1.6"
 tags = ["light", "celadon", "porcelain", "jade", "serif"]
 
