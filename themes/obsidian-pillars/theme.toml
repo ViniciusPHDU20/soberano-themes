@@ -3,7 +3,7 @@ slug = "obsidian-pillars"
 name = "Obsidian Pillars"
 tagline = "Torres Duplas • Trilho Basalto Esquerdo + Torre 64px de Gauges & Espectro na Direita"
 author = "ViniciusPHDU20"
-version = "3.1.0"
+version = "3.1.1"
 tags = ["dual-tower", "radial-gauges", "spectrum", "brutalist"]
 
 base_theme_id = 21
@@ -17,6 +17,7 @@ cursor_theme = "obsidian-pillars"
 kitty_opacity = "0.94"
 dash_icon = "emblem.svg"
 wallpaper = "wallpaper.webp"
+preview = "preview.webp"
 bar_scss = "bar.scss"
 replace_base_scss = true
 shader = "shader.glsl"

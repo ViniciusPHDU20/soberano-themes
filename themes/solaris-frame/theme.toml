@@ -3,7 +3,7 @@ slug = "solaris-frame"
 name = "Solaris Frame"
 tagline = "Broadsheet Editorial • Cabeçalho Serifado no Topo + Ticker Dual-Sparkline na Base"
 author = "ViniciusPHDU20"
-version = "3.1.0"
+version = "3.1.1"
 tags = ["editorial", "sparkline", "masthead", "eclipse"]
 
 base_theme_id = 19
@@ -17,6 +17,7 @@ cursor_theme = "solaris-frame"
 kitty_opacity = "0.91"
 dash_icon = "emblem.svg"
 wallpaper = "wallpaper.webp"
+preview = "preview.webp"
 bar_scss = "bar.scss"
 replace_base_scss = true
 shader = "shader.glsl"

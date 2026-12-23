@@ -3,7 +3,7 @@ slug = "amber-vfd-rack"
 name = "Amber VFD Rack"
 tagline = "Rack Hi-Fi Vácuo Fluorescente • Barra Escovada no Topo + Analisador VFD 28px na Base"
 author = "ViniciusPHDU20"
-version = "2.1.0"
+version = "2.1.1"
 min_soberano = "2.1.6"
 tags = ["vfd", "hifi", "amber", "spectrum", "audio"]
 
@@ -19,6 +19,7 @@ cursor_theme = "amber-vfd-rack"
 kitty_opacity = "0.93"
 dash_icon = "emblem.svg"
 wallpaper = "wallpaper.webp"
+preview = "preview.webp"
 bar_scss = "bar.scss"
 replace_base_scss = true
 shader = "shader.glsl"

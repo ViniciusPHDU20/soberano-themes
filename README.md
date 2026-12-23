@@ -31,7 +31,7 @@ Todo tema deste catálogo segue o contrato em `soberano/docs/THEME-CRAFT-STANDAR
 | `eink-broadsheet` | **E-Ink Broadsheet** | Claro · Jornal Carta 1px + fólio 26px | `eink-folio` | `Caladea` | Batida mecânica de tipo tipográfico | `Soberano-EinkBroadsheet` |
 | `celadon-porcelain` | **Celadon Porcelain** | Claro · Porcelana jade + carimbo hanco | `celadon-seal` | `Junicode` | Tigela cerâmica ressonante | `Soberano-CeladonPorcelain` |
 | `alpine-sunlit` | **Alpine Sunlit** | Claro · Granito suíço + bússola esquerda | `alpine-compass` | `Overpass` | Sino alpino + transiente cristalino | `Soberano-AlpineSunlit` |
-| `acrylic-studio-clean` | **Acrylic Studio Clean** | Claro/Escuro · Três ilhas de vidro (Atrium) + Control Center nativo + dashboard tríptico próprio (`v3.2.0`) | `acrylic-rings` | `VictorMono Nerd Font` | Gota cristalina em acrílico | `Soberano-AcrylicStudioClean` |
+| `acrylic-studio-clean` | **Acrylic Studio Clean** | Claro/Escuro · Três ilhas de vidro (Atrium) + Control Center nativo + dashboard tríptico próprio (`v3.2.1`) | `acrylic-rings` | `VictorMono Nerd Font` | Gota cristalina em acrílico | `Soberano-AcrylicStudioClean` |
 | `city17-combine` | **City 17 Citadel** | Escuro · Concreto Overwatch + tag | `combine-citadel` | `IBM Plex Mono` | Chirp metálico Combine | `Soberano-City17Combine` |
 | `aperture-overgrown` | **Aperture Overgrown** | Escuro · Laje oliva Portal 2 + placa | `aperture-overgrown` | `Arimo Nerd Font` | Chime científico + trava pneumática | `Soberano-ApertureOvergrown` |
 | `black-mesa-hev` | **Black Mesa HEV** | Escuro · Asas Lambda + barras HEV Mk.IV | `hev-biosuit` | `3270 Nerd Font` | Bipe HEV triplo + pulso Geiger | `Soberano-BlackMesaHev` |
@@ -52,8 +52,12 @@ Todos os 25 temas do catálogo declaram `[dashboard] profile = "<slug>"` no `the
 
 | Onda | Versão | Perfis de dashboard |
 | :--- | :--- | :--- |
-| Onda 1 | `v3.1.0` | `aero-cockpit`, `obsidian-pillars`, `kyoto-mirror`, `solaris-frame`, `neon-gridline` |
-| Onda 2 | `v2.1.0` (Acrylic `v3.2.0`) | `yamanote-shinjuku`, `ruled-looseleaf`, `teenage-field`, `eink-broadsheet`, `celadon-porcelain`, `alpine-sunlit`, `city17-combine`, `aperture-overgrown`, `black-mesa-hev`, `counter-strike-tactical`, `dota-ancients`, `mannco-tf2`, `cassette-80s`, `cyanotype-cad-pro`, `amber-vfd-rack`, `copper-astrolabe`, `phosphor-matrix`, `terracotta-clay`, `arctic-sonar`, `acrylic-studio-clean` (`acrylic-atrium`) |
+| Onda 1 | `v3.1.1` | `aero-cockpit`, `obsidian-pillars`, `kyoto-mirror`, `solaris-frame`, `neon-gridline` |
+| Onda 2 | `v2.1.1` (Acrylic `v3.2.1`) | `yamanote-shinjuku`, `ruled-looseleaf`, `teenage-field`, `eink-broadsheet`, `celadon-porcelain`, `alpine-sunlit`, `city17-combine`, `aperture-overgrown`, `black-mesa-hev`, `counter-strike-tactical`, `dota-ancients`, `mannco-tf2`, `cassette-80s`, `cyanotype-cad-pro`, `amber-vfd-rack`, `copper-astrolabe`, `phosphor-matrix`, `terracotta-clay`, `arctic-sonar`, `acrylic-studio-clean` (`acrylic-atrium`) |
+
+## Miniaturas Próprias no Menu de Temas (`preview`)
+
+Todos os 25 pacotes agora carregam `preview.webp` (480×270, captura real da sessão com o dashboard aberto) e declaram `preview = "preview.webp"` no `theme.toml`. O card local do tema instalado na aba **Temas** e o card da **Loja · GitHub** (via `previews/<slug>.webp` do catálogo) usam essa miniatura própria em vez do wallpaper cru. O Acrylic Studio Clean também publica `preview-dark.webp` para o modo escuro. Os 23 temas oficiais do Soberano usam `assets/theme-previews/theme-NN.webp` no `soberano-theme-rs` (fallback para o wallpaper quando o pack não existe).
 
 ## Uso via CLI
 

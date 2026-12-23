@@ -3,7 +3,7 @@ slug = "dota-ancients"
 name = "Dota Ancients"
 tagline = "Rio Radiant/Dire (Dota 2) • Três Ilhas Flutuantes no Topo + Orbes de Energia"
 author = "ViniciusPHDU20"
-version = "2.1.0"
+version = "2.1.1"
 min_soberano = "2.1.6"
 tags = ["valve", "dota2", "radiant", "dire", "fantasy"]
 
@@ -19,6 +19,7 @@ cursor_theme = "dota-ancients"
 kitty_opacity = "0.90"
 dash_icon = "emblem.svg"
 wallpaper = "wallpaper.webp"
+preview = "preview.webp"
 bar_scss = "bar.scss"
 replace_base_scss = true
 shader = "shader.glsl"

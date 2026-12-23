@@ -3,7 +3,7 @@ slug = "acrylic-studio-clean"
 name = "Acrylic Studio Clean"
 tagline = "Três Ilhas de Vidro • Claro & Escuro • Acrílico Fosco Adaptativo • Acentos Matugen"
 author = "ViniciusPHDU20"
-version = "3.2.0"
+version = "3.2.1"
 min_soberano = "2.2.3"
 tags = ["light", "dark", "dual", "acrylic", "glass", "atrium", "islands", "adaptive", "teal"]
 

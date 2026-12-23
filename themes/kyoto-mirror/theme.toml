@@ -3,7 +3,7 @@ slug = "kyoto-mirror"
 name = "Kyoto Mirror"
 tagline = "Cápsulas Assimétricas • Dock Zen Central na Base + Bisel Flutuante à Direita (4 Cantos Livres)"
 author = "ViniciusPHDU20"
-version = "3.1.0"
+version = "3.1.1"
 tags = ["asymmetric", "bezel-pill", "floating", "zen"]
 
 base_theme_id = 4
@@ -17,6 +17,7 @@ cursor_theme = "kyoto-mirror"
 kitty_opacity = "0.93"
 dash_icon = "emblem.svg"
 wallpaper = "wallpaper.webp"
+preview = "preview.webp"
 bar_scss = "bar.scss"
 replace_base_scss = true
 shader = "shader.glsl"
