@@ -3,7 +3,7 @@ slug = "phosphor-matrix"
 name = "Phosphor P39 Matrix"
 tagline = "CRT Fósforo Verde P39 • Barra ASCII na Base + Osciloscópio Sem Caixa no Desktop"
 author = "ViniciusPHDU20"
-version = "2.0.1"
+version = "2.1.0"
 min_soberano = "2.1.6"
 tags = ["crt", "phosphor", "p39", "oscilloscope", "green"]
 
@@ -75,6 +75,9 @@ label-show = false
 
 [wayle.modules.notifications]
 label-show = false
+
+[dashboard]
+profile = "phosphor-matrix"
 
 [animation]
 bezier = [0.0, 0.0, 0.2, 1.0]

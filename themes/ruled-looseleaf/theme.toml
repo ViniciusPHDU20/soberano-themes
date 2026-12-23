@@ -3,7 +3,7 @@ slug = "ruled-looseleaf"
 name = "Ruled Looseleaf"
 tagline = "Papel Pautado Creme Claro • Tinta Preta Desenhada + Carimbo Marginal no Desktop"
 author = "ViniciusPHDU20"
-version = "2.0.1"
+version = "2.1.0"
 min_soberano = "2.1.6"
 tags = ["light", "notebook", "paper", "ink", "sketch"]
 
@@ -79,6 +79,9 @@ label-show = false
 
 [wayle.modules.notifications]
 label-show = false
+
+[dashboard]
+profile = "ruled-looseleaf"
 
 [animation]
 bezier = [0.25, 0.9, 0.3, 1.0]

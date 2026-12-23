@@ -3,7 +3,7 @@ slug = "counter-strike-tactical"
 name = "Counter-Strike Tactical"
 tagline = "Radar Tático Mirage (CS2) • Dock A/B/MID na Base + Retícula Azimute no Topo"
 author = "ViniciusPHDU20"
-version = "2.0.1"
+version = "2.1.0"
 min_soberano = "2.1.6"
 tags = ["valve", "cs2", "tactical", "radar", "hud"]
 
@@ -76,6 +76,9 @@ label-show = false
 
 [wayle.modules.notifications]
 label-show = false
+
+[dashboard]
+profile = "counter-strike-tactical"
 
 [animation]
 bezier = [0.16, 1.0, 0.3, 1.0]

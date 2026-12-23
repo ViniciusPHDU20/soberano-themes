@@ -3,7 +3,7 @@ slug = "city17-combine"
 name = "City 17 Citadel"
 tagline = "Brutalismo Combine (Half-Life 2) • Trilho Concreto Esquerdo + Tag Overwatch"
 author = "ViniciusPHDU20"
-version = "2.0.1"
+version = "2.1.0"
 min_soberano = "2.1.6"
 tags = ["valve", "hl2", "combine", "city17", "brutalist"]
 
@@ -75,6 +75,9 @@ label-show = false
 
 [wayle.modules.notifications]
 label-show = false
+
+[dashboard]
+profile = "city17-combine"
 
 [animation]
 bezier = [0.16, 1.0, 0.3, 1.0]

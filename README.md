@@ -46,6 +46,15 @@ Todo tema deste catálogo segue o contrato em `soberano/docs/THEME-CRAFT-STANDAR
 | `terracotta-clay` | **Terracotta Clay** | Escuro · Argila fosca + gnômon solar | `terracotta-sundial` | `Monaspace Argon` | Percussão vaso terracota udu | `Soberano-TerracottaClay` |
 | `arctic-sonar` | **Arctic Hydrophone** | Escuro · Ilhas glaciais + fita hidrofone | `hydrophone-strip` | `GoMono Nerd Font` | Ping hidrofone sub-glacial | `Soberano-ArcticSonar` |
 
+## Dashboards Próprios por Tema (`[dashboard] profile`)
+
+Todos os 25 temas do catálogo declaram `[dashboard] profile = "<slug>"` no `theme.toml`. O `soberano-dashboard-rs` resolve o perfil de forma declarativa (silhueta, paleta/raio/tipografia, canvas Cairo próprio e ancoragem contra a borda viva da barra Wayle). Clientes antigos ignoram a seção; temas base e pacotes antigos continuam no arquétipo histórico.
+
+| Onda | Versão | Perfis de dashboard |
+| :--- | :--- | :--- |
+| Onda 1 | `v3.1.0` | `aero-cockpit`, `obsidian-pillars`, `kyoto-mirror`, `solaris-frame`, `neon-gridline` |
+| Onda 2 | `v2.1.0` (Acrylic `v3.2.0`) | `yamanote-shinjuku`, `ruled-looseleaf`, `teenage-field`, `eink-broadsheet`, `celadon-porcelain`, `alpine-sunlit`, `city17-combine`, `aperture-overgrown`, `black-mesa-hev`, `counter-strike-tactical`, `dota-ancients`, `mannco-tf2`, `cassette-80s`, `cyanotype-cad-pro`, `amber-vfd-rack`, `copper-astrolabe`, `phosphor-matrix`, `terracotta-clay`, `arctic-sonar`, `acrylic-studio-clean` (`acrylic-atrium`) |
+
 ## Uso via CLI
 
 ```bash

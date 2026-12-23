@@ -3,7 +3,7 @@ slug = "celadon-porcelain"
 name = "Celadon Porcelain"
 tagline = "Porcelana Jade Clara • Ilhas Cerâmicas na Base + Carimbo Vermilion Hanco"
 author = "ViniciusPHDU20"
-version = "2.0.1"
+version = "2.1.0"
 min_soberano = "2.1.6"
 tags = ["light", "celadon", "porcelain", "jade", "serif"]
 
@@ -76,6 +76,9 @@ label-show = false
 
 [wayle.modules.notifications]
 label-show = false
+
+[dashboard]
+profile = "celadon-porcelain"
 
 [animation]
 bezier = [0.22, 0.68, 0.32, 1.0]

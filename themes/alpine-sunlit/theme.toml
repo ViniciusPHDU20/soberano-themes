@@ -3,7 +3,7 @@ slug = "alpine-sunlit"
 name = "Alpine Sunlit"
 tagline = "Granito Alpino Sob Sol Suíço • Trilho Vertical Esquerdo + Bússola de Altitude"
 author = "ViniciusPHDU20"
-version = "2.0.1"
+version = "2.1.0"
 min_soberano = "2.1.6"
 tags = ["light", "alpine", "swiss", "daylight", "clean"]
 
@@ -75,6 +75,9 @@ label-show = false
 
 [wayle.modules.notifications]
 label-show = false
+
+[dashboard]
+profile = "alpine-sunlit"
 
 [animation]
 bezier = [0.22, 1.0, 0.36, 1.0]
