@@ -3,7 +3,7 @@ slug = "copper-astrolabe"
 name = "Copper Astrolabe"
 tagline = "Cobre Verdigris & Latão Gravado • Asas Split no Topo + Quadrante Sideral no Desktop"
 author = "ViniciusPHDU20"
-version = "2.1.1"
+version = "2.1.2"
 min_soberano = "2.1.6"
 tags = ["copper", "verdigris", "astrolabe", "brass", "horology"]
 

@@ -1,22 +1,59 @@
 #version 300 es
 // Soberano Store — acrylic-studio-clean (adaptive glass daylight, Matugen-driven)
+// Frosted atrium glass: top-left daylight wash, diagonal glass sheens,
+// chamfered corner panes, luminous acrylic rim and soft daylight vignette.
 precision highp float;
 
 in vec2 v_texcoord;
 uniform sampler2D tex;
 layout(location = 0) out vec4 fragColor;
 
-const vec3 SOBERANO_ACCENT = vec3(0.00, 0.36, 0.46);
-const vec3 SOBERANO_HIGHLIGHT = vec3(0.93, 0.97, 0.99);
+const vec3 SOBERANO_ACCENT = vec3(0.00, 0.50, 0.56);
+const vec3 SOBERANO_HIGHLIGHT = vec3(0.94, 0.98, 1.00);
+
+float hairline(float d, float width) {
+    return 1.0 - smoothstep(width * 0.5 - 0.5, width * 0.5 + 0.5, abs(d));
+}
 
 void main() {
     vec4 src = texture(tex, v_texcoord);
     vec2 uv = v_texcoord;
-    float vig = 1.0 - smoothstep(0.42, 0.96, length(uv - 0.5)) * 0.045;
-    vec3 col = src.rgb * vig;
-    // Airy atrium lift: slight cool daylight wash near the top, teal-neutral mids.
-    float lift = smoothstep(0.0, 0.55, 1.0 - uv.y) * 0.035;
-    col = mix(col, col + SOBERANO_HIGHLIGHT * lift, 0.55);
-    col = mix(col, col * vec3(0.995, 1.000, 1.004), 0.35);
+    vec2 res = vec2(textureSize(tex, 0));
+    vec2 px = uv * res;
+
+    // Clean daylight grade: cooler teal highlights, airy mids, gentle edge vignette
+    vec3 col = src.rgb;
+    col = mix(col, col * vec3(0.985, 1.003, 1.012), 0.40);
+    float vig = smoothstep(0.34, 0.98, length((uv - 0.5) * vec2(1.0, 1.18)));
+    col *= 1.0 - vig * 0.075;
+
+    // Top-left daylight wash (glass atrium skylight)
+    vec2 sunPos = (uv - vec2(0.24, 0.10)) * vec2(0.82, 1.0);
+    float sun = pow(max(0.0, 1.0 - length(sunPos) * 1.15), 2.0);
+    col += SOBERANO_HIGHLIGHT * sun * 0.10;
+    col += SOBERANO_ACCENT * sun * 0.035;
+
+    // Broad diagonal frosted-glass sheen bands across the pane
+    float diag = uv.x * 0.72 + uv.y * 0.68;
+    float sheen = smoothstep(0.11, 0.0, abs(diag - 0.56))
+                + smoothstep(0.055, 0.0, abs(diag - 0.84)) * 0.65;
+    col += SOBERANO_HIGHLIGHT * sheen * 0.055;
+
+    // Luminous acrylic rim (soft 30px inner glow + crisp 3px bevel)
+    float dl = px.x, dr = res.x - px.x, db = px.y, dt = res.y - px.y;
+    float edge = min(min(dl, dr), min(db, dt));
+    col += SOBERANO_HIGHLIGHT * exp(-edge / 16.0) * 0.10;
+    col = mix(col, SOBERANO_HIGHLIGHT, hairline(edge - 3.0, 2.6) * 0.50);
+    col = mix(col, SOBERANO_ACCENT, hairline(edge - 7.0, 1.4) * 0.32);
+
+    // Chamfered glass corner panes (54px 45-degree bevels)
+    vec2 c = vec2(min(dl, dr), min(db, dt));
+    float chamfer = c.x + c.y;
+    float pane = 1.0 - smoothstep(50.0, 56.0, chamfer);
+    col = mix(col, col + SOBERANO_HIGHLIGHT * 0.085, pane);
+    float paneLine = hairline(chamfer - 55.0, 2.6) * step(c.x, 60.0) * step(c.y, 60.0);
+    col = mix(col, SOBERANO_HIGHLIGHT, paneLine * 0.62);
+    col = mix(col, SOBERANO_ACCENT, hairline(chamfer - 46.0, 1.2) * step(c.x, 50.0) * step(c.y, 50.0) * 0.28);
+
     fragColor = vec4(clamp(col, 0.0, 1.0), src.a);
 }

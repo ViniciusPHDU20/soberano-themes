@@ -3,7 +3,7 @@ slug = "cyanotype-cad-pro"
 name = "Cyanotype CAD Pro"
 tagline = "Prancha Cianotipia Engenharia • Selo CAD no Topo (26px) + Mesa Ortográfica na Base"
 author = "ViniciusPHDU20"
-version = "2.1.1"
+version = "2.1.2"
 min_soberano = "2.1.6"
 tags = ["cad", "cyanotype", "blueprint", "engineering", "orthographic"]
 
