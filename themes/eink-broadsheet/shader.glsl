@@ -30,16 +30,16 @@ void main() {
     vec2 px = uv * res;
 
     // Newsprint stock: warm cream tint + restrained editorial saturation
-    col = mix(col, col * vec3(1.025, 0.990, 0.920) + vec3(0.022, 0.016, 0.006), 0.46);
+    col = mix(col, col * vec3(1.008, 0.997, 0.975) + vec3(0.006, 0.004, 0.002), 0.14);
     float luma = dot(col, vec3(0.2126, 0.7152, 0.0722));
-    col = mix(col, vec3(luma), 0.16);
-    col = mix(col, vec3(luma) * NEWSPRINT, 0.18);
+    col = mix(col, vec3(luma), 0.07);
+    col = mix(col, vec3(luma) * NEWSPRINT, 0.06);
 
     // Soft page curvature vignette + fibrous paper grain
     vec2 cen = (uv - 0.5) * vec2(1.0, 1.18);
-    col *= 1.0 - smoothstep(0.34, 0.98, length(cen)) * 0.095;
-    col += vec3((hash12(floor(px * 0.75)) - 0.5) * 0.030);
-    col *= 1.0 - 0.030 * step(0.5, fract(px.y / 4.0));
+    col *= 1.0 - smoothstep(0.34, 0.98, length(cen)) * 0.05;
+    col += vec3((hash12(floor(px * 0.75)) - 0.5) * 0.011);
+    col *= 1.0 - 0.010 * step(0.5, fract(px.y / 4.0));
 
     float dl = px.x, dr = res.x - px.x, db = px.y, dt = res.y - px.y;
     float edge = min(min(dl, dr), min(db, dt));
@@ -52,20 +52,20 @@ void main() {
     // Folio rules at the bottom
     float folio = hairline(res.y - px.y - 34.0, 2.4) * step(mx, px.x) * step(px.x, res.x - mx)
                 + hairline(res.y - px.y - 44.0, 1.2) * step(mx, px.x) * step(px.x, res.x - mx);
-    col = mix(col, EDITORIAL_CHARCOAL, clamp(mast * 0.58 + folio * 0.46, 0.0, 0.72));
+    col = mix(col, EDITORIAL_CHARCOAL, clamp(mast * 0.22 + folio * 0.18, 0.0, 0.27));
 
     // Six column guidelines between masthead and folio
     float zone = step(76.0, px.y) * step(px.y, res.y - 76.0);
     float gx = hairline(abs(mod(px.x + res.x / 12.0, res.x / 6.0) - res.x / 12.0), 1.2);
-    col = mix(col, SOBERANO_HIGHLIGHT, gx * zone * 0.16);
+    col = mix(col, SOBERANO_HIGHLIGHT, gx * zone * 0.05);
 
     // Newspaper page border
-    col = mix(col, EDITORIAL_CHARCOAL, hairline(edge - 14.0, 2.4) * 0.46);
+    col = mix(col, EDITORIAL_CHARCOAL, hairline(edge - 14.0, 2.4) * 0.17);
 
     // Corner folio blocks
     vec2 c = vec2(min(dl, dr), min(db, dt));
     vec2 fp = c - vec2(40.0);
-    float folioBlock = step(abs(fp.x), 14.0) * step(abs(fp.y), 6.0) * 0.42;
+    float folioBlock = step(abs(fp.x), 14.0) * step(abs(fp.y), 6.0) * 0.20;
     col = mix(col, EDITORIAL_CHARCOAL, folioBlock);
 
     fragColor = vec4(clamp(col, 0.0, 1.0), src.a);

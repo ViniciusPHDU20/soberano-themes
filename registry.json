@@ -7,8 +7,8 @@
       "name": "Acrylic Studio Clean",
       "tagline": "Três Ilhas de Vidro • Claro & Escuro • Acrílico Fosco Adaptativo • Acentos Matugen",
       "author": "ViniciusPHDU20",
-      "version": "3.2.2",
-      "size_bytes": 191870,
+      "version": "3.2.3",
+      "size_bytes": 191856,
       "tags": [
         "light",
         "dark",
@@ -22,15 +22,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/acrylic-studio-clean.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/acrylic-studio-clean.tar.zst",
-      "sha256": "8c618cf0ec78d558322a47888061aed328483a7b5250c4fbddadfe2be00b8309"
+      "sha256": "adea4cd3190736cfb921211c68228468207d59d1115d167327fd73fa8d5f114e"
     },
     {
       "slug": "aero-cockpit",
       "name": "Aero Cockpit",
       "tagline": "Quad-Corner Viewfinder • 4 Cantos Flutuantes + Sparklines ao Vivo (0 Barra Cheia)",
       "author": "ViniciusPHDU20",
-      "version": "3.1.2",
-      "size_bytes": 76204,
+      "version": "3.1.3",
+      "size_bytes": 76210,
       "tags": [
         "quad-corner",
         "viewfinder",
@@ -39,15 +39,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/aero-cockpit.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/aero-cockpit.tar.zst",
-      "sha256": "b81a57fba86abc72d7efba71665e05bba2e858aeea6aa87f46f7a3125efc0252"
+      "sha256": "9c219c376a2ebc36048815d677abb83aadeac54616fcb6ac3f68dbbad6dbab47"
     },
     {
       "slug": "alpine-sunlit",
       "name": "Alpine Sunlit",
       "tagline": "Granito Alpino Sob Sol Suíço • Trilho Vertical Esquerdo + Bússola de Altitude",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 356738,
+      "version": "2.1.3",
+      "size_bytes": 356748,
       "tags": [
         "light",
         "alpine",
@@ -57,15 +57,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/alpine-sunlit.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/alpine-sunlit.tar.zst",
-      "sha256": "98bc00a4827221f7ec71c6611435afe2e89bcc773e1f9a7c8e767e6534c68eb7"
+      "sha256": "f35fec6e81c6b9fca932d24b1f845468d98a706179738d3b12f9431c2ddd7c15"
     },
     {
       "slug": "amber-vfd-rack",
       "name": "Amber VFD Rack",
       "tagline": "Rack Hi-Fi Vácuo Fluorescente • Barra Escovada no Topo + Analisador VFD 28px na Base",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 98271,
+      "version": "2.1.3",
+      "size_bytes": 98264,
       "tags": [
         "vfd",
         "hifi",
@@ -75,15 +75,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/amber-vfd-rack.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/amber-vfd-rack.tar.zst",
-      "sha256": "8127147752b89cee654a5d2cacf9a6c453b7790b424b01cdb00d6722ee4673d1"
+      "sha256": "7cdaba70b848ae1783b726773dd5b8715e9ac941c89bc7ad34128fdc64437aeb"
     },
     {
       "slug": "aperture-overgrown",
       "name": "Aperture Overgrown",
       "tagline": "Conservatório Aperture (Portal 2) • Laje Oliva no Topo + Painel 5-Símbolos",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 456773,
+      "version": "2.1.3",
+      "size_bytes": 456797,
       "tags": [
         "valve",
         "portal2",
@@ -93,15 +93,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/aperture-overgrown.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/aperture-overgrown.tar.zst",
-      "sha256": "63e2eebae416394c6e51e7af0c6dbe3578908bd206c129eac08a4982840c8b23"
+      "sha256": "5375d8a7472d2a016296c7a26caadfc31c0b4b4c4736fe7608be56bbd8150ee0"
     },
     {
       "slug": "arctic-sonar",
       "name": "Arctic Hydrophone",
       "tagline": "Abismo Polar Sub-Glacial • Ilhas Glaciais no Topo + Fita Hidrofone Contínua na Base",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 102074,
+      "version": "2.1.3",
+      "size_bytes": 102063,
       "tags": [
         "arctic",
         "sonar",
@@ -111,15 +111,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/arctic-sonar.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/arctic-sonar.tar.zst",
-      "sha256": "b633b14ade38bd5008ef044cf967b2dc27273e33cc7cf300e9ee610e0ef9b727"
+      "sha256": "bd809ee7dd2beef4616306c8d1c709d0f8d8ef1007487a408463bd02a93319b8"
     },
     {
       "slug": "black-mesa-hev",
       "name": "Black Mesa HEV",
       "tagline": "Setor C (Half-Life 1) • Asas Lambda no Topo + Medidor HEV Âmbar na Base Esquerda",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 375052,
+      "version": "2.1.3",
+      "size_bytes": 375054,
       "tags": [
         "valve",
         "halflife",
@@ -129,15 +129,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/black-mesa-hev.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/black-mesa-hev.tar.zst",
-      "sha256": "c47b84fc5577f1c1f3313190d6d4ee70e2656b5f7ead54090779355f1a6ab76b"
+      "sha256": "84f103c75c9da9dc7a86c053964acfe559bc30cdedd70a8693a5a85a127dfd99"
     },
     {
       "slug": "cassette-80s",
       "name": "Cassette Deck 80s",
       "tagline": "Ponte Noturna & Deck Mecânico • Console Tátil na Direita + Fita VU Exclusiva na Base",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 192446,
+      "version": "2.1.3",
+      "size_bytes": 192449,
       "tags": [
         "cassette",
         "analog",
@@ -147,15 +147,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/cassette-80s.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/cassette-80s.tar.zst",
-      "sha256": "b5756324a1b1b554d13175936223b6b4804638c99c09a25ca9b553c4f544157c"
+      "sha256": "16fee0e8ba1380bb25382baf28dd8b07015f2048a39903dc070f601a29acf9e3"
     },
     {
       "slug": "celadon-porcelain",
       "name": "Celadon Porcelain",
       "tagline": "Porcelana Jade Clara • Ilhas Cerâmicas na Base + Carimbo Vermilion Hanco",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 219522,
+      "version": "2.1.3",
+      "size_bytes": 219520,
       "tags": [
         "light",
         "celadon",
@@ -165,15 +165,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/celadon-porcelain.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/celadon-porcelain.tar.zst",
-      "sha256": "66c65b09e02ea46928137bae3cc3e64463e27d888f7672b7f1df94aed7703f50"
+      "sha256": "75086b9e527d68be137820f63fff8c1ee851a585afb9af2d367ed5395722d47a"
     },
     {
       "slug": "city17-combine",
       "name": "City 17 Citadel",
       "tagline": "Brutalismo Combine (Half-Life 2) • Trilho Concreto Esquerdo + Tag Overwatch",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 223000,
+      "version": "2.1.3",
+      "size_bytes": 222995,
       "tags": [
         "valve",
         "hl2",
@@ -183,15 +183,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/city17-combine.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/city17-combine.tar.zst",
-      "sha256": "56d2fd69617e2544ebf1413d2f8ac7bdb63529d73cb212f0765d8c42d1d8d089"
+      "sha256": "619cde3d03cbb84cfcf57b1318467694b6ded4c1e8b00a5dba16df37dad6ec4c"
     },
     {
       "slug": "copper-astrolabe",
       "name": "Copper Astrolabe",
       "tagline": "Cobre Verdigris & Latão Gravado • Asas Split no Topo + Quadrante Sideral no Desktop",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 359019,
+      "version": "2.1.3",
+      "size_bytes": 359025,
       "tags": [
         "copper",
         "verdigris",
@@ -201,15 +201,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/copper-astrolabe.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/copper-astrolabe.tar.zst",
-      "sha256": "69aeb7278c00d6afb7b68452c0a5e47b49c3f209e6e86b1dab897bd917187649"
+      "sha256": "7ca1c93d1246c9d03c6009481412b5a2fd6c8fb07cfa1f1c46c9c1ad506cfcb2"
     },
     {
       "slug": "counter-strike-tactical",
       "name": "Counter-Strike Tactical",
       "tagline": "Radar Tático Mirage (CS2) • Dock A/B/MID na Base + Retícula Azimute no Topo",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 281066,
+      "version": "2.1.3",
+      "size_bytes": 281055,
       "tags": [
         "valve",
         "cs2",
@@ -219,15 +219,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/counter-strike-tactical.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/counter-strike-tactical.tar.zst",
-      "sha256": "9f5116e991843414d239078fa636d97e67e15d0df115f352456f2dbbb0f367c3"
+      "sha256": "05fc7e4c514a5cca18585b4cdbaa2088f066b8f338cf269537dc5a963915f731"
     },
     {
       "slug": "cyanotype-cad-pro",
       "name": "Cyanotype CAD Pro",
       "tagline": "Prancha Cianotipia Engenharia • Selo CAD no Topo (26px) + Mesa Ortográfica na Base",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 295155,
+      "version": "2.1.3",
+      "size_bytes": 295161,
       "tags": [
         "cad",
         "cyanotype",
@@ -237,15 +237,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/cyanotype-cad-pro.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/cyanotype-cad-pro.tar.zst",
-      "sha256": "4f880b83c7dd83e2096424b6ed48970427af5b37c71999c28b16f74350a23be8"
+      "sha256": "a4bd3c96c31cce1ded60dd4983bfb35fda1d63b69cd7abbef959f388bbcb1b17"
     },
     {
       "slug": "dota-ancients",
       "name": "Dota Ancients",
       "tagline": "Rio Radiant/Dire (Dota 2) • Três Ilhas Flutuantes no Topo + Orbes de Energia",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 366570,
+      "version": "2.1.3",
+      "size_bytes": 366580,
       "tags": [
         "valve",
         "dota2",
@@ -255,15 +255,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/dota-ancients.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/dota-ancients.tar.zst",
-      "sha256": "da766f12b11f7029b625c118c6a1619c5a3c184a11cf7f48be4dd9ab9d098002"
+      "sha256": "731821a6a2205f6b6cfc9a6e6993d490968d6a4119b673bc796c66a2e3986750"
     },
     {
       "slug": "eink-broadsheet",
       "name": "E-Ink Broadsheet",
       "tagline": "Papel Editorial Carta Claro • Masthead Tipográfico + Fólio 26px na Base",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 312802,
+      "version": "2.1.3",
+      "size_bytes": 312794,
       "tags": [
         "light",
         "eink",
@@ -273,15 +273,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/eink-broadsheet.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/eink-broadsheet.tar.zst",
-      "sha256": "ddd0a4dbf2d74501685779fe595d69004e494d9e36a2e2cf4fbe4a9b979f6055"
+      "sha256": "66ab782e2e39ff4382725105c0ac4549d89c2608fe3a4e25a4aa1d7c9605f71c"
     },
     {
       "slug": "kyoto-mirror",
       "name": "Kyoto Mirror",
       "tagline": "Cápsulas Assimétricas • Dock Zen Central na Base + Bisel Flutuante à Direita (4 Cantos Livres)",
       "author": "ViniciusPHDU20",
-      "version": "3.1.2",
-      "size_bytes": 208097,
+      "version": "3.1.3",
+      "size_bytes": 208118,
       "tags": [
         "asymmetric",
         "bezel-pill",
@@ -290,15 +290,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/kyoto-mirror.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/kyoto-mirror.tar.zst",
-      "sha256": "f44312d0eb3b827b2de391e10ba5713741228f86079e1a93a0243461798339d1"
+      "sha256": "507615cae618bcebd914a3702d291088cd0c7bc78c97cdd014d55bd2f3072030"
     },
     {
       "slug": "mannco-tf2",
       "name": "Mann Co. TF2",
       "tagline": "Refinaria Badlands (TF2) • Trilho Latão Rebitado na Base + Manômetro PSI",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 368551,
+      "version": "2.1.3",
+      "size_bytes": 368564,
       "tags": [
         "valve",
         "tf2",
@@ -308,15 +308,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/mannco-tf2.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/mannco-tf2.tar.zst",
-      "sha256": "b183cf905c736303412f4d16e41c059253d042bca7d7b1633df4ca1964a98f26"
+      "sha256": "18d25c6d2b5bcf4f6de7a3dc0b653b585f6549b9c1ec1ef20ceb72256bc9f26f"
     },
     {
       "slug": "neon-gridline",
       "name": "Neon Gridline",
       "tagline": "L-Frame Industrial • Barra de Comando no Topo Soldada à Espinha Vertical Esquerda",
       "author": "ViniciusPHDU20",
-      "version": "3.1.2",
-      "size_bytes": 309831,
+      "version": "3.1.3",
+      "size_bytes": 309826,
       "tags": [
         "l-frame",
         "top-left",
@@ -325,15 +325,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/neon-gridline.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/neon-gridline.tar.zst",
-      "sha256": "fffc7fb122253b5dcdac80bfe5f833d1fc283aab27ff72a42ed0eaefeb9cd714"
+      "sha256": "b93eb5ec158a64c3b5c62902dce6f19e83f7b0fe045da0f016b0cf8d307a7e49"
     },
     {
       "slug": "obsidian-pillars",
       "name": "Obsidian Pillars",
       "tagline": "Torres Duplas • Trilho Basalto Esquerdo + Torre 64px de Gauges & Espectro na Direita",
       "author": "ViniciusPHDU20",
-      "version": "3.1.2",
-      "size_bytes": 195738,
+      "version": "3.1.3",
+      "size_bytes": 195750,
       "tags": [
         "dual-tower",
         "radial-gauges",
@@ -342,15 +342,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/obsidian-pillars.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/obsidian-pillars.tar.zst",
-      "sha256": "32220c9a106ce8caf4133ac79693637d432f2f13acbd95f6cb9acb87f895f198"
+      "sha256": "dabc0897b97520c21d9da7af560c6514835e58f5ee90169c789c6a154b29b06d"
     },
     {
       "slug": "phosphor-matrix",
       "name": "Phosphor P39 Matrix",
       "tagline": "CRT Fósforo Verde P39 • Barra ASCII na Base + Osciloscópio Sem Caixa no Desktop",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 116703,
+      "version": "2.1.3",
+      "size_bytes": 116689,
       "tags": [
         "crt",
         "phosphor",
@@ -360,15 +360,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/phosphor-matrix.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/phosphor-matrix.tar.zst",
-      "sha256": "d62c8c76808c25bfa17f553b21e5df7b44cce1c30e32b735b71c069ccb4081ea"
+      "sha256": "1615bbaf818e883380fa260d5a97d0f4882e6eb2c7ea6c6989dadb0220420602"
     },
     {
       "slug": "ruled-looseleaf",
       "name": "Ruled Looseleaf",
       "tagline": "Papel Pautado Creme Claro • Tinta Preta Desenhada + Carimbo Marginal no Desktop",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 200718,
+      "version": "2.1.3",
+      "size_bytes": 200732,
       "tags": [
         "light",
         "notebook",
@@ -378,15 +378,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/ruled-looseleaf.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/ruled-looseleaf.tar.zst",
-      "sha256": "6a14a08a9c48b2a341aa93b4b765cf2e9980b9bd7d5a53abc4983092fd2ba225"
+      "sha256": "ebf646d3f25c8420de35bc4e758f4f182826c3d6ffcfbb7b7be89d47b611927f"
     },
     {
       "slug": "solaris-frame",
       "name": "Solaris Frame",
       "tagline": "Broadsheet Editorial • Cabeçalho Serifado no Topo + Ticker Dual-Sparkline na Base",
       "author": "ViniciusPHDU20",
-      "version": "3.1.2",
-      "size_bytes": 126809,
+      "version": "3.1.3",
+      "size_bytes": 126788,
       "tags": [
         "editorial",
         "sparkline",
@@ -395,15 +395,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/solaris-frame.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/solaris-frame.tar.zst",
-      "sha256": "32ae37a7f2750ba89b2e18ca16317e9e87935f3565903c8feffee327dfc9983a"
+      "sha256": "c434994af5fcd9173b59eab53ecd73e439fccac61bebee24f13eec36425903bc"
     },
     {
       "slug": "teenage-field",
       "name": "Teenage Field",
       "tagline": "Alumínio Anodizado OP-1 Claro • Teclas Táteis na Base + Escopo OLED no Topo Direito",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 104934,
+      "version": "2.1.3",
+      "size_bytes": 104938,
       "tags": [
         "light",
         "op1",
@@ -413,15 +413,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/teenage-field.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/teenage-field.tar.zst",
-      "sha256": "b92a553c9b71017fe4f1e79e69fe43eff1588fca7e39b179d8e5adf26efd8f07"
+      "sha256": "80ccdd8ed81133e61da6160ddc2d859e45076fe099208354f3aab6b0bf95854b"
     },
     {
       "slug": "terracotta-clay",
       "name": "Terracotta Clay",
       "tagline": "Argila Terracota Fosca • Coluna Cerâmica na Esquerda + Relógio Solar Gnômon",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 224828,
+      "version": "2.1.3",
+      "size_bytes": 224815,
       "tags": [
         "terracotta",
         "clay",
@@ -431,15 +431,15 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/terracotta-clay.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/terracotta-clay.tar.zst",
-      "sha256": "f54a935daa646cab71885a5c4482859edee062f59c107d00ebbef9cd416f807a"
+      "sha256": "76c3970113795a2fa605a86137f1dc8192a19ead6769cab1b2c606a1df1d6099"
     },
     {
       "slug": "yamanote-shinjuku",
       "name": "Yamanote Shinjuku",
       "tagline": "Estação Esmalte Branco • Faixa Linha JR no Topo (42px) + Barra Inferior 2px",
       "author": "ViniciusPHDU20",
-      "version": "2.1.2",
-      "size_bytes": 189788,
+      "version": "2.1.3",
+      "size_bytes": 189803,
       "tags": [
         "light",
         "yamanote",
@@ -449,7 +449,7 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/yamanote-shinjuku.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/yamanote-shinjuku.tar.zst",
-      "sha256": "104a0643d311c2140ee00848dc7dd75036d40508f97d354bd6529724325b744f"
+      "sha256": "ae81ec312c57443bea98b0dc5f2502d0f6b7e2df5ec7a0f166c61073fd82b9d6"
     }
   ]
 }

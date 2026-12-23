@@ -22,18 +22,18 @@ void main() {
     vec2 uv = v_texcoord;
 
     // Cold orbital grade + visor vignette
-    col = clamp(((col - 0.5) * 1.05) + 0.5, 0.0, 1.0);
-    col = mix(col, col * vec3(0.965, 1.000, 1.035), 0.45);
+    col = clamp(((col - 0.5) * 1.03) + 0.5, 0.0, 1.0);
+    col = mix(col, col * vec3(0.982, 1.000, 1.018), 0.24);
     vec2 cen = (uv - 0.5) * vec2(1.0, 1.18);
-    col *= 1.0 - smoothstep(0.30, 0.90, length(cen)) * 0.16;
+    col *= 1.0 - smoothstep(0.30, 0.90, length(cen)) * 0.085;
 
     // Curved helmet visor bands hugging top & bottom edges
     float tb = min(px.y, res.y - px.y);
     float curve = pow(abs(uv.x - 0.5) * 2.0, 2.0) * 46.0;
     float visorD = tb - curve;
     float visorGlow = exp(-max(visorD, 0.0) / 64.0) * step(0.0, visorD);
-    col += SOBERANO_ACCENT * visorGlow * 0.13;
-    col += SOBERANO_HIGHLIGHT * exp(-max(visorD, 0.0) / 9.0) * step(0.0, visorD) * 0.18;
+    col += SOBERANO_ACCENT * visorGlow * 0.06;
+    col += SOBERANO_HIGHLIGHT * exp(-max(visorD, 0.0) / 9.0) * step(0.0, visorD) * 0.07;
 
     // HUD horizon rails (top & bottom thirds) + pitch ladder ticks
     float railTop = res.y * 0.085;
@@ -45,7 +45,7 @@ void main() {
         float period = abs(mod(px.x + 60.0, 120.0) - 60.0);
         ladder = hairline(period, 2.0) * step(30.0, px.x) * step(px.x, res.x - 30.0) * 0.55;
     }
-    col = mix(col, SOBERANO_ACCENT, clamp(rails * 0.42 + ladder * 0.34, 0.0, 0.66));
+    col = mix(col, SOBERANO_ACCENT, clamp(rails * 0.22 + ladder * 0.16, 0.0, 0.34));
 
     // Visor corner brackets (92px chamfered frame) and fasteners
     float dl = px.x, dr = res.x - px.x, db = px.y, dt = res.y - px.y;
@@ -53,19 +53,19 @@ void main() {
     float chamfer = c.x + c.y;
     float bracket = hairline(chamfer - 92.0, 3.0) * step(c.x, 96.0) * step(c.y, 96.0);
     float inner = hairline(chamfer - 79.0, 1.3) * step(c.x, 84.0) * step(c.y, 84.0);
-    col = mix(col, SOBERANO_HIGHLIGHT, bracket * 0.62);
-    col = mix(col, SOBERANO_ACCENT, inner * 0.42);
+    col = mix(col, SOBERANO_HIGHLIGHT, bracket * 0.32);
+    col = mix(col, SOBERANO_ACCENT, inner * 0.20);
 
     vec2 bolt = c - vec2(22.0);
-    float fastener = (1.0 - smoothstep(4.2, 6.0, length(bolt))) * 0.55;
+    float fastener = (1.0 - smoothstep(4.2, 6.0, length(bolt))) * 0.26;
     col = mix(col, SOBERANO_HIGHLIGHT, fastener);
 
     // Corner attitude arcs sweeping inward
-    float arc = hairline(length(c) - 150.0, 2.0) * step(c.x, 150.0) * step(c.y, 150.0) * 0.26;
+    float arc = hairline(length(c) - 150.0, 2.0) * step(c.x, 150.0) * step(c.y, 150.0) * 0.13;
     col = mix(col, SOBERANO_ACCENT, arc);
 
     // Fine helmet scanline texture
-    col *= 1.0 - 0.030 * step(0.5, fract(px.y * 0.5));
+    col *= 1.0 - 0.012 * step(0.5, fract(px.y * 0.5));
 
     fragColor = vec4(clamp(col, 0.0, 1.0), src.a);
 }

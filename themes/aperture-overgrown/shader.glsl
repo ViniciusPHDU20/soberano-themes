@@ -30,9 +30,9 @@ void main() {
     vec2 px = uv * res;
 
     // Overgrown olive grade + deep greenhouse shadow vignette
-    col = mix(col, col * vec3(0.90, 1.02, 0.78) + vec3(0.012, 0.020, 0.004), 0.36);
+    col = mix(col, col * vec3(0.955, 1.008, 0.90) + vec3(0.006, 0.010, 0.002), 0.16);
     vec2 cen = (uv - 0.5) * vec2(1.0, 1.2);
-    col *= 1.0 - smoothstep(0.26, 0.94, length(cen)) * 0.18;
+    col *= 1.0 - smoothstep(0.26, 0.94, length(cen)) * 0.08;
 
     // Warm conservatory light shafts raking from the upper-left roof
     float diag = uv.x * 0.82 + uv.y * 0.57;
@@ -40,26 +40,26 @@ void main() {
                 + exp(-pow((diag - 0.39) / 0.038, 2.0)) * 0.75
                 + exp(-pow((diag - 0.61) / 0.030, 2.0)) * 0.50;
     float fall = max(0.0, 1.0 - length(uv - vec2(0.0, 0.0)) * 0.85);
-    col += SOBERANO_HIGHLIGHT * shaft * fall * 0.11;
+    col += SOBERANO_HIGHLIGHT * shaft * fall * 0.045;
 
     // Moss creeping along the perimeter (organic modulated bands)
     float dl = px.x, dr = res.x - px.x, db = px.y, dt = res.y - px.y;
     float edge = min(min(dl, dr), min(db, dt));
     float wave = 0.5 + 0.5 * sin(px.x * 0.035 + sin(px.y * 0.027) * 2.4)
                          * sin(px.y * 0.031 + sin(px.x * 0.021) * 2.1);
-    float mossMask = smoothstep(150.0, 0.0, edge);
+    float mossMask = smoothstep(110.0, 0.0, edge);
     float moss = smoothstep(0.52, 0.86, wave) * mossMask;
     float speck = hash12(floor(px * 0.5));
-    col = mix(col, MOSS_DEEP, clamp(moss * 0.50, 0.0, 0.62));
-    col += MOSS_LIT * moss * (0.08 + speck * 0.12);
+    col = mix(col, MOSS_DEEP, clamp(moss * 0.22, 0.0, 0.26));
+    col += MOSS_LIT * moss * (0.035 + speck * 0.05);
 
     // Aperture chamber frame: 3px chamfered corner brackets (86px) + inner hairline
     vec2 c = vec2(min(dl, dr), min(db, dt));
     float chamfer = c.x + c.y;
     float bracket = hairline(chamfer - 86.0, 3.2) * step(c.x, 92.0) * step(c.y, 92.0);
     float inner = hairline(chamfer - 72.0, 1.2) * step(c.x, 78.0) * step(c.y, 78.0);
-    col = mix(col, SOBERANO_HIGHLIGHT, bracket * 0.60);
-    col = mix(col, SOBERANO_ACCENT, inner * 0.42);
+    col = mix(col, SOBERANO_HIGHLIGHT, bracket * 0.28);
+    col = mix(col, SOBERANO_ACCENT, inner * 0.20);
 
     // Five chamber-status rings stacked on the right rail
     vec2 rp = vec2(px.x - (res.x - 42.0), px.y - res.y * 0.5);
@@ -68,10 +68,10 @@ void main() {
     float ringD = length(ringP);
     float ring = hairline(ringD - 9.0, 2.4) * step(abs(cell), 2.5);
     float dotC = (1.0 - smoothstep(2.5, 4.5, ringD)) * step(abs(cell), 2.5);
-    col = mix(col, SOBERANO_HIGHLIGHT, clamp(ring * 0.62 + dotC * 0.50, 0.0, 0.75));
+    col = mix(col, SOBERANO_HIGHLIGHT, clamp(ring * 0.32 + dotC * 0.24, 0.0, 0.42));
 
     // Top skylight glow
-    col += SOBERANO_HIGHLIGHT * pow(max(0.0, 1.0 - uv.y), 2.5) * 0.045;
+    col += SOBERANO_HIGHLIGHT * pow(max(0.0, 1.0 - uv.y), 2.5) * 0.022;
 
     fragColor = vec4(clamp(col, 0.0, 1.0), src.a);
 }

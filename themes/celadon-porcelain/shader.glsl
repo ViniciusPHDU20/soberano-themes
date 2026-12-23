@@ -30,37 +30,37 @@ void main() {
     vec2 px = uv * res;
 
     // Cool celadon porcelain grade + soft kiln vignette
-    col = mix(col, col * vec3(0.965, 1.006, 0.978) + vec3(0.004, 0.016, 0.010), 0.46);
+    col = mix(col, col * vec3(0.98, 1.003, 0.988) + vec3(0.002, 0.008, 0.005), 0.26);
     vec2 cen = (uv - 0.5) * vec2(1.0, 1.18);
-    col *= 1.0 - smoothstep(0.36, 0.98, length(cen)) * 0.095;
+    col *= 1.0 - smoothstep(0.36, 0.98, length(cen)) * 0.05;
 
     // Glaze sheen: broad diagonal kiln reflections
     float diag = uv.x * 0.70 + uv.y * 0.71;
     float sheen = smoothstep(0.115, 0.0, abs(diag - 0.42)) * 0.85
                 + smoothstep(0.060, 0.0, abs(diag - 0.74)) * 0.60;
-    col += GLAZE_CREAM * sheen * 0.075;
+    col += GLAZE_CREAM * sheen * 0.04;
 
     // Fine porcelain crackle (celadon crazing) and tactile glaze grain
     float c1 = abs(sin(px.x * 0.042 + sin(px.y * 0.031) * 2.0));
     float c2 = abs(sin(px.y * 0.050 + sin(px.x * 0.026) * 2.3));
     float crackle = smoothstep(0.020, 0.0, min(c1, c2));
-    col = mix(col, SOBERANO_ACCENT, crackle * 0.12);
-    col += vec3((hash12(floor(px * 0.5)) - 0.5) * 0.018);
+    col = mix(col, SOBERANO_ACCENT, crackle * 0.07);
+    col += vec3((hash12(floor(px * 0.5)) - 0.5) * 0.014);
 
     // Double porcelain frame (3px + 1.2px) and concave corner arcs
     float dl = px.x, dr = res.x - px.x, db = px.y, dt = res.y - px.y;
     float edge = min(min(dl, dr), min(db, dt));
-    col = mix(col, SOBERANO_ACCENT, hairline(edge - 12.0, 3.0) * 0.52);
-    col = mix(col, SOBERANO_ACCENT, hairline(edge - 20.0, 1.2) * 0.30);
+    col = mix(col, SOBERANO_ACCENT, hairline(edge - 12.0, 3.0) * 0.27);
+    col = mix(col, SOBERANO_ACCENT, hairline(edge - 20.0, 1.2) * 0.14);
 
     vec2 c = vec2(min(dl, dr), min(db, dt));
     float cornerArc = hairline(length(c) - 78.0, 2.2) * step(c.x, 80.0) * step(c.y, 80.0);
-    col = mix(col, SOBERANO_ACCENT, cornerArc * 0.42);
+    col = mix(col, SOBERANO_ACCENT, cornerArc * 0.21);
 
     // Vermilion Hanco-style seal in the lower-right corner
     vec2 seal = vec2(res.x - 64.0 - px.x, res.y - 64.0 - px.y);
     float inSeal = step(abs(seal.x), 28.0) * step(abs(seal.y), 28.0);
-    float sealFill = inSeal * 0.52;
+    float sealFill = inSeal * 0.24;
     float sealBorder = inSeal * max(hairline(abs(seal.x) - 28.0, 3.0), hairline(abs(seal.y) - 28.0, 3.0));
     // carved geometric glyph strokes
     float glyph = 0.0;
@@ -70,13 +70,13 @@ void main() {
         glyph = max(glyph, hairline(seal.y + 9.0, 3.0) * step(abs(seal.x + 2.0), 10.0));
         glyph = max(glyph, hairline(seal.x - 10.0, 3.0) * step(0.0, seal.y) * step(seal.y, 15.0));
     }
-    col = mix(col, VERMILION, clamp(sealFill + sealBorder * 0.85, 0.0, 0.72));
-    col = mix(col, GLAZE_CREAM, glyph * 0.82);
+    col = mix(col, VERMILION, clamp(sealFill + sealBorder * 0.42, 0.0, 0.36));
+    col = mix(col, GLAZE_CREAM, glyph * 0.48);
 
     // Tiny celadon drop at the upper-left corner
     vec2 dropP = c - vec2(64.0);
     float drop = 1.0 - smoothstep(7.0, 9.0, length(dropP));
-    col = mix(col, SOBERANO_ACCENT, drop * 0.55);
+    col = mix(col, SOBERANO_ACCENT, drop * 0.28);
 
     fragColor = vec4(clamp(col, 0.0, 1.0), src.a);
 }

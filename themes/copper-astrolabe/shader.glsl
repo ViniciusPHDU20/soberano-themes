@@ -31,10 +31,10 @@ void main() {
     vec2 px = uv * res;
 
     // Warm copper grade + astronomical vignette
-    col = clamp(((col - 0.5) * 1.05) + 0.5, 0.0, 1.0);
-    col = mix(col, col * vec3(1.035, 0.965, 0.885) + vec3(0.014, 0.004, 0.0), 0.36);
+    col = clamp(((col - 0.5) * 1.025) + 0.5, 0.0, 1.0);
+    col = mix(col, col * vec3(1.016, 0.984, 0.945) + vec3(0.006, 0.002, 0.0), 0.16);
     vec2 cen = (uv - 0.5) * vec2(1.0, 1.2);
-    col *= 1.0 - smoothstep(0.26, 0.94, length(cen)) * 0.17;
+    col *= 1.0 - smoothstep(0.26, 0.94, length(cen)) * 0.075;
 
     float dl = px.x, dr = res.x - px.x, db = px.y, dt = res.y - px.y;
     float edge = min(min(dl, dr), min(db, dt));
@@ -42,8 +42,8 @@ void main() {
     // Verdigris patina deposits along the outer perimeter
     float patina = smoothstep(170.0, 8.0, edge);
     float patMod = 0.6 + 0.4 * sin(px.x * 0.021 + px.y * 0.017);
-    col = mix(col, VERDIGRIS * 0.72, clamp(patina * patMod * 0.42, 0.0, 0.55));
-    col += BRASS * exp(-edge / 14.0) * 0.10;
+    col = mix(col, VERDIGRIS * 0.72, clamp(patina * patMod * 0.16, 0.0, 0.22));
+    col += BRASS * exp(-edge / 14.0) * 0.04;
 
     // Astrolabe arcs radiating from the lower-left corner
     vec2 astro = vec2(px.x, res.y - px.y);
@@ -53,28 +53,28 @@ void main() {
     float deg = abs(mod(ang * 57.2958 + 5.0, 10.0) - 5.0);
     float radTicks = hairline(deg * 0.010, 0.006) * step(150.0, ar) * step(ar, 300.0);
     float armLine = hairline(ang - 0.62, 0.010) * step(ar, 330.0) * step(20.0, ar);
-    col = mix(col, BRASS, clamp(arcs * 0.36 + radTicks * 0.42 + armLine * 0.46, 0.0, 0.72));
+    col = mix(col, BRASS, clamp(arcs * 0.17 + radTicks * 0.20 + armLine * 0.22, 0.0, 0.34));
 
     // Upper-right celestial arc + pivot boss
     vec2 astro2 = vec2(res.x - px.x, px.y);
     float ar2 = length(astro2);
     float arcs2 = hairline(ar2 - 118.0, 2.2) + hairline(ar2 - 172.0, 1.8);
     float boss = (1.0 - smoothstep(8.0, 11.0, ar2)) * 0.55;
-    col = mix(col, BRASS, clamp(arcs2 * 0.34 + boss, 0.0, 0.65));
+    col = mix(col, BRASS, clamp(arcs2 * 0.16 + boss * 0.5, 0.0, 0.30));
 
     // Side degree scales (ticks every 32px, longer every 128px)
     if (min(dl, dr) >= 26.0 && min(dl, dr) <= 48.0) {
         float m = abs(mod(px.y + 16.0, 32.0) - 16.0);
         float major = abs(mod(px.y + 64.0, 128.0) - 64.0);
-        col = mix(col, SOBERANO_HIGHLIGHT, hairline(m, 2.0) * 0.34 + hairline(major, 2.6) * 0.24);
+        col = mix(col, SOBERANO_HIGHLIGHT, hairline(m, 2.0) * 0.16 + hairline(major, 2.6) * 0.12);
     }
 
     // Double engraved brass perimeter frame
-    col = mix(col, BRASS, hairline(edge - 11.0, 3.0) * 0.56);
-    col = mix(col, SOBERANO_HIGHLIGHT, hairline(edge - 19.0, 1.3) * 0.34);
+    col = mix(col, BRASS, hairline(edge - 11.0, 3.0) * 0.26);
+    col = mix(col, SOBERANO_HIGHLIGHT, hairline(edge - 19.0, 1.3) * 0.16);
 
     // Fine hammered metal grain
-    col += vec3((hash12(floor(px * 0.5)) - 0.5) * 0.022);
+    col += vec3((hash12(floor(px * 0.5)) - 0.5) * 0.012);
 
     fragColor = vec4(clamp(col, 0.0, 1.0), src.a);
 }

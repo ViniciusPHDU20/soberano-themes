@@ -3,7 +3,7 @@ slug = "black-mesa-hev"
 name = "Black Mesa HEV"
 tagline = "Setor C (Half-Life 1) • Asas Lambda no Topo + Medidor HEV Âmbar na Base Esquerda"
 author = "ViniciusPHDU20"
-version = "2.1.2"
+version = "2.1.3"
 min_soberano = "2.1.6"
 tags = ["valve", "halflife", "hev", "amber", "lambda"]
 

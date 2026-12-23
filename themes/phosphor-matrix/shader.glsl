@@ -33,30 +33,30 @@ void main() {
     // P39 green phosphor grade: luminance drives the green tube, warm channels fall off
     float luma = dot(col, vec3(0.2126, 0.7152, 0.0722));
     vec3 phosphor = vec3(luma * 1.02, luma * 1.16 + 0.012, luma * 0.60) * P39_GREEN * 1.35;
-    phosphor = vec3(luma * 1.10 + col.r * 0.08, luma * 1.22 + col.g * 0.10 + 0.010, luma * 0.72 + col.b * 0.06);
-    col = mix(col, phosphor, 0.62);
-    col = clamp(((col - 0.5) * 1.08) + 0.5, 0.0, 1.0);
+    phosphor = vec3(luma * 1.03 + col.r * 0.10, luma * 1.08 + col.g * 0.12 + 0.002, luma * 0.93 + col.b * 0.10);
+    col = mix(col, phosphor, 0.14);
+    col = clamp(((col - 0.5) * 1.02) + 0.5, 0.0, 1.0);
 
     // CRT depth vignette + dark tube corners
     vec2 cen = (uv - 0.5) * vec2(1.0, 1.18);
     float vig = smoothstep(0.22, 0.92, length(cen));
-    col *= 1.0 - vig * 0.26;
-    col = mix(col, P39_DARK, vig * 0.08);
+    col *= 1.0 - vig * 0.07;
+    col = mix(col, P39_DARK, vig * 0.03);
 
     // Hard scanlines (1px dark gap every 3px) + vertical shadow-mask stripes
-    col *= 0.82 + 0.18 * smoothstep(0.0, 0.35, abs(fract(px.y / 3.0) - 0.5));
-    col *= 0.93 + 0.07 * smoothstep(0.0, 0.35, abs(fract(px.x / 3.0) - 0.5));
+    col *= 0.97 + 0.03 * smoothstep(0.0, 0.35, abs(fract(px.y / 3.0) - 0.5));
+    col *= 0.99 + 0.01 * smoothstep(0.0, 0.35, abs(fract(px.x / 3.0) - 0.5));
 
     // Oscilloscope graticule (green grid every 64px + centre axes)
     float gx = hairline(mod(px.x + 32.0, 64.0) - 32.0, 1.6);
     float gy = hairline(mod(px.y + 32.0, 64.0) - 32.0, 1.6);
-    float axes = hairline(px.x - res.x * 0.5, 1.8) * 0.40 + hairline(px.y - res.y * 0.5, 1.8) * 0.40;
-    col = mix(col, P39_GREEN, clamp(max(gx, gy) * 0.13 + axes * 0.10, 0.0, 0.28));
+    float axes = hairline(px.x - res.x * 0.5, 1.8) * 0.20 + hairline(px.y - res.y * 0.5, 1.8) * 0.20;
+    col = mix(col, P39_GREEN, clamp(max(gx, gy) * 0.04 + axes * 0.03, 0.0, 0.09));
 
     // Static horizontal sweep bar with phosphor bloom (classic CRT refresh band)
     float sweepY = res.y * 0.24;
     float sweep = exp(-abs(px.y - sweepY) / 26.0);
-    col += P39_GREEN * sweep * 0.09;
+    col += P39_GREEN * sweep * 0.035;
 
     // ASCII status strip along the base (deterministic block glyphs)
     float stripH = res.y - px.y;
@@ -65,18 +65,18 @@ void main() {
         float inCellX = step(2.0, mod(px.x, 16.0)) * step(mod(px.x, 16.0), 12.0);
         float inCellY = step(4.0, mod(stripH, 14.0)) * step(mod(stripH, 14.0), 11.0);
         float glyph = step(0.35, hash12(vec2(cellX, floor(stripH / 14.0))));
-        col = mix(col, P39_GREEN, inCellX * inCellY * glyph * 0.52);
+        col = mix(col, P39_GREEN, inCellX * inCellY * glyph * 0.13);
     }
-    col = mix(col, P39_GREEN, hairline(stripH - 62.0, 2.0) * 0.46);
+    col = mix(col, P39_GREEN, hairline(stripH - 62.0, 2.0) * 0.20);
 
     // Tube frame: 3px phosphor rim + 58px chamfered corner brackets
     float dl = px.x, dr = res.x - px.x, db = px.y, dt = res.y - px.y;
     float edge = min(min(dl, dr), min(db, dt));
-    col += P39_GREEN * exp(-edge / 18.0) * 0.15;
-    col = mix(col, P39_GREEN, hairline(edge - 8.0, 3.0) * 0.50);
+    col += P39_GREEN * exp(-edge / 18.0) * 0.032;
+    col = mix(col, P39_GREEN, hairline(edge - 8.0, 3.0) * 0.15);
     vec2 c = vec2(min(dl, dr), min(db, dt));
     float chamfer = c.x + c.y;
-    col = mix(col, SOBERANO_HIGHLIGHT, hairline(chamfer - 56.0, 3.0) * step(c.x, 62.0) * step(c.y, 62.0) * 0.58);
+    col = mix(col, SOBERANO_HIGHLIGHT, hairline(chamfer - 56.0, 3.0) * step(c.x, 62.0) * step(c.y, 62.0) * 0.18);
 
     fragColor = vec4(clamp(col, 0.0, 1.0), src.a);
 }

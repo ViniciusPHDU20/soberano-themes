@@ -32,33 +32,33 @@ void main() {
     vec2 px = uv * res;
 
     // Warm analog night grade
-    col = clamp(((col - 0.5) * 1.04) + 0.5, 0.0, 1.0);
-    col = mix(col, col * vec3(1.045, 0.965, 0.995) + vec3(0.014, 0.0, 0.012), 0.44);
+    col = clamp(((col - 0.5) * 1.02) + 0.5, 0.0, 1.0);
+    col = mix(col, col * vec3(1.02, 0.984, 0.998) + vec3(0.006, 0.0, 0.005), 0.20);
     vec2 cen = (uv - 0.5) * vec2(1.0, 1.2);
-    col *= 1.0 - smoothstep(0.24, 0.94, length(cen)) * 0.17;
+    col *= 1.0 - smoothstep(0.24, 0.94, length(cen)) * 0.075;
 
     // Neon night edge wash: rose belt + teal top
     float dl = px.x, dr = res.x - px.x, db = px.y, dt = res.y - px.y;
     float edge = min(min(dl, dr), min(db, dt));
-    col += SOBERANO_ACCENT * exp(-db / 90.0) * 0.10;
-    col += TAPE_TEAL * pow(max(0.0, 1.0 - uv.y), 2.6) * 0.09;
-    col += SOBERANO_ACCENT * exp(-edge / 16.0) * 0.12;
+    col += SOBERANO_ACCENT * exp(-db / 90.0) * 0.04;
+    col += TAPE_TEAL * pow(max(0.0, 1.0 - uv.y), 2.6) * 0.035;
+    col += SOBERANO_ACCENT * exp(-edge / 16.0) * 0.045;
 
     // Magnetic tape grain + soft horizontal tracking wobble + scanlines
-    col += vec3((hash12(floor(px * 0.75)) - 0.5) * 0.050);
-    col += SOBERANO_HIGHLIGHT * sin(px.y * 0.72 + sin(px.x * 0.010) * 1.8) * 0.012;
-    col *= 1.0 - 0.040 * step(0.5, fract(px.y / 3.0));
+    col += vec3((hash12(floor(px * 0.75)) - 0.5) * 0.020);
+    col += SOBERANO_HIGHLIGHT * sin(px.y * 0.72 + sin(px.x * 0.010) * 1.8) * 0.006;
+    col *= 1.0 - 0.014 * step(0.5, fract(px.y / 3.0));
 
     // Deck bevel: top/bottom dark rails with machined hairlines and corner screws
     float topBar = 1.0 - smoothstep(20.0, 24.0, px.y);
     float botBar = 1.0 - smoothstep(20.0, 24.0, db);
-    col = mix(col, col * 0.55 + vec3(0.015, 0.008, 0.012), clamp(topBar + botBar, 0.0, 1.0) * 0.55);
-    col = mix(col, SOBERANO_ACCENT, (hairline(px.y - 22.0, 2.2) + hairline(db - 22.0, 2.2)) * 0.55);
-    col = mix(col, SOBERANO_HIGHLIGHT, (hairline(px.y - 6.0, 1.2) + hairline(db - 6.0, 1.2)) * 0.30);
+    col = mix(col, col * 0.55 + vec3(0.015, 0.008, 0.012), clamp(topBar + botBar, 0.0, 1.0) * 0.28);
+    col = mix(col, SOBERANO_ACCENT, (hairline(px.y - 22.0, 2.2) + hairline(db - 22.0, 2.2)) * 0.26);
+    col = mix(col, SOBERANO_HIGHLIGHT, (hairline(px.y - 6.0, 1.2) + hairline(db - 6.0, 1.2)) * 0.14);
 
     vec2 c = vec2(min(dl, dr), min(db, dt));
     vec2 screw = c - vec2(36.0);
-    col = mix(col, SOBERANO_HIGHLIGHT, hairline(length(screw) - 6.0, 2.0) * 0.50);
+    col = mix(col, SOBERANO_HIGHLIGHT, hairline(length(screw) - 6.0, 2.0) * 0.24);
 
     // Dual segmented VU meters (left & right blocks in the lower deck, 8 cells each)
     float vuBand = step(42.0, db) * step(db, 146.0);
@@ -76,8 +76,8 @@ void main() {
     // tone: rows 0..5 green, 6..7 amber, 8 red
     vec3 vuCol = rowId < 6.0 ? VU_GREEN : (rowId < 8.0 ? VU_AMBER : VU_RED);
     float meterMask = max(inLeft, inRight) * segOn * step(rowId, 8.0);
-    col = mix(col, vuCol, clamp(meterMask * lit * rowOn * 0.72, 0.0, 0.78));
-    col = mix(col, vuCol, meterMask * lit * (1.0 - rowOn) * 0.10);
+    col = mix(col, vuCol, clamp(meterMask * lit * rowOn * 0.34, 0.0, 0.36));
+    col = mix(col, vuCol, meterMask * lit * (1.0 - rowOn) * 0.045);
 
     // Meter frame + scale ticks
     if (vuBand > 0.5 && (inLeft > 0.5 || inRight > 0.5)) {
@@ -85,7 +85,7 @@ void main() {
             max(hairline(db - 42.0, 2.0), hairline(db - 146.0, 2.0)),
             max(hairline(lx - 86.0, 2.0) * step(db, 150.0), hairline(lx - 358.0, 2.0) * step(db, 150.0))
         ) * lit;
-        col = mix(col, SOBERANO_HIGHLIGHT, frame * 0.42);
+        col = mix(col, SOBERANO_HIGHLIGHT, frame * 0.20);
     }
 
     fragColor = vec4(clamp(col, 0.0, 1.0), src.a);
