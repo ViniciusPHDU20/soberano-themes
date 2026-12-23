@@ -3,7 +3,7 @@ slug = "mannco-tf2"
 name = "Mann Co. TF2"
 tagline = "Refinaria Badlands (TF2) • Trilho Latão Rebitado na Base + Manômetro PSI"
 author = "ViniciusPHDU20"
-version = "2.1.5"
+version = "2.1.6"
 min_soberano = "2.1.6"
 tags = ["valve", "tf2", "mannco", "brass", "industrial"]
 
