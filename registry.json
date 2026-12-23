@@ -7,8 +7,8 @@
       "name": "Acrylic Studio Clean",
       "tagline": "Três Ilhas de Vidro • Claro & Escuro • Acrílico Fosco Adaptativo • Acentos Matugen",
       "author": "ViniciusPHDU20",
-      "version": "3.1.0",
-      "size_bytes": 179871,
+      "version": "3.2.0",
+      "size_bytes": 179886,
       "tags": [
         "light",
         "dark",
@@ -22,7 +22,7 @@
       ],
       "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/acrylic-studio-clean.webp",
       "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/acrylic-studio-clean.tar.zst",
-      "sha256": "ce835a77ba7eef9504b69a3913eefce41d9ff70910e09183cbe50dfbf3257b61"
+      "sha256": "dc0ff276da5503523fcb38d6977af4c04cca61c4bb2b40f2f984e52106ab97e0"
     },
     {
       "slug": "aero-cockpit",
