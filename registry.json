@@ -381,6 +381,25 @@
       "sha256": "1d282593fe4fcc0262bb5a1a065102c1d23a66a3233c2ce18940e044672e900a"
     },
     {
+      "slug": "seraphim-ophanim",
+      "name": "Seraphim Ophanim",
+      "tagline": "Ophanim & Serafim • Coroa Dourada no Topo + Roda Olhos-de-Fogo no Desktop",
+      "author": "ViniciusPHDU20",
+      "version": "1.0.0",
+      "size_bytes": 436503,
+      "tags": [
+        "angel",
+        "ophanim",
+        "seraphim",
+        "celestial",
+        "gold",
+        "cathedral"
+      ],
+      "preview_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/previews/seraphim-ophanim.webp",
+      "archive_url": "https://raw.githubusercontent.com/ViniciusPHDU20/soberano-themes/main/packages/seraphim-ophanim.tar.zst",
+      "sha256": "db2b31d206429382cfb560ce4c28253d264156b061ecf97332d9d5f853fc9c8b"
+    },
+    {
       "slug": "solaris-frame",
       "name": "Solaris Frame",
       "tagline": "Broadsheet Editorial • Cabeçalho Serifado no Topo + Ticker Dual-Sparkline na Base",

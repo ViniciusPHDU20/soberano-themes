@@ -1,0 +1,46 @@
+/* Seraphim Ophanim — Gilded Cathedral Crown & Twin Feathered Wings (100% Matugen) */
+.bar.top {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    font-family: 'Libertinus Serif', 'Noto Serif', serif;
+}
+
+.bar.top .seraph-wing-l {
+    background: color-mix(in srgb, var(--bg-base) 88%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 54%, transparent);
+    border-top: 2px solid var(--accent);
+    border-radius: 3px 18px 3px 18px;
+    padding: 3px 14px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.34);
+}
+
+.bar.top .seraph-wing-r {
+    background: color-mix(in srgb, var(--bg-base) 88%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 54%, transparent);
+    border-top: 2px solid var(--accent);
+    border-radius: 18px 3px 18px 3px;
+    padding: 3px 14px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.34);
+}
+
+.bar.top .seraph-halo-c {
+    background: color-mix(in srgb, var(--bg-base) 92%, transparent);
+    border: 1.5px solid color-mix(in srgb, var(--accent) 82%, transparent);
+    border-radius: 999px;
+    padding: 3px 20px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    box-shadow:
+        0 0 18px color-mix(in srgb, var(--accent) 26%, transparent),
+        0 6px 18px rgba(0, 0, 0, 0.38);
+}
+
+.bar.top .workspaces button.active,
+.bar.top .workspace.active {
+    background: var(--accent);
+    color: var(--fg-on-accent);
+    border-radius: 999px;
+    font-weight: 700;
+    box-shadow: 0 0 10px color-mix(in srgb, var(--accent) 44%, transparent);
+}

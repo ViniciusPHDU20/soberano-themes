@@ -1,0 +1,109 @@
+schema = 1
+slug = "seraphim-ophanim"
+name = "Seraphim Ophanim"
+tagline = "Ophanim & Serafim • Coroa Dourada no Topo + Roda Olhos-de-Fogo no Desktop"
+author = "ViniciusPHDU20"
+version = "1.0.0"
+min_soberano = "2.3.0"
+tags = ["angel", "ophanim", "seraphim", "celestial", "gold", "cathedral"]
+
+base_theme_id = 19
+base_preset = 22
+matugen_scheme = "fidelity"
+matugen_contrast = "0.18"
+matugen_light = false
+anim_profile = "4. Cozy-Cinematic"
+sound_slug = "seraphim-ophanim"
+icon_theme = "Papirus-Dark"
+cursor_theme = "seraphim-ophanim"
+kitty_opacity = "0.90"
+dash_icon = "emblem.svg"
+wallpaper = "wallpaper.webp"
+preview = "preview.webp"
+bar_scss = "bar.scss"
+replace_base_scss = true
+shader = "shader.glsl"
+hud_mode = "ophanim-halo"
+wayle_location = "top"
+border_size = 2
+rounding = 10
+gaps_in = 6
+gaps_out = 10
+blur = true
+
+wayle_layout = """
+[[bar.layout]]
+monitor = "*"
+show = true
+left = [{ name = "seraph-wing-l", modules = ["dashboard", "hyprland-workspaces"] }]
+center = [{ name = "seraph-halo-c", modules = ["clock"] }]
+right = ["systray", { name = "seraph-wing-r", modules = ["volume", "network", "custom-updates", "notifications"] }]
+"""
+launcher_layout = "halo-search"
+launcher_material = "glass"
+
+[wayle.bar]
+scale = 0.88
+inset-edge = 0.48
+inset-ends = 0.72
+padding = 0.14
+padding-ends = 0.25
+module-gap = 0.38
+bg = "transparent"
+background-opacity = 0
+border-location = "none"
+border-width = 0
+shadow = "none"
+rounding = "none"
+button-rounding = "md"
+button-group-rounding = "md"
+button-variant = "basic"
+button-group-background = "bg-base"
+button-group-opacity = 88
+
+[wayle.modules.hyprland-workspaces]
+app-icons-show = false
+active-indicator = "background"
+workspace-map = { 1 = { label = "I" }, 2 = { label = "II" }, 3 = { label = "III" }, 4 = { label = "IV" }, 5 = { label = "V" }, 6 = { label = "VI" }, 7 = { label = "VII" }, 8 = { label = "VIII" }, 9 = { label = "IX" }, 10 = { label = "X" } }
+
+[wayle.modules.clock]
+format = "%H:%M"
+icon-show = false
+label-show = true
+
+[wayle.modules.volume]
+label-show = false
+
+[wayle.modules.network]
+label-show = false
+
+[wayle.modules.notifications]
+label-show = false
+
+[dashboard]
+profile = "seraphim-ophanim"
+
+[animation]
+bezier = [0.22, 1.0, 0.36, 1.0]
+speed = 3.6
+win_style = "popin 86%"
+ws_style = "slidefade 16%"
+
+[ui]
+texture_preset = 19
+shell_bg_alpha = 0.93
+shell_border_alpha = 0.72
+neutral_shell_border = false
+shell_bw = 2
+shell_radius = 12
+card_radius = 10
+control_radius = 10
+pill_radius = 999
+thumb_radius = 8
+font_preset = "libertinus"
+title_transform = "uppercase"
+letter_spacing = "0.95px"
+
+[light]
+wallpaper = "wallpaper-light.webp"
+icon_theme = "Papirus-Light"
