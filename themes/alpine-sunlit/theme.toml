@@ -3,14 +3,14 @@ slug = "alpine-sunlit"
 name = "Alpine Sunlit"
 tagline = "Granito Alpino Sob Sol Suíço • Trilho Vertical Esquerdo + Bússola de Altitude"
 author = "ViniciusPHDU20"
-version = "2.1.6"
+version = "2.1.7"
 min_soberano = "2.1.6"
 tags = ["light", "alpine", "swiss", "daylight", "clean"]
 
 base_theme_id = 15
 base_preset = 14
-matugen_scheme = "tonal-spot"
-matugen_contrast = "0.14"
+matugen_scheme = "expressive"
+matugen_contrast = "0.20"
 matugen_light = true
 anim_profile = "2. Smooth-Fluid"
 sound_slug = "alpine-sunlit"
@@ -39,6 +39,8 @@ left = ["dashboard", "hyprland-workspaces"]
 center = ["clock"]
 right = ["systray", "volume", "network", "custom-updates", "notifications"]
 """
+launcher_layout = "dynamic-island"
+launcher_material = "glass"
 
 [wayle.bar]
 scale = 0.86
@@ -87,12 +89,12 @@ win_style = "slide"
 ws_style = "slidevert"
 
 [ui]
-texture_preset = 29
+texture_preset = 9
 shell_bg_alpha = 0.96
-shell_border_alpha = 0.62
+shell_border_alpha = 0.74
 neutral_shell_border = true
 shell_bw = 1
-shell_radius = 6
+shell_radius = 12
 card_radius = 6
 control_radius = 6
 pill_radius = 6

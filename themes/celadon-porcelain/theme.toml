@@ -3,7 +3,7 @@ slug = "celadon-porcelain"
 name = "Celadon Porcelain"
 tagline = "Porcelana Jade Clara • Ilhas Cerâmicas na Base + Carimbo Vermilion Hanco"
 author = "ViniciusPHDU20"
-version = "2.1.6"
+version = "2.1.7"
 min_soberano = "2.1.6"
 tags = ["light", "celadon", "porcelain", "jade", "serif"]
 
@@ -39,6 +39,8 @@ left = [{ name = "celadon-seal", modules = ["dashboard", "hyprland-workspaces"] 
 center = [{ name = "celadon-kiln", modules = ["clock", "media"] }]
 right = ["systray", { name = "celadon-tray", modules = ["volume", "network", "custom-updates", "notifications"] }]
 """
+launcher_layout = "right-sheet"
+launcher_material = "clay"
 
 [wayle.bar]
 scale = 0.88

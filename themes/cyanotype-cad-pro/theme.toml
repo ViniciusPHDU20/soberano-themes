@@ -3,14 +3,14 @@ slug = "cyanotype-cad-pro"
 name = "Cyanotype CAD Pro"
 tagline = "Prancha Cianotipia Engenharia • Selo CAD no Topo (26px) + Mesa Ortográfica na Base"
 author = "ViniciusPHDU20"
-version = "2.1.6"
+version = "2.1.7"
 min_soberano = "2.1.6"
 tags = ["cad", "cyanotype", "blueprint", "engineering", "orthographic"]
 
 base_theme_id = 16
 base_preset = 19
-matugen_scheme = "vibrant"
-matugen_contrast = "0.18"
+matugen_scheme = "rainbow"
+matugen_contrast = "0.26"
 matugen_light = false
 anim_profile = "6. Plotter-Draft"
 sound_slug = "cyanotype-cad-pro"
@@ -39,6 +39,8 @@ left = ["dashboard", "hyprland-workspaces"]
 center = ["clock"]
 right = ["systray", "cpu", "ram", "volume", "network", "custom-updates", "notifications"]
 """
+launcher_layout = "split-inspector"
+launcher_material = "wireframe"
 
 [wayle.bar]
 scale = 0.88
@@ -89,9 +91,9 @@ ws_style = "slide"
 [ui]
 texture_preset = 16
 shell_bg_alpha = 0.94
-shell_border_alpha = 0.62
+shell_border_alpha = 0.88
 neutral_shell_border = false
-shell_bw = 1
+shell_bw = 2
 shell_radius = 0
 card_radius = 0
 control_radius = 0

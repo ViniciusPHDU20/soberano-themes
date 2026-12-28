@@ -3,13 +3,13 @@ slug = "obsidian-pillars"
 name = "Obsidian Pillars"
 tagline = "Torres Duplas • Trilho Basalto Esquerdo + Torre 64px de Gauges & Espectro na Direita"
 author = "ViniciusPHDU20"
-version = "3.1.6"
+version = "3.1.7"
 tags = ["dual-tower", "radial-gauges", "spectrum", "brutalist"]
 
 base_theme_id = 21
 base_preset = 24
-matugen_scheme = "fidelity"
-matugen_contrast = "0.10"
+matugen_scheme = "monochrome"
+matugen_contrast = "0.28"
 anim_profile = "11. Origami-Fold"
 sound_slug = "obsidian-pillars"
 icon_theme = "Papirus-Dark"
@@ -37,6 +37,8 @@ left = ["dashboard", "hyprland-workspaces"]
 center = ["clock"]
 right = ["systray", "volume", "network", "custom-updates", "notifications"]
 """
+launcher_layout = "dock-rail"
+launcher_material = "oled"
 
 [wayle.bar]
 scale = 0.84
@@ -92,7 +94,7 @@ ws_style = "slidevert"
 [ui]
 texture_preset = 21
 shell_bg_alpha = 0.94
-shell_border_alpha = 0.66
+shell_border_alpha = 0.68
 shell_bw = 2
 shell_radius = 2
 card_radius = 2
@@ -103,6 +105,7 @@ font_preset = "fira-code"
 title_transform = "uppercase"
 letter_spacing = "0.9px"
 studio_title = "OBSIDIAN PILLARS // DUAL-TOWER"
+neutral_shell_border = true
 
 [light]
 wallpaper = "wallpaper-light.webp"

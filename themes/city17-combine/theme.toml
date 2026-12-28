@@ -3,14 +3,14 @@ slug = "city17-combine"
 name = "City 17 Citadel"
 tagline = "Brutalismo Combine (Half-Life 2) • Trilho Concreto Esquerdo + Tag Overwatch"
 author = "ViniciusPHDU20"
-version = "2.1.6"
+version = "2.1.7"
 min_soberano = "2.1.6"
 tags = ["valve", "hl2", "combine", "city17", "brutalist"]
 
 base_theme_id = 14
 base_preset = 14
-matugen_scheme = "fidelity"
-matugen_contrast = "0.14"
+matugen_scheme = "neutral"
+matugen_contrast = "0.25"
 matugen_light = false
 anim_profile = "6. Plotter-Draft"
 sound_slug = "city17-combine"
@@ -39,6 +39,8 @@ left = ["dashboard", "hyprland-workspaces"]
 center = ["clock"]
 right = ["systray", "cpu", "volume", "network", "custom-updates", "notifications"]
 """
+launcher_layout = "command-bar"
+launcher_material = "brutalist"
 
 [wayle.bar]
 scale = 0.86
@@ -89,8 +91,8 @@ ws_style = "slidevert"
 [ui]
 texture_preset = 15
 shell_bg_alpha = 0.94
-shell_border_alpha = 0.58
-neutral_shell_border = false
+shell_border_alpha = 0.78
+neutral_shell_border = true
 shell_bw = 2
 shell_radius = 0
 card_radius = 0

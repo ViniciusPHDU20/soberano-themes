@@ -3,7 +3,7 @@ slug = "acrylic-studio-clean"
 name = "Acrylic Studio Clean"
 tagline = "Três Ilhas de Vidro • Claro & Escuro • Acrílico Fosco Adaptativo • Acentos Matugen"
 author = "ViniciusPHDU20"
-version = "3.2.5"
+version = "3.2.6"
 min_soberano = "2.2.3"
 tags = ["light", "dark", "dual", "acrylic", "glass", "atrium", "islands", "adaptive", "teal"]
 
@@ -39,6 +39,8 @@ left = [{ name = "island-brand", modules = ["dashboard", "hyprland-workspaces", 
 center = [{ name = "island-pulse", modules = ["media", "cava", "clock"] }]
 right = [{ name = "island-status", modules = ["weather", "cpu", "ram", "volume", "network", "custom-updates", "notifications", "systray", "control-center"] }]
 """
+launcher_layout = "halo-search"
+launcher_material = "acrylic"
 
 [wayle.bar]
 scale = 0.88

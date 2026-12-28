@@ -3,7 +3,7 @@ slug = "terracotta-clay"
 name = "Terracotta Clay"
 tagline = "Argila Terracota Fosca • Coluna Cerâmica na Esquerda + Relógio Solar Gnômon"
 author = "ViniciusPHDU20"
-version = "2.1.6"
+version = "2.1.7"
 min_soberano = "2.1.6"
 tags = ["terracotta", "clay", "architectural", "matte", "warm"]
 
@@ -39,6 +39,8 @@ left = ["dashboard", "hyprland-workspaces"]
 center = ["clock"]
 right = ["systray", "volume", "network", "custom-updates", "notifications"]
 """
+launcher_layout = "android-drawer"
+launcher_material = "clay"
 
 [wayle.bar]
 scale = 0.86

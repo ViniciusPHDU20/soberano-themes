@@ -3,7 +3,7 @@ slug = "eink-broadsheet"
 name = "E-Ink Broadsheet"
 tagline = "Papel Editorial Carta Claro • Masthead Tipográfico + Fólio 26px na Base"
 author = "ViniciusPHDU20"
-version = "2.1.6"
+version = "2.1.7"
 min_soberano = "2.1.6"
 tags = ["light", "eink", "editorial", "serif", "minimal"]
 
@@ -39,6 +39,8 @@ left = ["dashboard", "hyprland-workspaces"]
 center = ["clock"]
 right = ["systray", "cpu", "ram", "volume", "network", "custom-updates", "notifications"]
 """
+launcher_layout = "command-bar"
+launcher_material = "paper"
 
 [wayle.bar]
 scale = 0.88

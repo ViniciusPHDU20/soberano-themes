@@ -3,13 +3,13 @@ slug = "solaris-frame"
 name = "Solaris Frame"
 tagline = "Broadsheet Editorial • Cabeçalho Serifado no Topo + Ticker Dual-Sparkline na Base"
 author = "ViniciusPHDU20"
-version = "3.1.6"
+version = "3.1.7"
 tags = ["editorial", "sparkline", "masthead", "eclipse"]
 
 base_theme_id = 19
 base_preset = 6
-matugen_scheme = "fidelity"
-matugen_contrast = "0.06"
+matugen_scheme = "vibrant"
+matugen_contrast = "0.24"
 anim_profile = "9. Chronos-Escapement"
 sound_slug = "solaris-frame"
 icon_theme = "Papirus-Dark"
@@ -39,6 +39,8 @@ center = [
 ]
 right = ["systray"]
 """
+launcher_layout = "stage-hero"
+launcher_material = "acrylic"
 
 [wayle.bar]
 scale = 0.96
@@ -94,7 +96,7 @@ ws_style = "slidefade 15%"
 [ui]
 texture_preset = 19
 shell_bg_alpha = 0.93
-shell_border_alpha = 0.58
+shell_border_alpha = 0.80
 shell_bw = 1
 shell_radius = 4
 card_radius = 3

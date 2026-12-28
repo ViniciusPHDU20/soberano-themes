@@ -3,13 +3,13 @@ slug = "aero-cockpit"
 name = "Aero Cockpit"
 tagline = "Quad-Corner Viewfinder • 4 Cantos Flutuantes + Sparklines ao Vivo (0 Barra Cheia)"
 author = "ViniciusPHDU20"
-version = "3.1.6"
+version = "3.1.7"
 tags = ["quad-corner", "viewfinder", "sparkline", "orbital"]
 
 base_theme_id = 10
 base_preset = 5
-matugen_scheme = "vibrant"
-matugen_contrast = "0.08"
+matugen_scheme = "expressive"
+matugen_contrast = "0.22"
 anim_profile = "1. Fast-Snappy"
 sound_slug = "aero-cockpit"
 icon_theme = "Papirus-Dark"
@@ -42,6 +42,8 @@ right = [
     { name = "vf-tr", modules = ["clock", "volume", "network", "custom-updates", "notifications"] }
 ]
 """
+launcher_layout = "tactical-hud"
+launcher_material = "wireframe"
 
 [wayle.bar]
 scale = 0.90
@@ -100,7 +102,7 @@ ws_style = "slidefade 15%"
 [ui]
 texture_preset = 10
 shell_bg_alpha = 0.90
-shell_border_alpha = 0.62
+shell_border_alpha = 0.85
 shell_bw = 2
 shell_radius = 4
 card_radius = 4

@@ -3,14 +3,14 @@ slug = "yamanote-shinjuku"
 name = "Yamanote Shinjuku"
 tagline = "Estação Esmalte Branco • Faixa Linha JR no Topo (42px) + Barra Inferior 2px"
 author = "ViniciusPHDU20"
-version = "2.1.6"
+version = "2.1.7"
 min_soberano = "2.1.6"
 tags = ["light", "yamanote", "station", "enamel", "tokyo"]
 
 base_theme_id = 13
 base_preset = 14
-matugen_scheme = "fidelity"
-matugen_contrast = "0.18"
+matugen_scheme = "rainbow"
+matugen_contrast = "0.26"
 matugen_light = true
 anim_profile = "2. Smooth-Fluid"
 sound_slug = "yamanote-shinjuku"
@@ -39,6 +39,8 @@ left = ["dashboard", "hyprland-workspaces"]
 center = ["media"]
 right = ["systray", "clock", "volume", "network", "custom-updates", "notifications"]
 """
+launcher_layout = "start-tray"
+launcher_material = "brutalist"
 
 [wayle.bar]
 scale = 0.88
@@ -91,7 +93,7 @@ ws_style = "slide"
 [ui]
 texture_preset = 24
 shell_bg_alpha = 0.98
-shell_border_alpha = 0.92
+shell_border_alpha = 0.86
 neutral_shell_border = true
 shell_bw = 2
 shell_radius = 0

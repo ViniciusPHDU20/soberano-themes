@@ -3,14 +3,14 @@ slug = "teenage-field"
 name = "Teenage Field"
 tagline = "Alumínio Anodizado OP-1 Claro • Teclas Táteis na Base + Escopo OLED no Topo Direito"
 author = "ViniciusPHDU20"
-version = "2.1.6"
+version = "2.1.7"
 min_soberano = "2.1.6"
 tags = ["light", "op1", "hardware", "audio", "industrial"]
 
 base_theme_id = 15
 base_preset = 5
-matugen_scheme = "vibrant"
-matugen_contrast = "0.15"
+matugen_scheme = "expressive"
+matugen_contrast = "0.26"
 matugen_light = true
 anim_profile = "1. Fast-Snappy"
 sound_slug = "teenage-field"
@@ -39,6 +39,8 @@ left = [{ name = "op-keys", modules = ["dashboard", "hyprland-workspaces"] }]
 center = [{ name = "op-clock", modules = ["clock", "media"] }]
 right = ["systray", { name = "op-io", modules = ["volume", "network", "custom-updates", "notifications"] }]
 """
+launcher_layout = "gnome-grid"
+launcher_material = "clay"
 
 [wayle.bar]
 scale = 0.88
@@ -90,10 +92,10 @@ ws_style = "slidefade 12%"
 [ui]
 texture_preset = 26
 shell_bg_alpha = 0.96
-shell_border_alpha = 0.72
+shell_border_alpha = 0.86
 neutral_shell_border = true
-shell_bw = 1
-shell_radius = 8
+shell_bw = 2
+shell_radius = 12
 card_radius = 8
 control_radius = 8
 pill_radius = 8
